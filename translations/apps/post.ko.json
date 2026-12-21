@@ -1,0 +1,11 @@
+{
+ "app": "post",
+ "source": "v2 clean-room translation from Japanese (C2-4)",
+ "strings": {
+  "content/memo/memo.arc | message/{L}/memo.msbt.zlb": {
+   "STR_TV": {
+    "ko": "Wii U GamePad로 조작해 주십시오."
+   }
+  }
+ }
+}

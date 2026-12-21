@@ -1,0 +1,654 @@
+{
+ "app": "account",
+ "source": "v2 clean-room translation from Japanese (C2-4)",
+ "strings": {
+  "content/initial.oma | message/{L}/surf.msbt": {
+   "APD_Message": {
+    "ko": "일정 시간 조작이 없어\n곧 본체 전원이 꺼집니다.\nWii U를 계속 사용하시려면\n컨트롤러의 버튼을 눌러 주십시오."
+   },
+   "Balloon_Common00": {
+    "ko": "요리 레시피를 검색하면\n이것저것 찾을지도 몰라요!"
+   },
+   "Balloon_Common02": {
+    "ko": "내일 날씨가 궁금할 때는\n검색해 봐요!"
+   },
+   "Balloon_GyroScroll": {
+    "ko": "과 을 동시에 눌러\n편하게 스크롤!"
+   },
+   "Balloon_ScreenShot": {
+    "ko": "소프트웨어가 중단 중이라\n로 스크린숏이 나와요!"
+   },
+   "Balloon_TVArea": {
+    "ko": "TV 가장자리 그림이 가려져 있다면\n｢본체 설정｣에서 설정해 봐요!"
+   },
+   "Balloon_Time_ComeBack": {
+    "ko": "오랜만의\n인터넷 서핑 시간이에요!"
+   },
+   "Balloon_Time_LongPlay": {
+    "ko": "플레이한 지 2시간이\n지났어요!"
+   },
+   "Balloon_Time_Morning": {
+    "ko": "좋은 아침!\n오늘 날씨는 어떨까요?"
+   },
+   "Balloon_Time_NewYear": {
+    "ko": "새해 복 많이 받으세요!\n올해는 어떤 해가 될까요?"
+   },
+   "Balloon_Time_Night": {
+    "ko": "저녁 뭐 먹을지\n검색해 볼까요?"
+   },
+   "Balloon_Time_Noon": {
+    "ko": "점심 뭐 먹을지\n검색해 볼까요?"
+   },
+   "Balloon_Tips_AreaZoom": {
+    "ko": "빠르게 두 번 터치해도\n확대할 수 있어요!"
+   },
+   "Balloon_Tips_BlinderClose": {
+    "ko": "로 커튼을\n열고 닫을 수 있어요!"
+   },
+   "Balloon_Tips_BlinderGorgeousOpen": {
+    "ko": " 길게 누르면,\n커튼을 화려하게 열 수 있어요!"
+   },
+   "Balloon_Tips_Bookmark": {
+    "ko": "북마크는 여기예요!"
+   },
+   "Balloon_Tips_BookmarkKeyPush": {
+    "ko": "로 북마크가 열려요!"
+   },
+   "Balloon_Tips_GyroScroll": {
+    "ko": "과 을 함께 누르면...!?"
+   },
+   "Balloon_Tips_History": {
+    "ko": "로 뒤로! 로 앞으로!"
+   },
+   "Balloon_Tips_HomeButton": {
+    "ko": "으로 브라우저를\n종료할 수 있어요!"
+   },
+   "Balloon_Tips_Manual": {
+    "ko": "시작 페이지에서\n설명서를 볼 수 있어요!"
+   },
+   "Balloon_Tips_ScrollOrZoom": {
+    "ko": "과 으로 자유롭게\n페이지를 봐요!"
+   },
+   "Balloon_Tips_SpaceNavi": {
+    "ko": "으로 링크를 선택하고,\n로 결정!"
+   },
+   "Balloon_Tips_StringSelectMode": {
+    "ko": "텍스트 선택으로\n텍스트를 복사할 수 있어요!"
+   },
+   "Balloon_Tips_TabChange": {
+    "ko": ", 로 탭 전환!"
+   },
+   "Balloon_Tips_TabDelete": {
+    "ko": " 길게 눌러 탭 닫기!"
+   },
+   "Balloon_TvInfo_AppJump": {
+    "ko": "Wii U GamePad로\n조작해 주세요!"
+   },
+   "Bookmark_AddButton_CanNotAddFull": {
+    "ko": "더 이상 추가할 수 없습니다"
+   },
+   "Bookmark_AddButton_CanNotAddInvalidUrl": {
+    "ko": "이 페이지는 추가할 수 없습니다"
+   },
+   "Bookmark_AddButton_CanNotAddSameUrl": {
+    "ko": "%ls: 이미 추가되었습니다."
+   },
+   "Bookmark_AddItem": {
+    "ko": "%ls 추가"
+   },
+   "Bookmark_CannotInsertItem": {
+    "ko": "이 페이지에는 북마크를 더 넣을 수 없습니다"
+   },
+   "Bookmark_EditDialog_DeleteItem": {
+    "ko": "북마크 삭제"
+   },
+   "Bookmark_EditDialog_Title": {
+    "ko": "북마크 편집"
+   },
+   "Bookmark_StartPage": {
+    "ko": "시작 페이지"
+   },
+   "Bookmark_Title": {
+    "ko": "{0:2:0032}{1:0:}의 북마크{0:2:0064}"
+   },
+   "Bookmark_TitleFrontPage": {
+    "ko": "{0:2:003c}{1:1:}의{0:2:0064}\n{0:2:0064}북마크{0:2:0064}"
+   },
+   "Bookmark_Toolbar_Back": {
+    "ko": "뒤로"
+   },
+   "Browser_FileSelectButton": {
+    "ko": "파일 선택"
+   },
+   "Browser_NoFileSelected": {
+    "ko": "선택된 파일 없음"
+   },
+   "Browser_ResetButton": {
+    "ko": "리셋"
+   },
+   "Browser_SubmitButton": {
+    "ko": "송신"
+   },
+   "Common_Done": {
+    "ko": "완료"
+   },
+   "Config_Confirm_CookieDelete": {
+    "ko": "쿠키를 모두 삭제하시겠습니까?"
+   },
+   "Config_Confirm_CookieDeleteBtn": {
+    "ko": "삭제"
+   },
+   "Config_Confirm_SaveDeleteFirst": {
+    "ko": "저장 데이터를 모두 삭제하여\n초기 상태로 되돌립니다.\n\n초기화하시겠습니까?"
+   },
+   "Config_Confirm_SaveDeleteFirstBtn": {
+    "ko": "초기화"
+   },
+   "Config_Confirm_SaveDeleteLast": {
+    "ko": "초기화한 데이터는\n다시 복구할 수 없습니다.\n\n정말 초기화하시겠습니까?"
+   },
+   "Config_Confirm_SaveDeleteLastBtn": {
+    "ko": "초기화 시작"
+   },
+   "Config_CookieDelete": {
+    "ko": "쿠키 삭제"
+   },
+   "Config_DecideBtn": {
+    "ko": "OK"
+   },
+   "Config_Engine": {
+    "ko": "검색 엔진"
+   },
+   "Config_Engine_EnableSuggest": {
+    "ko": "검색 후보가 표시됩니다"
+   },
+   "Config_Engine_Google": {
+    "ko": "Google"
+   },
+   "Config_Engine_Selected": {
+    "ko": "｢%ls｣ 검색 엔진으로 설정했습니다."
+   },
+   "Config_Engine_Yahoo": {
+    "ko": "Yahoo! JAPAN",
+    "ko_EU": "Yahoo!",
+    "ko_US": "Yahoo!"
+   },
+   "Config_Help_CookieDelete": {
+    "ko": "쿠키를 모두 삭제합니다.\n\n쿠키에는 웹 페이지를 본 일시와 횟수,\n입력한 정보 등이 기록되어 있습니다."
+   },
+   "Config_Help_Engine": {
+    "ko": "검색 버튼에서 사용할\n검색 엔진을 선택합니다."
+   },
+   "Config_Help_Proxy": {
+    "ko": "인터넷 접속을 중계하는\n서버를 지정할 때 설정합니다.\n\n주로 필터링 서비스를\n이용할 때 설정합니다.\n(본체 설정의 Proxy 설정이 우선됩니다)"
+   },
+   "Config_Help_SaveDataInitialize": {
+    "ko": "인터넷 브라우저의 설정과 이력,\n북마크 등의 저장 데이터를 삭제하여\n초기 상태로 되돌립니다."
+   },
+   "Config_Help_Version": {
+    "ko": "인터넷 브라우저의\n버전을 표시합니다."
+   },
+   "Config_InfomationTvArea": {
+    "ko": "｢TV 화면 범위 설정｣은 Wii U 메뉴의\n｢본체 설정｣에서 설정할 수 있습니다."
+   },
+   "Config_Msg_CookieDeleted": {
+    "ko": "쿠키를 모두 삭제했습니다."
+   },
+   "Config_Msg_SaveDeleted": {
+    "ko": "초기화가 완료되었습니다.\n\n인터넷 브라우저를 종료합니다."
+   },
+   "Config_Proxy": {
+    "ko": "Proxy 설정"
+   },
+   "Config_Proxy_EmptyAddress": {
+    "ko": "Proxy 서버 주소가\n입력되어 있지 않습니다.\n\n올바른 주소를 입력해 주십시오."
+   },
+   "Config_Proxy_InvalidChar": {
+    "ko": "입력한 내용이 올바르지 않습니다.\n\n다시 입력해 주십시오."
+   },
+   "Config_Proxy_Password": {
+    "ko": "비밀번호"
+   },
+   "Config_Proxy_Port": {
+    "ko": "포트"
+   },
+   "Config_Proxy_Server": {
+    "ko": "서버"
+   },
+   "Config_Proxy_UseAutoAuthentication": {
+    "ko": "자동 인증 사용"
+   },
+   "Config_Proxy_UseProxy": {
+    "ko": "Proxy 사용"
+   },
+   "Config_Proxy_UserName": {
+    "ko": "사용자 ID"
+   },
+   "Config_Proxy_ValidMainSetting": {
+    "ko": "본체 설정의 Proxy 설정이 활성화 상태입니다."
+   },
+   "Config_ReturnBtn": {
+    "ko": "뒤로"
+   },
+   "Config_SaveDataInitialize": {
+    "ko": "저장 데이터 초기화"
+   },
+   "Config_Title": {
+    "ko": "설정"
+   },
+   "Config_Version": {
+    "ko": "버전 정보"
+   },
+   "ContextMenu_AddNewTab": {
+    "ko": "새 탭에서 열기"
+   },
+   "ContextMenu_OpenImage": {
+    "ko": "이미지 미리보기"
+   },
+   "Curtain_Open_Gorgeous_Back": {
+    "ko": " 커튼 열기 / 닫기"
+   },
+   "DefaultBookmark_Title_BrowserInfo": {
+    "ko": "인터넷 브라우저"
+   },
+   "DefaultBookmark_Title_Google": {
+    "ko": "Google"
+   },
+   "DefaultBookmark_Title_Nintendo": {
+    "ko": "닌텐도 홈페이지"
+   },
+   "DefaultBookmark_Title_Yahoo": {
+    "ko": "Yahoo! JAPAN",
+    "ko_EU": "Yahoo!",
+    "ko_US": "Yahoo!"
+   },
+   "DefaultBookmark_Title_iFilter": {
+    "ko": "어린이를 지키는 i-필터"
+   },
+   "Dialog_Authentication_Login": {
+    "ko": "로그인"
+   },
+   "Dialog_Authentication_Password": {
+    "ko": "비밀번호"
+   },
+   "Dialog_Authentication_Title": {
+    "ko": "유저 인증"
+   },
+   "Dialog_Authentication_UserName": {
+    "ko": "사용자 ID"
+   },
+   "Dialog_CancelBtn": {
+    "ko": "취소"
+   },
+   "Dialog_JavaScriptContinueBtn": {
+    "ko": "계속"
+   },
+   "Dialog_JavaScriptTimeout": {
+    "ko": "스크립트 처리에 시간이\n걸리고 있습니다.\n\n계속 처리하시겠습니까?"
+   },
+   "Dialog_JavaScriptTitle": {
+    "ko": "페이지 메시지"
+   },
+   "Dialog_MoveBtn": {
+    "ko": "이동"
+   },
+   "Dialog_Ok": {
+    "ko": "OK"
+   },
+   "Dialog_PermitBtn": {
+    "ko": "허가"
+   },
+   "Dialog_QuitBtn": {
+    "ko": "그만두기"
+   },
+   "Dialog_Reboot": {
+    "ko": "페이지의 용량이 너무 커서\n표시를 중지했습니다.\n\n다시 불러오시겠습니까?"
+   },
+   "Dialog_RebootBtn": {
+    "ko": "불러오기"
+   },
+   "Dialog_ResubmitBtn": {
+    "ko": "재송신"
+   },
+   "Dialog_ResubmittingForm": {
+    "ko": "양식을 다시 보내시겠습니까?"
+   },
+   "Dialog_RetryBtn": {
+    "ko": "불러오기"
+   },
+   "Dialog_SelectEngine": {
+    "ko": "어떤 검색 엔진을 사용하시겠습니까?\n나중에 ｢설정｣에서 변경할 수도 있습니다."
+   },
+   "DrcInfo_GyroScroll": {
+    "ko": "GamePad를 기울여 페이지를 스크롤할 수 있습니다."
+   },
+   "DrcInfo_RemoconGyroScroll": {
+    "ko": "Wii 리모컨을 기울여 페이지를 스크롤할 수 있습니다."
+   },
+   "DropDownList_ItemCountOver": {
+    "ko": "인터넷 브라우저에서\n표시 가능한 항목 수를 초과했습니다.\n\n%d개까지 표시합니다."
+   },
+   "DropDownList_SelectableItem0": {
+    "ko": "선택할 항목이 없습니다."
+   },
+   "DropDownList_SelectableItem1": {
+    "ko": "｢%ls｣만\n선택할 수 있습니다."
+   },
+   "ErrorMessage_Brs_BlockedByFilteringServer": {
+    "ko": "이 페이지는 i-필터에 의해 표시가 차단되었습니다.",
+    "ko_EU": "이 페이지는 필터링 서비스에 의해 차단되어 표시할 수 없습니다.",
+    "ko_US": "이 페이지는 필터링 서비스에 의해 차단되어 표시할 수 없습니다."
+   },
+   "ErrorMessage_Brs_CannotMimeType": {
+    "ko": "이 파일은\n불러올 수 없습니다."
+   },
+   "ErrorMessage_Brs_CannotShowPage": {
+    "ko": "페이지를 표시하지 못했습니다."
+   },
+   "ErrorMessage_Brs_CannotShowURL": {
+    "ko": "이 주소는 지원되지 않습니다."
+   },
+   "ErrorMessage_Brs_CannotUpload": {
+    "ko": "파일 업로드는\n지원되지 않습니다."
+   },
+   "ErrorMessage_Brs_InvalidUrl": {
+    "ko": "유효하지 않은 주소입니다."
+   },
+   "ErrorMessage_Brs_MaxAllowedSslHosts": {
+    "ko": "더 이상 허가할 수 없습니다."
+   },
+   "ErrorMessage_Brs_ProxyConnection": {
+    "ko": "Proxy 서버 접속에 실패했습니다.\n\nProxy 설정이 올바른지\n확인해 주십시오."
+   },
+   "ErrorMessage_Brs_Ssl_CertChainTooLong": {
+    "ko": "인증서 체인이 너무 깁니다."
+   },
+   "ErrorMessage_Brs_Ssl_OutsideValidityPeriod": {
+    "ko": "인증서가 아직 유효하지 않거나\n유효 기간이 지났습니다.\n(Wii U 본체의 날짜와 시각이\n올바르게 설정되어 있는지 확인해 주십시오)"
+   },
+   "ErrorMessage_Brs_Ssl_PathLengthExceeded": {
+    "ko": "인증서 계층의 깊이를 초과했습니다."
+   },
+   "ErrorMessage_Brs_Ssl_SelfSignedCert": {
+    "ko": "자체 서명 인증서를 검증할 수 없습니다."
+   },
+   "ErrorMessage_Brs_Ssl_UnableToGetIssuerCertLocally": {
+    "ko": "인증서를 찾지 못했습니다."
+   },
+   "ErrorMessage_Brs_Ssl_UnhandledCriticalExtension": {
+    "ko": "알 수 없는 인증서 확장입니다."
+   },
+   "ErrorMessage_Brs_Ssl_ValidityPeriodFormat": {
+    "ko": "인증서 유효 기간의\n형식이 올바르지 않습니다."
+   },
+   "ErrorMessage_Brs_Ssl_VerifyHost": {
+    "ko": "인증서 내용이 올바르지 않습니다."
+   },
+   "ErrorMessage_Common": {
+    "ko": "에러가 발생했습니다.\n\n잠시 기다린 후 다시 시도해 주십시오."
+   },
+   "ErrorMessage_IV_CannotShowImage": {
+    "ko": "이 이미지는 표시할 수 없습니다."
+   },
+   "ErrorMessage_Mp_CannotPlay": {
+    "ko": "이 비디오는 재생할 수 없습니다."
+   },
+   "ErrorMessage_Mp_FailedPlayingAndRetry": {
+    "ko": "비디오를 불러오지 못했습니다.\n\n다시 불러오시겠습니까?"
+   },
+   "ErrorMessage_Save_Full": {
+    "ko": "저장 데이터를 만들기 위한\n빈 용량이 부족합니다.\n인터넷 브라우저를 종료합니다.\n\n본체 설정 ｢데이터 관리｣로 이동하시겠습니까?"
+   },
+   "ErrorMessage_Shutdown": {
+    "ko": "예기치 못한 에러가 발생하여\n인터넷 브라우저를 종료합니다."
+   },
+   "ErrorMessage_Ssl_CommonAsk": {
+    "ko": "이 페이지는 보안 인증서의\n안전성을 확인할 수 없습니다.\n\n접속을 허가하시겠습니까?\n(거부를 권장합니다)"
+   },
+   "ErrorMessage_Ssl_CommonErrorTitle": {
+    "ko": "에러 내용"
+   },
+   "ErrorMessage_TitleCode": {
+    "ko": "%03d-%04d"
+   },
+   "ErrorMessage_TitlePrefix": {
+    "ko": "에러 코드: "
+   },
+   "ImageViewer_Close": {
+    "ko": "닫기"
+   },
+   "ImageViewer_CopyUrl": {
+    "ko": "이미지 URL 복사"
+   },
+   "InitializeSequence_Wait": {
+    "ko": "저장 데이터를 만들고 있습니다.\n잠시 기다려 주십시오."
+   },
+   "Keyboard_CopyBtn": {
+    "ko": "복사"
+   },
+   "Keyboard_OkBtn": {
+    "ko": "OK"
+   },
+   "Keyboard_PasswordGuide": {
+    "ko": "비밀번호를 입력해 주십시오."
+   },
+   "Keyboard_PasteBtn": {
+    "ko": "붙여넣기"
+   },
+   "Keyboard_PinCodeGuide": {
+    "ko": "비밀번호를 입력해 주십시오."
+   },
+   "Keyboard_PortGuide": {
+    "ko": "포트 번호를 입력해 주십시오."
+   },
+   "Keyboard_ProxyServerGuide": {
+    "ko": "서버 이름을 입력해 주십시오."
+   },
+   "Keyboard_SearchBtn": {
+    "ko": "검색"
+   },
+   "Keyboard_SearchGuide": {
+    "ko": "검색어를 입력해 주십시오."
+   },
+   "Keyboard_UserNameGuide": {
+    "ko": "사용자 ID를 입력해 주십시오."
+   },
+   "Mii_MaiName": {
+    "ko": "유나"
+   },
+   "PageInfo_CertificateIssuer": {
+    "ko": "인증서 발급 기관"
+   },
+   "PageInfo_CertificateOwner": {
+    "ko": "인증서 발급 대상"
+   },
+   "PageInfo_CertificateRootAuthority": {
+    "ko": "루트 인증 기관"
+   },
+   "PageInfo_DialogTitle": {
+    "ko": "페이지 정보"
+   },
+   "PageInfo_HourMinuteSecond": {
+    "ko": "%H:%0M:%0S"
+   },
+   "PageInfo_PageTitle": {
+    "ko": "이름"
+   },
+   "PageInfo_Security": {
+    "ko": "보안"
+   },
+   "PageInfo_Security_IncludedInvalid": {
+    "ko": "이 페이지에는 보안 인증서의 안전성을\n확인할 수 없는 내용이 포함되어 있습니다."
+   },
+   "PageInfo_Security_IncludedNonSsl": {
+    "ko": "이 페이지에는 암호화되지\n않은 내용이 포함되어 있습니다."
+   },
+   "PageInfo_Security_Invalid": {
+    "ko": "이 페이지는 보안 인증서의\n안전성을 확인할 수 없습니다."
+   },
+   "PageInfo_Security_NonSsl": {
+    "ko": "이 페이지는 통신 내용이\n암호화되어 있지 않습니다."
+   },
+   "PageInfo_Security_Valid": {
+    "ko": "이 페이지는 통신 내용이\n암호화되어 보호됩니다."
+   },
+   "PageInfo_Url": {
+    "ko": "주소"
+   },
+   "PageInfo_ValidPeriodEnd": {
+    "ko": "만료 일자"
+   },
+   "PageInfo_ValidPeriodStart": {
+    "ko": "발급 일자"
+   },
+   "PageInfo_YearMonthDay": {
+    "ko": "%Y/%0M/%0d"
+   },
+   "ParentalLock_FailedAndQuitDialog": {
+    "ko": "비밀번호가 틀렸습니다.\n\n비밀번호를 잊어버린 경우에는 Wii U 메뉴의\n｢청소년 보호 기능｣에서\n다시 설정해 주십시오."
+   },
+   "ParentalLock_FailedDialog": {
+    "ko": "잘못된 비밀번호입니다.\n\n다시 입력해 주십시오."
+   },
+   "ParentalLock_UnlockBtn": {
+    "ko": "해제"
+   },
+   "ParentalLock_ValidParentalLock": {
+    "ko": "청소년 보호 기능에 의해\n사용이 제한된 기능입니다.\n\n제한을 해제하시겠습니까?"
+   },
+   "StartPage_Date_HourMinute": {
+    "ko": "%0H:%0M"
+   },
+   "StartPage_Date_WeekFri": {
+    "ko": "(금)"
+   },
+   "StartPage_Date_WeekMon": {
+    "ko": "(월)"
+   },
+   "StartPage_Date_WeekSat": {
+    "ko": "(토)"
+   },
+   "StartPage_Date_WeekSun": {
+    "ko": "(일)"
+   },
+   "StartPage_Date_WeekThu": {
+    "ko": "(목)"
+   },
+   "StartPage_Date_WeekTue": {
+    "ko": "(화)"
+   },
+   "StartPage_Date_WeekWed": {
+    "ko": "(수)"
+   },
+   "StartPage_FavoriteBookmark": {
+    "ko": "자주 쓰는 북마크"
+   },
+   "StartPage_ManualBtn": {
+    "ko": "설명서 보기"
+   },
+   "StartPage_Title": {
+    "ko": "시작 페이지"
+   },
+   "TextSelection_Copy": {
+    "ko": "복사"
+   },
+   "TextSelection_Search": {
+    "ko": "검색"
+   },
+   "ToolBar_Balloon_FirstInstruction": {
+    "ko": "키워드 검색은 여기예요!"
+   },
+   "ToolBar_Balloon_SearchGameTitle": {
+    "ko": "｢%ls｣ 검색!"
+   },
+   "TopBar_Config": {
+    "ko": "설정"
+   },
+   "TopBar_EnterUrl": {
+    "ko": "URL을 입력해 주십시오."
+   },
+   "TopBar_Shutdown": {
+    "ko": "종료"
+   },
+   "TvInfo_Bookmark": {
+    "ko": "GamePad로 북마크를 조작해 주십시오."
+   },
+   "TvInfo_BookmarkEdit": {
+    "ko": "북마크를 편집하고 있습니다."
+   },
+   "TvInfo_Config": {
+    "ko": "설정을 표시하고 있습니다."
+   },
+   "TvInfo_Dialog": {
+    "ko": "GamePad로 대화 상자를 조작해 주십시오."
+   },
+   "TvInfo_DropDownList": {
+    "ko": "GamePad로 항목을 선택해 주십시오."
+   },
+   "TvInfo_Error": {
+    "ko": "에러가 발생했습니다."
+   },
+   "TvInfo_InputAddr": {
+    "ko": "URL을 입력하고 있습니다."
+   },
+   "TvInfo_MediaPlayer_Pause": {
+    "ko": "비디오를 일시 정지 중입니다."
+   },
+   "TvInfo_MediaPlayer_PlayCompleted": {
+    "ko": "비디오 재생이 끝났습니다."
+   },
+   "TvInfo_PageInfo": {
+    "ko": "페이지 정보를 표시하고 있습니다."
+   },
+   "TvInfo_Search": {
+    "ko": "검색어를 입력하고 있습니다."
+   },
+   "TvInfo_TextInput": {
+    "ko": "GamePad로 텍스트를 입력해 주십시오."
+   },
+   "surf_messages_introductionPage_00": {
+    "ko": "TV와 GamePad, 두 화면으로 즐기는 인터넷\n｢인터넷 브라우저｣ 스타트 가이드\n\nWii U의 ｢인터넷 브라우저｣를 사용하면\n인터넷을 더 가깝고 편하게 즐길 수 있습니다.\n처음 사용하시는 분께 Wii U만의 기능과\n주요 사용법 등을 소개합니다."
+   },
+   "surf_messages_introductionPage_01": {
+    "ko": "｢위아래로 기울여 스크롤｣\n\n자이로 센서를 사용한\n직관적인 조작도 가능합니다.\n뒷면의 ZL・ZR 버튼을 누른 채\nGamePad를 위아래로 기울여 보십시오.\n\n(아래로 스크롤)\n\n이러한 Wii U만의 조작도\n버튼이나 터치펜 조작과 함께\n취향에 따라 이용해 주십시오."
+   },
+   "surf_messages_introductionPage_02": {
+    "ko": "｢GamePad로 간단 조작｣\n\n링크 선택이나 페이지 스크롤은\n손 안의 화면으로 조작합니다.\n좌우 스틱이나 버튼으로도 조작할 수 있습니다.\n\nWii 리모컨이나 Wii U PRO 컨트롤러도 사용할 수 있습니다."
+   },
+   "surf_messages_introductionPage_03": {
+    "ko": "｢손 안의 GamePad만으로도 즐길 수 있습니다｣\n\nTV를 사용하지 않고\nGamePad만으로도 이용할 수 있습니다.\n누군가 TV를 사용 중이어도 괜찮습니다."
+   },
+   "surf_messages_introductionPage_04": {
+    "ko": "｢TV의 큰 화면으로 즐길 수 있습니다｣\n\n페이지나 동영상을 TV에 비춰\n모두 함께 즐길 수 있습니다.\nHD 화질도 지원합니다."
+   },
+   "surf_messages_introductionPage_05": {
+    "ko": "｢확대/축소｣\n\n오른쪽 스틱 또는\nGamePad 화면 안의 버튼으로 확대・축소.\n보기 편하게 표시할 수 있습니다."
+   },
+   "surf_messages_introductionPage_06": {
+    "ko": "｢이런 것도 할 수 있습니다 (1)｣\n\nTV에 사진이나 동영상을 표시하는 동안\nGamePad로 다음 장면을 고를 수 있습니다."
+   },
+   "surf_messages_introductionPage_07": {
+    "ko": "｢이런 것도 할 수 있습니다 (2)｣\n\nX 버튼을 누르면\n커튼과 드럼 롤 연출과 함께\n소중한 사진이나 동영상을 보여 줄 수 있습니다.\n"
+   },
+   "surf_messages_introductionPage_08": {
+    "ko": "｢빠르게 불러내어 간편하고 편리하게｣\n\n게임을 플레이하는 중에도\nGamePad의 HOME 버튼을 눌러\n언제든 불러낼 수 있습니다.\n게임 공략법을 찾아보는 등\n편하게 이용하실 수 있습니다.\n"
+   },
+   "surf_messages_introductionPage_09": {
+    "ko": "Wii U ｢인터넷 브라우저｣가 어떤 것인지\n대략 이해하셨습니까?\n\n그럼 인터넷을 즐겨 보십시오!\n\n→닌텐도 홈페이지로\n→궁금한 것 찾아보기(검색): 돋보기 아이콘을 터치해 주십시오\n\n→｢인터넷 브라우저｣의 주요 사양\n\n→처음부터 보기\n"
+   },
+   "surf_messages_introductionPage_10": {
+    "ko": "｢인터넷 브라우저｣의 주요 사양\n\n브라우저 엔진\nNetFront® Browser NX v2.1\n유저 에이전트\nMozilla/5.0 (Nintendo WiiU) AppleWebKit/534.52 (KHTML, like Gecko)\nNX/*** NintendoBrowser/***.JP\n※***에는 버전 정보가 기재됩니다.\n지원 프로토콜\nHTTP1.0/HTTP1.1/SSL3.0/TLS1.0/TLS1.1/TLS1.2\n지원하는 웹 표준\nHTML4.01/HTML5/XHTML1.1/CSS1/CSS2.1/CSS3의 일부\nDOM1-3/ECMAScript/XMLHttpRequest/canvas/Video/Web Storage의 일부\nWeb Messaging/Server-Sent Events/Device Orientation/WOFF/SVG\n지원하는 이미지 포맷\nbmp/gif/ico/jpeg/png/svg\n※단, 표시할 수 없는 이미지도 있습니다.\n지원하는 동영상 포맷・코덱\n○포맷\nMP4, M3U8+TS(HTTPLiveStreaming)\n※단, 재생할 수 없는 경우도 있습니다.\n○비디오/오디오 코덱\no 비디오: H.264 - MPEG-4 AVC Video\n프로파일: Baseline, Main, High(참조 프레임 수는 7 이내로 제한)\n레벨: Level 1 - Level 4.2\n해상도: 64x64~1980x1088\no 오디오: AAC - ISO/IEC 14496-3 MPEG-4 AAC\n프로파일: Low Complexity(LC)\n채널: 1(mono)~2(stereo)\n주파수: 8000~48000Hz\n※단, 재생할 수 없는 경우도 있습니다.\n플러그인\nAdobe Flash 등의 플러그인은 지원하지 않습니다.\n터치 이벤트\ntouchstart, touchend, touchmove, touchcancel 중 1점만 지원합니다.\n해상도\n지정이 없으면 가로 폭 980px로 HTML을 레이아웃합니다.\nHTML의 <head>...</head> 안에서 viewport의 width, height 지정과 user-scalable에 의한 스케일링 허용 지정이 가능합니다.\n• \"width=device-width\"로 가로 폭 854px 표시가 가능해집니다.\n• \"height=device-height\"로 세로 길이 448px 표시가 가능해집니다.\n• \"user-scalable=no\"로 확대/축소를 억제할 수 있습니다.\n예) <meta name=\"viewport\" content=\"width=device-width, user-scalable=no\" />\n이미지/동영상 저장・업로드\n지원하지 않습니다.\n탭\n6개까지 지원.\n\n\n→웹사이트 제작자용 ｢인터넷 브라우저｣의 확장 기능에 대해\n",
+    "ko_EU": "인터넷 브라우저 주요 사양\n\n브라우저 엔진\nNetFront® Browser NX v2.1\n\n유저 에이전트\nMozilla/5.0 (Nintendo WiiU) AppleWebKit/534.52 (KHTML, like Gecko) NX/{{Version No}} NintendoBrowser/{{Version No}}.EU\n\n지원 프로토콜\nHTTP1.0, HTTP1.1, SSL3.0, TLS1.0, TLS1.1, TLS1.2\n\n웹 표준\nHTML4.01, HTML5, XHTML1.1, CSS1, CSS2.1, CSS3 (일부 기능)\n\nDOM levels 1-3, ECMAScript, XMLHttp Request, Canvas Element, Video Element, Web Storage (일부 기능),\nWeb Messaging, Server-Sent Events, Device Orientation, WOFF, SVG\n\n이미지 포맷\nBMP, GIF, ICO, JPEG, PNG, SVG\n(표시할 수 없는 이미지도 있습니다.)\n\n지원하는 동영상 포맷과 코덱\n\n포맷\nMP4, M3U8 및 TS (HTTP Live Streaming) (재생할 수 없는 동영상도 있습니다.)\n\n비디오/오디오 코덱\n비디오: H.264/MPEG-4 AVC Video (재생할 수 없는 동영상도 있습니다.)\n프로파일: Baseline, Main, High (참조 프레임은 최대 7개로 제한)\n레벨: Level 1 - Level 4.2\n해상도: 64x64 ~ 1980x1088\n\n오디오: AAC-ISO, IEC 14496-3, MPEG-4, AAC (재생할 수 없는 오디오도 있습니다.)\n프로파일: Low Complexity (LC)\n채널: 1(mono) ~ 2(stereo)\n주파수: 8000 ~ 48000Hz\n\n플러그인\nAdobe® Flash® 등의 플러그인은 지원하지 않습니다.\n\n터치 이벤트\ntouchstart, touchend, touchmove, touchcancel 중 한 번에 하나만 지원합니다.\n\n화면 해상도\n지정이 없으면 가로 폭 980px 레이아웃이 됩니다. HTML의 <head>...</head> 안에서 viewport의 가로/세로 폭을 지정하고, user-scalable 메타 태그로 스케일링 허용 여부를 지정할 수 있습니다.\n\n• \"width=device-width\"로 가로 폭 854px 표시가 가능합니다.\n• \"height=device-height\"로 세로 길이 448px 표시가 가능합니다.\n•\"user-scalable=no\"로 최대/최소 배율을 제한할 수 있습니다.\n\n(예) <meta name=\"viewport\" content=\"width=device-width, user-scalable=no\"/>\n\n이미지/동영상 저장・업로드\n지원하지 않습니다.\n\n탭\n동시에 6개까지 열 수 있습니다.\n\n→웹 디자이너용 확장 기능에 대해",
+    "ko_US": "인터넷 브라우저 주요 사양\n\n브라우저 엔진\nNetFront® Browser NX v2.1\n\n유저 에이전트\nMozilla/5.0 (Nintendo WiiU) AppleWebKit/534.52 (KHTML, like Gecko) NX/{{Version No}} NintendoBrowser/{{Version No}}.US\n\n지원 프로토콜\nHTTP1.0, HTTP1.1, SSL3.0, TLS1.0, TLS1.1, TLS1.2\n\n웹 표준\nHTML4.01, HTML5, XHTML1.1, CSS1, CSS2.1, CSS3 (일부 기능)\n\nDOM levels 1-3, ECMAScript, XMLHttp Request, Canvas Element, Video Element, Web Storage (일부 기능),\nWeb Messaging, Server-Sent Events, Device Orientation, WOFF, SVG\n\n이미지 포맷\nBMP, GIF, ICO, JPEG, PNG, SVG\n(표시할 수 없는 이미지도 있습니다.)\n\n지원하는 동영상 포맷과 코덱\n\n포맷\nMP4, M3U8 및 TS (HTTP Live Streaming) (재생할 수 없는 동영상도 있습니다.)\n\n비디오/오디오 코덱\n비디오: H.264/MPEG-4 AVC Video (재생할 수 없는 동영상도 있습니다.)\n프로파일: Baseline, Main, High (참조 프레임은 최대 7개로 제한)\n레벨: Level 1 - Level 4.2\n해상도: 64x64 ~ 1980x1088\n\n오디오: AAC-ISO, IEC 14496-3, MPEG-4, AAC (재생할 수 없는 오디오도 있습니다.)\n프로파일: Low Complexity (LC)\n채널: 1(mono) ~ 2(stereo)\n주파수: 8000 ~ 48000Hz\n\n플러그인\nAdobe® Flash® 등의 플러그인은 지원하지 않습니다.\n\n터치 이벤트\ntouchstart, touchend, touchmove, touchcancel 중 한 번에 하나만 지원합니다.\n\n화면 해상도\n지정이 없으면 가로 폭 980px 레이아웃이 됩니다. HTML의 <head>...</head> 안에서 viewport의 가로/세로 폭을 지정하고, user-scalable 메타 태그로 스케일링 허용 여부를 지정할 수 있습니다.\n\n• \"width=device-width\"로 가로 폭 854px 표시가 가능합니다.\n• \"height=device-height\"로 세로 길이 448px 표시가 가능합니다.\n•\"user-scalable=no\"로 최대/최소 배율을 제한할 수 있습니다.\n\n(예) <meta name=\"viewport\" content=\"width=device-width, user-scalable=no\"/>\n\n이미지/동영상 저장・업로드\n지원하지 않습니다.\n\n탭\n동시에 6개까지 열 수 있습니다.\n\n→웹 디자이너용 확장 기능에 대해"
+   }
+  },
+  "content/initial.oma | message/{L}/wave.msbt": {
+   "ErrorMessage_Shutdown": {
+    "ko": "예기치 못한 에러가 발생하여 종료합니다."
+   },
+   "Wave_DRCremind": {
+    "ko": "Wii U GamePad로 설정을 진행해 주십시오."
+   }
+  }
+ }
+}

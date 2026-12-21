@@ -1,0 +1,732 @@
+{
+ "masters": {
+  "miiverse/Logo_JP.png": {
+   "sha1": "4fca9d824821d428300aabf57625e1f60d544b37",
+   "size": [
+    600,
+    150
+   ]
+  },
+  "eshop/Logo_JP.png": {
+   "sha1": "34fe067fd83674c2f50d71df86412997db59b078",
+   "size": [
+    600,
+    150
+   ]
+  },
+  "browser/SurfLogo_JP.png": {
+   "sha1": "c04f50c790968ffc8df65191e1bbb97a91adb6d1",
+   "size": [
+    400,
+    100
+   ]
+  },
+  "transfer/bootTvTex.png": {
+   "sha1": "1d3fd139030ce0a8c44bd1580e22d3720317f12d",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  "transfer/bootDrcTex.png": {
+   "sha1": "371fc4f3cf8aa90e81dfb73ba3feaeadd09d17f1",
+   "size": [
+    854,
+    480
+   ]
+  },
+  "system-settings/Wagon_00.png": {
+   "sha1": "7c59fffd4aaae4cd645d9b3e1d64d1b96e3f44d9",
+   "size": [
+    427,
+    240
+   ]
+  },
+  "system-settings/topmenu_001A0.png": {
+   "sha1": "fe771975d4172f3b89a17dc7c47979e52a4e6c55",
+   "size": [
+    854,
+    480
+   ]
+  },
+  "system-settings/caffeine_001A0.png": {
+   "sha1": "6f1cd302bb2c920fa1deb35453c78118532c14fe",
+   "size": [
+    854,
+    480
+   ]
+  },
+  "system-settings/caffeine_001A1.png": {
+   "sha1": "8ed80f6d16e7ef3f093913063f4fdd69e0c47ad1",
+   "size": [
+    854,
+    480
+   ]
+  },
+  "system-settings/caffeineinvisible_002A0.png": {
+   "sha1": "beb15d4a5cf65d8e5ffb3b1d6d5edb3b7688b41c",
+   "size": [
+    854,
+    480
+   ]
+  },
+  "system-settings/caffeinepushtime_001A0.png": {
+   "sha1": "a7c91f12248cf636401f874084d97a108a9889a2",
+   "size": [
+    854,
+    480
+   ]
+  },
+  "system-settings/connectdetail_001A0.png": {
+   "sha1": "b656c671b5ae23a4882d0ac2dcb8de09f471628c",
+   "size": [
+    854,
+    480
+   ]
+  },
+  "system-settings/connectdetail_023A0.png": {
+   "sha1": "d144c5c2b952fbc20a0eef5b970fa1c04744f2df",
+   "size": [
+    854,
+    480
+   ]
+  },
+  "system-settings/connection_003A0.png": {
+   "sha1": "04fe79bb364169dce5933c09789225b1e0051cc0",
+   "size": [
+    854,
+    480
+   ]
+  },
+  "system-settings/connectothers_001A0.png": {
+   "sha1": "e65e9b5d0ddcbc0911a0d593f78c0fcfd12e80ea",
+   "size": [
+    854,
+    480
+   ]
+  },
+  "system-settings/connectwps_001A0.png": {
+   "sha1": "c198bb2f4edc87ddd8e73d877cf46eeb7f5e94ad",
+   "size": [
+    854,
+    480
+   ]
+  },
+  "system-settings/datamanage_001A0.png": {
+   "sha1": "3599c25ac327f6514175f780260c53b56ed09730",
+   "size": [
+    854,
+    480
+   ]
+  },
+  "system-settings/datetime_001A0.png": {
+   "sha1": "c76eb505d3f51433772116453c904f366c0abf1c",
+   "size": [
+    854,
+    480
+   ]
+  },
+  "system-settings/datetime_002A0.png": {
+   "sha1": "817efd2d7492e49a88abd4573791d04c0e2b58e8",
+   "size": [
+    854,
+    480
+   ]
+  },
+  "system-settings/drcsound_001A0.png": {
+   "sha1": "af80b06fe4e66b4aa4a9b477004b388641734c31",
+   "size": [
+    854,
+    480
+   ]
+  },
+  "system-settings/drc_002A0.png": {
+   "sha1": "f631dc76a4fd0a272403b94606c8c663007a955d",
+   "size": [
+    854,
+    480
+   ]
+  },
+  "system-settings/drc_002A1.png": {
+   "sha1": "1065303ed0bd2836efa415688f9a959a46d90ac3",
+   "size": [
+    854,
+    480
+   ]
+  },
+  "system-settings/hbmled_004A0.png": {
+   "sha1": "894a3e6f73731bbe784630fc4da2d3ba1693dce6",
+   "size": [
+    854,
+    480
+   ]
+  },
+  "system-settings/internet_001A0.png": {
+   "sha1": "e27996290fc803a54f6be43a4bea2ecec9482a59",
+   "size": [
+    854,
+    480
+   ]
+  },
+  "system-settings/internet_001A1.png": {
+   "sha1": "72b2a0260be1208ff48e2d250eb39c5a5d6dcea8",
+   "size": [
+    854,
+    480
+   ]
+  },
+  "system-settings/power_001A0.png": {
+   "sha1": "052e9f67fbc87a803b908878f76591e87a731cf6",
+   "size": [
+    854,
+    480
+   ]
+  },
+  "system-settings/savedata_001A0.png": {
+   "sha1": "9e7a4b9c6bc961bdd07f216b8db715765941b828",
+   "size": [
+    854,
+    480
+   ]
+  },
+  "system-settings/savedata_004A0.png": {
+   "sha1": "a11ffd54327027f22342a4733298aa6435584f76",
+   "size": [
+    854,
+    480
+   ]
+  },
+  "system-settings/savedata_006_topA0.png": {
+   "sha1": "ad3f1cee343405eafb5c3fe65929a57c573796e7",
+   "size": [
+    854,
+    480
+   ]
+  },
+  "system-settings/sensorbar_001A0.png": {
+   "sha1": "5b8c25a91c3e0a03492a0a07136f1d2a45226171",
+   "size": [
+    854,
+    480
+   ]
+  },
+  "system-settings/wagonu_001A0.png": {
+   "sha1": "3882f2e5a6c4767a5d6713bf08df0698055725eb",
+   "size": [
+    854,
+    480
+   ]
+  },
+  "system-settings/tv_004A0.png": {
+   "sha1": "80e42a75ed00706d09f067aeec5abb8d5f7cf31f",
+   "size": [
+    854,
+    480
+   ]
+  },
+  "system-settings/tv_004A1.png": {
+   "sha1": "f03c4669b0277dfd179d58f3ffb3f6b6acc58afd",
+   "size": [
+    854,
+    480
+   ]
+  },
+  "system-settings/tvsound_001A0.png": {
+   "sha1": "771db3044a50aa33d34aa3ed63de854437d50cca",
+   "size": [
+    854,
+    480
+   ]
+  },
+  "system-settings/Wagon_01.png": {
+   "sha1": "1d56b3e1ee309bf793baa5a58526b572d7807585",
+   "size": [
+    427,
+    240
+   ]
+  },
+  "system-settings/TrollWiiU_01.png": {
+   "sha1": "f4e4c1c0529f012972b5d0bcdf9d13177e1f667f",
+   "size": [
+    560,
+    500
+   ]
+  },
+  "system-settings/troll_007A0.png": {
+   "sha1": "c8197fc79158716865588d96ce6b61f90f4681e4",
+   "size": [
+    510,
+    400
+   ]
+  },
+  "parental-controls/pcontroldetail_001A0.png": {
+   "sha1": "4c2d1ff3c8e9117b1b6fc28976ab2107d1789e4c",
+   "size": [
+    854,
+    480
+   ]
+  },
+  "parental-controls/pcontrol_009A0.png": {
+   "sha1": "0732bcd167af76a42393154576a1474232220ea1",
+   "size": [
+    854,
+    480
+   ]
+  },
+  "user-settings/acsCreateLA_GuideToNA_001A0.png": {
+   "sha1": "77aca315bd60221d05cfbc8c28985bbf0bf5fc47",
+   "size": [
+    854,
+    480
+   ]
+  },
+  "user-settings/acsCreateLA_GuideToNA_001A1.png": {
+   "sha1": "54ddf984a864bd7a12d23745fc7b666180bdfff6",
+   "size": [
+    854,
+    480
+   ]
+  },
+  "user-settings/acsCreateLA_GuideToNA_001A2.png": {
+   "sha1": "9c049b916c8b490f8312ae11ac4f0319938ccef6",
+   "size": [
+    854,
+    480
+   ]
+  },
+  "user-settings/acsCreateLA_GuideToNA_001A3.png": {
+   "sha1": "59d02781bfe458d7dde5828601390a4244496850",
+   "size": [
+    854,
+    480
+   ]
+  },
+  "user-settings/acsCreateNA_birthday_001A0.png": {
+   "sha1": "bb085a7e74888f57df105552a94a79a7eb2c29f7",
+   "size": [
+    854,
+    480
+   ]
+  },
+  "user-settings/acsCreateNA_country_001A0.png": {
+   "sha1": "bab57adcd7463bd66036d6925902ec901d715f92",
+   "size": [
+    854,
+    480
+   ]
+  },
+  "user-settings/acsCreateNA_timezone_001A0.png": {
+   "sha1": "dc7506fdd4834324d69e3b00cc245391559630f8",
+   "size": [
+    854,
+    480
+   ]
+  },
+  "user-settings/acsCreate_menu_001A0.png": {
+   "sha1": "d9635c7fffe0774ae7085ccc30515cc4a6b1206f",
+   "size": [
+    854,
+    480
+   ]
+  },
+  "user-settings/acsCreate_sys1_001A0.png": {
+   "sha1": "24114b01010d8d8cbfa4fcb8cb1780574f38ccf3",
+   "size": [
+    854,
+    480
+   ]
+  },
+  "user-settings/acsSetting_LAmenu_001A0.png": {
+   "sha1": "31ce776ee67c068df74b2fb71cc4fa6833122656",
+   "size": [
+    854,
+    480
+   ]
+  },
+  "user-settings/acsSetting_LAnet_003A0.png": {
+   "sha1": "5a02de26cf07a7b756f6c22633dbea57a936627c",
+   "size": [
+    854,
+    480
+   ]
+  },
+  "user-settings/acsSetting_NAmenu_001A0.png": {
+   "sha1": "8bb7b2fa7ce2c0534adbf1cd02658e23c0a6e170",
+   "size": [
+    854,
+    480
+   ]
+  },
+  "user-settings/acsSetting_passMenu_001A0.png": {
+   "sha1": "4df2e6f9833f8025c410f09eb9ecf0d61d1de9b4",
+   "size": [
+    854,
+    480
+   ]
+  },
+  "user-settings/acsCreateLA_GuideToNA_003.png": {
+   "sha1": "740f607283fe1b77401a168a77501ecc84432663",
+   "size": [
+    820,
+    300
+   ]
+  },
+  "user-settings/acsLinkCheckNavi_guide_005.png": {
+   "sha1": "1c57f15e0276da84ac0cd20aafca5aa825adb393",
+   "size": [
+    970,
+    230
+   ]
+  },
+  "user-settings/acsLinkCheckNavi_guide_006.png": {
+   "sha1": "2d5a8d2d9df5df1286fd2a7093875c05e90118b6",
+   "size": [
+    970,
+    230
+   ]
+  },
+  "wiiu-menu/acsCreateNA_birthday_001A0.png": {
+   "sha1": "ec828cb7f44919d6fe4818663d66e0511908e03b",
+   "size": [
+    854,
+    480
+   ]
+  },
+  "mii-studio/GuiAccountGuideTv.png": {
+   "sha1": "eb7bcc365c92c62c361457b8083537e028eeb9b9",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  "mii-studio/GuiFirstMakeMiiGuideTv.png": {
+   "sha1": "4ce146c5d3e4ca0c6465c0dba52ff19fbe00a9c2",
+   "size": [
+    650,
+    366
+   ]
+  },
+  "mii-studio/GuiMakeMiiGuideTv.png": {
+   "sha1": "c24f92aae2df7e32756c69b50459350443517414",
+   "size": [
+    650,
+    366
+   ]
+  },
+  "mii-studio/GuiQrJpgGuideTv.png": {
+   "sha1": "d0707f56ff3a7b8969aed7cf3c2de94ea75f7d89",
+   "size": [
+    650,
+    366
+   ]
+  },
+  "mii-studio/GuiTopGuideTv.png": {
+   "sha1": "3eae59ba6eaa6d5090e4f1f124c638f1dbbe8f8b",
+   "size": [
+    650,
+    366
+   ]
+  },
+  "mii-studio/GuideDrcBtm_01.png": {
+   "sha1": "a8a4a5935e5e52faab2e8907c45b5744c17a7ab1",
+   "size": [
+    320,
+    240
+   ]
+  },
+  "mii-studio/GuideDrcBtm_02.png": {
+   "sha1": "0df97ea2350fa79d2984bf9da2c7b093e61a0041",
+   "size": [
+    320,
+    240
+   ]
+  },
+  "mii-studio/GuideDrcBtm_03.png": {
+   "sha1": "6a96776af15fea049dd46ff3191ce6e469734ed3",
+   "size": [
+    320,
+    240
+   ]
+  },
+  "mii-studio/GuideDrcBtm_04.png": {
+   "sha1": "56474470c249e5c33eb599ae6efd81901e6f01af",
+   "size": [
+    320,
+    240
+   ]
+  },
+  "mii-studio/GuideDrcBtm_05.png": {
+   "sha1": "6c5e0edb9015c2ae72508bca253c78a4a7db7e91",
+   "size": [
+    320,
+    240
+   ]
+  },
+  "mii-studio/GuideDrcBtm_06.png": {
+   "sha1": "3083aa2904dbf5b1ccfcf029b176318423c2279c",
+   "size": [
+    320,
+    240
+   ]
+  },
+  "mii-studio/GuideDrcBtm_07.png": {
+   "sha1": "98e806e43527e26aa5f4726767fa9746d8e9a6c7",
+   "size": [
+    320,
+    240
+   ]
+  },
+  "mii-studio/GuideTv_01.png": {
+   "sha1": "49d4b52daf382a96e50eecce3208e8e39d954fdd",
+   "size": [
+    422,
+    584
+   ]
+  },
+  "mii-studio/GuideTv_02.png": {
+   "sha1": "946ef84f84fe71af8ebdb017f1a522bc79aa9bf1",
+   "size": [
+    422,
+    584
+   ]
+  },
+  "mii-studio/GuideTv_03.png": {
+   "sha1": "9f23a5b2bf3891e64bab1c02f6f5d01b400d6165",
+   "size": [
+    422,
+    584
+   ]
+  },
+  "mii-studio/GuideTv_04.png": {
+   "sha1": "7256d2eb2dc5fcaf009b8a7629d82fcb0d4c8d34",
+   "size": [
+    422,
+    584
+   ]
+  },
+  "mii-studio/GuideTv_05.png": {
+   "sha1": "2e59accc1c99430fa0f83e54ab202f8268387112",
+   "size": [
+    422,
+    584
+   ]
+  },
+  "mii-studio/GuideTv_06.png": {
+   "sha1": "a80514e2ce96176b83d3e21417ce382e4f47aeff",
+   "size": [
+    422,
+    584
+   ]
+  },
+  "mii-studio/GuideTv_07.png": {
+   "sha1": "d285b74a80e079a46270c6d63c0ef324d70e2dd4",
+   "size": [
+    422,
+    584
+   ]
+  },
+  "tvii/ampmJP.png": {
+   "sha1": "843cfcc50470611ce731514c0bea36206ef093e3",
+   "size": [
+    120,
+    100
+   ]
+  },
+  "tvii/ampmUsEn.png": {
+   "sha1": "73a5172d0e91f313e85b36abfdb03bcd12d29a0f",
+   "size": [
+    256,
+    62
+   ]
+  },
+  "tvii/monthJP.png": {
+   "sha1": "6d2f2f754a4f744ee3aa5ea5ab95742accae0124",
+   "size": [
+    80,
+    80
+   ]
+  },
+  "tvii/dayJP.png": {
+   "sha1": "dc115db5f37a2cd1be63e3c36e7ab19cd4185349",
+   "size": [
+    80,
+    80
+   ]
+  },
+  "tvii/vino_logo_380_JP.png": {
+   "sha1": "a9c24062de81981bd0ec466255a3a054de7059eb",
+   "size": [
+    380,
+    80
+   ]
+  },
+  "tvii/vino_logo_490_JP.png": {
+   "sha1": "7c1b67fe4cca9f955f4b611447ceb2d7b1190fc7",
+   "size": [
+    490,
+    104
+   ]
+  },
+  "tvii/week_JP.png": {
+   "sha1": "a32c223f84bde6531cbd79e2d0b140a0b14ba1e5",
+   "size": [
+    100,
+    630
+   ]
+  },
+  "tvii/week_US.png": {
+   "sha1": "ab908eb1684ca219e470821356bdcd1b6f7cd11d",
+   "size": [
+    196,
+    490
+   ]
+  }
+ },
+ "specs": {
+  "00050030-1001600a/logo": "miiverse/Logo_JP.png",
+  "00050030-1001400a/logo": "eshop/Logo_JP.png",
+  "00050030-1001200a/logo": "browser/SurfLogo_JP.png",
+  "00050010-10062000/boot-tv": "transfer/bootTvTex.png",
+  "00050010-10062000/boot-drc": "transfer/bootDrcTex.png",
+  "00050010-10047000/set2-wagon00-jp": "system-settings/Wagon_00.png",
+  "00050010-10047000/tvcap-topmenu_001A0": "system-settings/topmenu_001A0.png",
+  "00050010-10047000/tvcap-topmenu_003A0": "system-settings/topmenu_001A0.png",
+  "00050010-10047000/tvcap-caffeine_001A0": "system-settings/caffeine_001A0.png",
+  "00050010-10047000/tvcap-caffeine_001A1": "system-settings/caffeine_001A1.png",
+  "00050010-10047000/tvcap-caffeineinvisible_002A0": "system-settings/caffeineinvisible_002A0.png",
+  "00050010-10047000/tvcap-caffeinepushtime_001A0": "system-settings/caffeinepushtime_001A0.png",
+  "00050010-10047000/tvcap-connectdetail_001A0": "system-settings/connectdetail_001A0.png",
+  "00050010-10047000/tvcap-connectdetail_023A0": "system-settings/connectdetail_023A0.png",
+  "00050010-10047000/tvcap-connection_003A0": "system-settings/connection_003A0.png",
+  "00050010-10047000/tvcap-connectothers_001A0": "system-settings/connectothers_001A0.png",
+  "00050010-10047000/tvcap-connectwps_001A0": "system-settings/connectwps_001A0.png",
+  "00050010-10047000/tvcap-datamanage_001A0": "system-settings/datamanage_001A0.png",
+  "00050010-10047000/tvcap-datetime_001A0": "system-settings/datetime_001A0.png",
+  "00050010-10047000/tvcap-datetime_002A0": "system-settings/datetime_002A0.png",
+  "00050010-10047000/tvcap-drcsound_001A0": "system-settings/drcsound_001A0.png",
+  "00050010-10047000/tvcap-drc_002A0": "system-settings/drc_002A0.png",
+  "00050010-10047000/tvcap-drc_002A1": "system-settings/drc_002A1.png",
+  "00050010-10047000/tvcap-hbmled_004A0": "system-settings/hbmled_004A0.png",
+  "00050010-10047000/tvcap-internet_001A0": "system-settings/internet_001A0.png",
+  "00050010-10047000/tvcap-internet_001A1": "system-settings/internet_001A1.png",
+  "00050010-10047000/tvcap-power_001A0": "system-settings/power_001A0.png",
+  "00050010-10047000/tvcap-savedata_001A0": "system-settings/savedata_001A0.png",
+  "00050010-10047000/tvcap-savedata_004A0": "system-settings/savedata_004A0.png",
+  "00050010-10047000/tvcap-savedata_006_topA0": "system-settings/savedata_006_topA0.png",
+  "00050010-10047000/tvcap-sensorbar_001A0": "system-settings/sensorbar_001A0.png",
+  "00050010-10047000/tvcap-wagonu_001A0": "system-settings/wagonu_001A0.png",
+  "00050010-10047000/tvcap-tv_004A0": "system-settings/tv_004A0.png",
+  "00050010-10047000/tvcap-tv_004A1": "system-settings/tv_004A1.png",
+  "00050010-10047000/tvcap-tvsound_001A0": "system-settings/tvsound_001A0.png",
+  "00050010-10047000/set2-wagon_01": "system-settings/Wagon_01.png",
+  "00050010-10047000/set2-trollwiiu_01": "system-settings/TrollWiiU_01.png",
+  "00050010-10047000/tvcap-troll_007A0": "system-settings/troll_007A0.png",
+  "00050010-10047000/tvcap-firstboot_017A0": "system-settings/troll_007A0.png",
+  "00050010-10048000/pcl-pcontroldetail_001A0": "parental-controls/pcontroldetail_001A0.png",
+  "00050010-10048000/pcl-pcontrol_009A0": "parental-controls/pcontrol_009A0.png",
+  "00050010-10049000/acstv-acsCreateLA_GuideToNA_001A0": "user-settings/acsCreateLA_GuideToNA_001A0.png",
+  "00050010-10049000/acstv-acsLinkingNavi_intro_002A0": "user-settings/acsCreateLA_GuideToNA_001A0.png",
+  "00050010-10049000/acstv-acsCreateLA_GuideToNA_001A1": "user-settings/acsCreateLA_GuideToNA_001A1.png",
+  "00050010-10049000/acstv-acsLinkingNavi_intro_002A1": "user-settings/acsCreateLA_GuideToNA_001A1.png",
+  "00050010-10049000/acstv-acsCreateLA_GuideToNA_001A2": "user-settings/acsCreateLA_GuideToNA_001A2.png",
+  "00050010-10049000/acstv-acsLinkingNavi_intro_002A2": "user-settings/acsCreateLA_GuideToNA_001A2.png",
+  "00050010-10049000/acstv-acsCreateLA_GuideToNA_001A3": "user-settings/acsCreateLA_GuideToNA_001A3.png",
+  "00050010-10049000/acstv-acsLinkingNavi_intro_002A3": "user-settings/acsCreateLA_GuideToNA_001A3.png",
+  "00050010-10049000/acstv-acsCreateNA_birthday_001A0": "user-settings/acsCreateNA_birthday_001A0.png",
+  "00050010-10049000/acstv-acsCreateNA_country_001A0": "user-settings/acsCreateNA_country_001A0.png",
+  "00050010-10049000/acstv-acsCreateNA_timezone_001A0": "user-settings/acsCreateNA_timezone_001A0.png",
+  "00050010-10049000/acstv-acsCreate_menu_001A0": "user-settings/acsCreate_menu_001A0.png",
+  "00050010-10049000/acstv-acsCreate_sys1_001A0": "user-settings/acsCreate_sys1_001A0.png",
+  "00050010-10049000/acstv-acsSetting_LAmenu_001A0": "user-settings/acsSetting_LAmenu_001A0.png",
+  "00050010-10049000/acstv-acsSetting_LAnet_003A0": "user-settings/acsSetting_LAnet_003A0.png",
+  "00050010-10049000/acstv-acsSetting_NAmenu_001A0": "user-settings/acsSetting_NAmenu_001A0.png",
+  "00050010-10049000/acstv-acsSetting_passMenu_001A0": "user-settings/acsSetting_passMenu_001A0.png",
+  "00050010-10049000/acsnavi-acsCreateLA_GuideToNA_003": "user-settings/acsCreateLA_GuideToNA_003.png",
+  "00050010-10049000/acsnavi-acsLinkCheckNavi_guide_005": "user-settings/acsLinkCheckNavi_guide_005.png",
+  "00050010-10049000/acsnavi-acsLinkCheckNavi_guide_006": "user-settings/acsLinkCheckNavi_guide_006.png",
+  "00050010-10040000/set2-wagon00-jp": "system-settings/Wagon_00.png",
+  "00050010-10040000/tvcap-topmenu_001A0": "system-settings/topmenu_001A0.png",
+  "00050010-10040000/tvcap-topmenu_003A0": "system-settings/topmenu_001A0.png",
+  "00050010-10040000/tvcap-caffeine_001A0": "system-settings/caffeine_001A0.png",
+  "00050010-10040000/tvcap-caffeine_001A1": "system-settings/caffeine_001A1.png",
+  "00050010-10040000/tvcap-caffeineinvisible_002A0": "system-settings/caffeineinvisible_002A0.png",
+  "00050010-10040000/tvcap-caffeinepushtime_001A0": "system-settings/caffeinepushtime_001A0.png",
+  "00050010-10040000/tvcap-connectdetail_001A0": "system-settings/connectdetail_001A0.png",
+  "00050010-10040000/tvcap-connectdetail_023A0": "system-settings/connectdetail_023A0.png",
+  "00050010-10040000/tvcap-connection_003A0": "system-settings/connection_003A0.png",
+  "00050010-10040000/tvcap-connectothers_001A0": "system-settings/connectothers_001A0.png",
+  "00050010-10040000/tvcap-connectwps_001A0": "system-settings/connectwps_001A0.png",
+  "00050010-10040000/tvcap-datamanage_001A0": "system-settings/datamanage_001A0.png",
+  "00050010-10040000/tvcap-datetime_001A0": "system-settings/datetime_001A0.png",
+  "00050010-10040000/tvcap-datetime_002A0": "system-settings/datetime_002A0.png",
+  "00050010-10040000/tvcap-drcsound_001A0": "system-settings/drcsound_001A0.png",
+  "00050010-10040000/tvcap-drc_002A0": "system-settings/drc_002A0.png",
+  "00050010-10040000/tvcap-drc_002A1": "system-settings/drc_002A1.png",
+  "00050010-10040000/tvcap-hbmled_004A0": "system-settings/hbmled_004A0.png",
+  "00050010-10040000/tvcap-internet_001A0": "system-settings/internet_001A0.png",
+  "00050010-10040000/tvcap-internet_001A1": "system-settings/internet_001A1.png",
+  "00050010-10040000/tvcap-power_001A0": "system-settings/power_001A0.png",
+  "00050010-10040000/tvcap-savedata_001A0": "system-settings/savedata_001A0.png",
+  "00050010-10040000/tvcap-savedata_004A0": "system-settings/savedata_004A0.png",
+  "00050010-10040000/tvcap-savedata_006_topA0": "system-settings/savedata_006_topA0.png",
+  "00050010-10040000/tvcap-sensorbar_001A0": "system-settings/sensorbar_001A0.png",
+  "00050010-10040000/tvcap-wagonu_001A0": "system-settings/wagonu_001A0.png",
+  "00050010-10040000/tvcap-tv_004A0": "system-settings/tv_004A0.png",
+  "00050010-10040000/tvcap-tv_004A1": "system-settings/tv_004A1.png",
+  "00050010-10040000/tvcap-tvsound_001A0": "system-settings/tvsound_001A0.png",
+  "00050010-10040000/set2-wagon_01": "system-settings/Wagon_01.png",
+  "00050010-10040000/set2-trollwiiu_01": "system-settings/TrollWiiU_01.png",
+  "00050010-10040000/tvcap-troll_007A0": "system-settings/troll_007A0.png",
+  "00050010-10040000/tvcap-firstboot_017A0": "system-settings/troll_007A0.png",
+  "00050010-10040000/acstv-acsCreateLA_GuideToNA_001A0": "user-settings/acsCreateLA_GuideToNA_001A0.png",
+  "00050010-10040000/acstv-acsLinkingNavi_intro_002A0": "user-settings/acsCreateLA_GuideToNA_001A0.png",
+  "00050010-10040000/acstv-acsCreateLA_GuideToNA_001A1": "user-settings/acsCreateLA_GuideToNA_001A1.png",
+  "00050010-10040000/acstv-acsLinkingNavi_intro_002A1": "user-settings/acsCreateLA_GuideToNA_001A1.png",
+  "00050010-10040000/acstv-acsCreateLA_GuideToNA_001A2": "user-settings/acsCreateLA_GuideToNA_001A2.png",
+  "00050010-10040000/acstv-acsLinkingNavi_intro_002A2": "user-settings/acsCreateLA_GuideToNA_001A2.png",
+  "00050010-10040000/acstv-acsCreateLA_GuideToNA_001A3": "user-settings/acsCreateLA_GuideToNA_001A3.png",
+  "00050010-10040000/acstv-acsLinkingNavi_intro_002A3": "user-settings/acsCreateLA_GuideToNA_001A3.png",
+  "00050010-10040000/acstv-acsCreateNA_birthday_001A0_10040": "wiiu-menu/acsCreateNA_birthday_001A0.png",
+  "00050010-10040000/acstv-acsCreateNA_country_001A0": "user-settings/acsCreateNA_country_001A0.png",
+  "00050010-10040000/acstv-acsCreateNA_timezone_001A0": "user-settings/acsCreateNA_timezone_001A0.png",
+  "00050010-10040000/acstv-acsCreate_menu_001A0": "user-settings/acsCreate_menu_001A0.png",
+  "00050010-10040000/acstv-acsCreate_sys1_001A0": "user-settings/acsCreate_sys1_001A0.png",
+  "00050010-10040000/acstv-acsSetting_LAmenu_001A0": "user-settings/acsSetting_LAmenu_001A0.png",
+  "00050010-10040000/acstv-acsSetting_LAnet_003A0": "user-settings/acsSetting_LAnet_003A0.png",
+  "00050010-10040000/acstv-acsSetting_NAmenu_001A0": "user-settings/acsSetting_NAmenu_001A0.png",
+  "00050010-10040000/acstv-acsSetting_passMenu_001A0": "user-settings/acsSetting_passMenu_001A0.png",
+  "00050010-10040000/acsnavi-acsCreateLA_GuideToNA_003": "user-settings/acsCreateLA_GuideToNA_003.png",
+  "00050010-10040000/acsnavi-acsLinkCheckNavi_guide_005": "user-settings/acsLinkCheckNavi_guide_005.png",
+  "00050010-10040000/acsnavi-acsLinkCheckNavi_guide_006": "user-settings/acsLinkCheckNavi_guide_006.png",
+  "00050010-1004a000/GuiAccountGuideTv": "mii-studio/GuiAccountGuideTv.png",
+  "00050010-1004a000/GuiFirstMakeMiiGuideTv": "mii-studio/GuiFirstMakeMiiGuideTv.png",
+  "00050010-1004a000/GuiMakeMiiGuideTv": "mii-studio/GuiMakeMiiGuideTv.png",
+  "00050010-1004a000/GuiQrJpgGuideTv": "mii-studio/GuiQrJpgGuideTv.png",
+  "00050010-1004a000/GuiTopGuideTv": "mii-studio/GuiTopGuideTv.png",
+  "00050010-1004a000/GuideDrcBtm_01": "mii-studio/GuideDrcBtm_01.png",
+  "00050010-1004a000/GuideDrcBtm_02": "mii-studio/GuideDrcBtm_02.png",
+  "00050010-1004a000/GuideDrcBtm_03": "mii-studio/GuideDrcBtm_03.png",
+  "00050010-1004a000/GuideDrcBtm_04": "mii-studio/GuideDrcBtm_04.png",
+  "00050010-1004a000/GuideDrcBtm_05": "mii-studio/GuideDrcBtm_05.png",
+  "00050010-1004a000/GuideDrcBtm_06": "mii-studio/GuideDrcBtm_06.png",
+  "00050010-1004a000/GuideDrcBtm_07": "mii-studio/GuideDrcBtm_07.png",
+  "00050010-1004a000/GuideTv_01": "mii-studio/GuideTv_01.png",
+  "00050010-1004a000/GuideTv_02": "mii-studio/GuideTv_02.png",
+  "00050010-1004a000/GuideTv_03": "mii-studio/GuideTv_03.png",
+  "00050010-1004a000/GuideTv_04": "mii-studio/GuideTv_04.png",
+  "00050010-1004a000/GuideTv_05": "mii-studio/GuideTv_05.png",
+  "00050010-1004a000/GuideTv_06": "mii-studio/GuideTv_06.png",
+  "00050010-1004a000/GuideTv_07": "mii-studio/GuideTv_07.png",
+  "00050030-1001300a/ampmJP": "tvii/ampmJP.png",
+  "00050030-1001300a/ampmUsEn": "tvii/ampmUsEn.png",
+  "00050030-1001300a/monthJP": "tvii/monthJP.png",
+  "00050030-1001300a/dayJP": "tvii/dayJP.png",
+  "00050030-1001300a/vino_logo_380_JP": "tvii/vino_logo_380_JP.png",
+  "00050030-1001300a/vino_logo_490_JP": "tvii/vino_logo_490_JP.png",
+  "00050030-1001300a/week_JP": "tvii/week_JP.png",
+  "00050030-1001300a/week_USEn": "tvii/week_US.png",
+  "00050030-1001300a/week_USFr": "tvii/week_US.png",
+  "00050030-1001300a/week_USPo": "tvii/week_US.png",
+  "00050030-1001300a/week_USSp": "tvii/week_US.png"
+ }
+}

@@ -1,0 +1,1124 @@
+{
+ "title": "00050010-10047000",
+ "app": "본체 설정",
+ "regions": [
+  "JPN",
+  "USA",
+  "EUR"
+ ],
+ "region_dirs": {
+  "JPN": "Jp",
+  "USA": "Us",
+  "EUR": "Eu"
+ },
+ "region_suffix": {
+  "JPN": "JpJa",
+  "USA": "Us",
+  "EUR": "Eu"
+ },
+ "langs": {
+  "JPN": [
+   "JpJa"
+  ],
+  "USA": [
+   "UsEn",
+   "UsFr",
+   "UsSp",
+   "UsPo"
+  ],
+  "EUR": [
+   "EuEn",
+   "EuFr",
+   "EuGe",
+   "EuIt",
+   "EuSp",
+   "EuPo",
+   "EuDu",
+   "EuRu"
+  ]
+ },
+ "note": "빌드용 레시피(tools/masters.py diff가 만든다 — 손으로 고치지 말 것). 그림은 마스터(완성 PNG, 비공개)를 원본과 같은 형식으로 인코드해 넣고, 리포에는 마스터와 사용자 원본 텍스처의 RGBA XOR 차분만 있다. 그린 방법은 translations/images-src/00050010-10047000.json. 본체 설정 그림 속 글자(C2-2). (1) TV 화면 안내용 GamePad 화면 캡처 ConfigTvCap_<R>.szs(BFRES FTEX, BC3) 29장: 한국어 패치를 넣은 본체 설정을 Cemu GamePad 창(854x480)에서 같은 화면으로 찍어, 원본 캡처의 글자 부분만 그 캡처의 글자로 바꿨다(원본 글자는 지우고 캡처 글자를 같은 자리에 얹음 — 배경·아이콘·예시 값은 원본 그대로). Cemu에서 열 수 없거나 상태가 다른 화면·값(TV 항목, USB 저장 장치, 예시 세이브 데이터 목록 등)은 원본 위에 CafeKr.ttf로 글자만 다시 썼다(문구는 리포 번역 그대로, 원본 글자 높이·색·위치). 완성 그림은 리포에 넣지 않고 원본 대비 RGBA XOR 차분(diff/*.xor.z, tools/image_diff.py)만 둔다. 한국어 그림 한 장을 그 지역의 모든 언어 칸(JpJa / UsEn·UsFr·UsSp·UsPo / EuEn·EuFr·EuGe·EuIt·EuSp·EuPo·EuDu·EuRu)에 넣으므로, 차분의 바탕은 모든 지역 공통으로 일본판 타이틀 00050010-10047000의 content/Jp/Model/ConfigTvCap_Jp.szs다(북미·유럽판 빌드에도 일본판 본체 설정 원본이 필요 — a CDN download tool (not included)로 설치해 --mlc로 넘김). (2) Set2.pack: Wii 메뉴 캡처 Wagon_01_*(10벌)은 Wii에서 이사·Wii 쇼핑 채널·Wii 메뉴 전자 설명서·Wii U 메뉴로·오후·날짜를 다시 썼고, TV 리모컨 화면 TrollWiiU_01_*(3벌)은 영어판 그림(0~9 숫자판)을 바탕으로 'TV 리모컨 닫기'·'편성표'·'Wii U 플레이'를 다시 썼다(리모컨 키 각인 CH·VOL·ENT·INPUT과 TV CONTROL 말풍선은 유지). Wii U 메뉴 캡처 Wagon_00_Jp는 일본 전용 Wii カラオケ U 아이콘이 있어 유럽판 그림으로 바꾼다. (3) ConfigTvCap의 작은 TV 리모컨 그림 troll_007A0_*·firstboot_017A0_*(지역별 JpJa/Us/Eu 한 벌씩)도 북미판 그림을 바탕으로 같은 세 문구를 다시 썼다 — 이 두 장의 원본으로 북미판 본체 설정 00050010-10047100의 ConfigTvCap_Us.szs가 필요하다. 'Wii U 플레이'·'TV 리모컨 닫기'·'편성표'는 TV 리모컨 앱 문구가 번역 코퍼스에 없어 새로 정한 표기다. 글자 없는 캡처(케이블·기기 그림, TV 쪽 번호 표시 *B0)는 그대로 둔다.",
+ "images": [
+  {
+   "id": "set2-wagon00-jp",
+   "master": "system-settings/Wagon_00.png",
+   "master_sha1": "7c59fffd4aaae4cd645d9b3e1d64d1b96e3f44d9",
+   "size": [
+    427,
+    240
+   ],
+   "file": "content/Common/Package/Set2.pack",
+   "targets": [
+    [
+     "Common/Layout/Wagon_00.szs",
+     "Wagon_00.arc",
+     "timg/Wagon_00_Jp^o.bflim"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "{T}",
+     "file": "content/Common/Package/Set2.pack",
+     "source": [
+      "Common/Layout/Wagon_00.szs",
+      "Wagon_00.arc",
+      "timg/Wagon_00_Jp^o.bflim"
+     ],
+     "diffs": {
+      "24d1e9345bd9983d59f63b45cbfb76c6edc1153c": "diff/system-settings/Wagon_00.24d1e934.xor.z"
+     }
+    }
+   ],
+   "how": "일본판 Wii U 메뉴 그림에만 있는 Wii カラオケ U 아이콘(지역 전용·제외) — 같은 아카이브의 유럽판 그림으로"
+  },
+  {
+   "id": "tvcap-topmenu_001A0",
+   "master": "system-settings/topmenu_001A0.png",
+   "master_sha1": "fe771975d4172f3b89a17dc7c47979e52a4e6c55",
+   "size": [
+    854,
+    480
+   ],
+   "file": "content/{R}/Model/ConfigTvCap_{R}.szs",
+   "targets": [
+    [
+     "gsys.bfres",
+     "topmenu_001A0_{L}"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "00050010-10047000",
+     "file": "content/Jp/Model/ConfigTvCap_Jp.szs",
+     "source": [
+      "gsys.bfres",
+      "topmenu_001A0_JpJa"
+     ],
+     "diffs": {
+      "410695c397ce23c27bbb7dc300e34d2686b72c02": "diff/system-settings/topmenu_001A0.410695c3.xor.z"
+     }
+    }
+   ],
+   "how": "Cemu 한국어 화면 캡처에서 글자 6곳"
+  },
+  {
+   "id": "tvcap-topmenu_003A0",
+   "master": "system-settings/topmenu_001A0.png",
+   "master_sha1": "fe771975d4172f3b89a17dc7c47979e52a4e6c55",
+   "size": [
+    854,
+    480
+   ],
+   "file": "content/{R}/Model/ConfigTvCap_{R}.szs",
+   "targets": [
+    [
+     "gsys.bfres",
+     "topmenu_003A0_{L}"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "00050010-10047000",
+     "file": "content/Jp/Model/ConfigTvCap_Jp.szs",
+     "source": [
+      "gsys.bfres",
+      "topmenu_003A0_JpJa"
+     ],
+     "diffs": {
+      "e17f81804e4777a19048c4c21f10e9cf9f4ca75f": "diff/system-settings/topmenu_001A0.e17f8180.xor.z"
+     }
+    }
+   ],
+   "how": "Cemu 한국어 화면 캡처에서 글자 6곳"
+  },
+  {
+   "id": "tvcap-caffeine_001A0",
+   "master": "system-settings/caffeine_001A0.png",
+   "master_sha1": "6f1cd302bb2c920fa1deb35453c78118532c14fe",
+   "size": [
+    854,
+    480
+   ],
+   "file": "content/{R}/Model/ConfigTvCap_{R}.szs",
+   "targets": [
+    [
+     "gsys.bfres",
+     "caffeine_001A0_{L}"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "00050010-10047000",
+     "file": "content/Jp/Model/ConfigTvCap_Jp.szs",
+     "source": [
+      "gsys.bfres",
+      "caffeine_001A0_JpJa"
+     ],
+     "diffs": {
+      "e33b3ab457a47175ba9c95f12b07acaca392b0b8": "diff/system-settings/caffeine_001A0.e33b3ab4.xor.z"
+     }
+    }
+   ],
+   "how": "Cemu 한국어 화면 캡처에서 글자 6곳; CafeKr로 다시 쓴 글자: 수신하기"
+  },
+  {
+   "id": "tvcap-caffeine_001A1",
+   "master": "system-settings/caffeine_001A1.png",
+   "master_sha1": "8ed80f6d16e7ef3f093913063f4fdd69e0c47ad1",
+   "size": [
+    854,
+    480
+   ],
+   "file": "content/{R}/Model/ConfigTvCap_{R}.szs",
+   "targets": [
+    [
+     "gsys.bfres",
+     "caffeine_001A1_{L}"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "00050010-10047000",
+     "file": "content/Jp/Model/ConfigTvCap_Jp.szs",
+     "source": [
+      "gsys.bfres",
+      "caffeine_001A1_JpJa"
+     ],
+     "diffs": {
+      "a06f4dfab0c983d4f55e778a14c8d6ffde09cfbc": "diff/system-settings/caffeine_001A1.a06f4dfa.xor.z"
+     }
+    }
+   ],
+   "how": "Cemu 한국어 화면 캡처에서 글자 2곳; CafeKr로 다시 쓴 글자: 알림 자동 표시 / 표시 / 알림을 자동으로 표시할 / 시간대 설정 / 알림 도착을 / HOME 버튼 램프로 통지 / 사용함"
+  },
+  {
+   "id": "tvcap-caffeineinvisible_002A0",
+   "master": "system-settings/caffeineinvisible_002A0.png",
+   "master_sha1": "beb15d4a5cf65d8e5ffb3b1d6d5edb3b7688b41c",
+   "size": [
+    854,
+    480
+   ],
+   "file": "content/{R}/Model/ConfigTvCap_{R}.szs",
+   "targets": [
+    [
+     "gsys.bfres",
+     "caffeineinvisible_002A0_{L}"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "00050010-10047000",
+     "file": "content/Jp/Model/ConfigTvCap_Jp.szs",
+     "source": [
+      "gsys.bfres",
+      "caffeineinvisible_002A0_JpJa"
+     ],
+     "diffs": {
+      "751e3096badbf125ed29b787bc1bd34b222f84ab": "diff/system-settings/caffeineinvisible_002A0.751e3096.xor.z"
+     }
+    }
+   ],
+   "how": "Cemu 한국어 화면 캡처에서 글자 1곳; CafeKr로 다시 쓴 글자: 표시하지 않을 소프트웨어 설정 / 친구 목록 / 닌텐도 e숍"
+  },
+  {
+   "id": "tvcap-caffeinepushtime_001A0",
+   "master": "system-settings/caffeinepushtime_001A0.png",
+   "master_sha1": "a7c91f12248cf636401f874084d97a108a9889a2",
+   "size": [
+    854,
+    480
+   ],
+   "file": "content/{R}/Model/ConfigTvCap_{R}.szs",
+   "targets": [
+    [
+     "gsys.bfres",
+     "caffeinepushtime_001A0_{L}"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "00050010-10047000",
+     "file": "content/Jp/Model/ConfigTvCap_Jp.szs",
+     "source": [
+      "gsys.bfres",
+      "caffeinepushtime_001A0_JpJa"
+     ],
+     "diffs": {
+      "ca078c4c95a33539d4ebac1d9534f96a71903d03": "diff/system-settings/caffeinepushtime_001A0.ca078c4c.xor.z"
+     }
+    }
+   ],
+   "how": "Cemu 한국어 화면 캡처에서 글자 2곳; CafeKr로 다시 쓴 글자: 알림을 표시할 시간대"
+  },
+  {
+   "id": "tvcap-connectdetail_001A0",
+   "master": "system-settings/connectdetail_001A0.png",
+   "master_sha1": "b656c671b5ae23a4882d0ac2dcb8de09f471628c",
+   "size": [
+    854,
+    480
+   ],
+   "file": "content/{R}/Model/ConfigTvCap_{R}.szs",
+   "targets": [
+    [
+     "gsys.bfres",
+     "connectdetail_001A0_{L}"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "00050010-10047000",
+     "file": "content/Jp/Model/ConfigTvCap_Jp.szs",
+     "source": [
+      "gsys.bfres",
+      "connectdetail_001A0_JpJa"
+     ],
+     "diffs": {
+      "ce8f0bb4ba2bc821b79664cd4bc969b8bc4056da": "diff/system-settings/connectdetail_001A0.ce8f0bb4.xor.z"
+     }
+    }
+   ],
+   "how": "Cemu 한국어 화면 캡처에서 글자 3곳"
+  },
+  {
+   "id": "tvcap-connectdetail_023A0",
+   "master": "system-settings/connectdetail_023A0.png",
+   "master_sha1": "d144c5c2b952fbc20a0eef5b970fa1c04744f2df",
+   "size": [
+    854,
+    480
+   ],
+   "file": "content/{R}/Model/ConfigTvCap_{R}.szs",
+   "targets": [
+    [
+     "gsys.bfres",
+     "connectdetail_023A0_{L}"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "00050010-10047000",
+     "file": "content/Jp/Model/ConfigTvCap_Jp.szs",
+     "source": [
+      "gsys.bfres",
+      "connectdetail_023A0_JpJa"
+     ],
+     "diffs": {
+      "15386d781f2ee849c6d1cb42a2b2e2583196eda8": "diff/system-settings/connectdetail_023A0.15386d78.xor.z"
+     }
+    }
+   ],
+   "how": "Cemu 한국어 화면 캡처에서 글자 2곳; CafeKr로 다시 쓴 글자: 없음"
+  },
+  {
+   "id": "tvcap-connection_003A0",
+   "master": "system-settings/connection_003A0.png",
+   "master_sha1": "04fe79bb364169dce5933c09789225b1e0051cc0",
+   "size": [
+    854,
+    480
+   ],
+   "file": "content/{R}/Model/ConfigTvCap_{R}.szs",
+   "targets": [
+    [
+     "gsys.bfres",
+     "connection_003A0_{L}"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "00050010-10047000",
+     "file": "content/Jp/Model/ConfigTvCap_Jp.szs",
+     "source": [
+      "gsys.bfres",
+      "connection_003A0_JpJa"
+     ],
+     "diffs": {
+      "4e4c28bef44486f8f2885350505e7ebd94664219": "diff/system-settings/connection_003A0.4e4c28be.xor.z"
+     }
+    }
+   ],
+   "how": "Cemu 한국어 화면 캡처에서 글자 4곳"
+  },
+  {
+   "id": "tvcap-connectothers_001A0",
+   "master": "system-settings/connectothers_001A0.png",
+   "master_sha1": "e65e9b5d0ddcbc0911a0d593f78c0fcfd12e80ea",
+   "size": [
+    854,
+    480
+   ],
+   "file": "content/{R}/Model/ConfigTvCap_{R}.szs",
+   "targets": [
+    [
+     "gsys.bfres",
+     "connectothers_001A0_{L}"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "00050010-10047000",
+     "file": "content/Jp/Model/ConfigTvCap_Jp.szs",
+     "source": [
+      "gsys.bfres",
+      "connectothers_001A0_JpJa"
+     ],
+     "diffs": {
+      "390fb0dc3f3eebc9a085dfa9cb5b6951a782ccd9": "diff/system-settings/connectothers_001A0.390fb0dc.xor.z"
+     }
+    }
+   ],
+   "how": "Cemu 한국어 화면 캡처에서 글자 5곳"
+  },
+  {
+   "id": "tvcap-connectwps_001A0",
+   "master": "system-settings/connectwps_001A0.png",
+   "master_sha1": "c198bb2f4edc87ddd8e73d877cf46eeb7f5e94ad",
+   "size": [
+    854,
+    480
+   ],
+   "file": "content/{R}/Model/ConfigTvCap_{R}.szs",
+   "targets": [
+    [
+     "gsys.bfres",
+     "connectwps_001A0_{L}"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "00050010-10047000",
+     "file": "content/Jp/Model/ConfigTvCap_Jp.szs",
+     "source": [
+      "gsys.bfres",
+      "connectwps_001A0_JpJa"
+     ],
+     "diffs": {
+      "5a298a4a0fcc20f875d81a4f9c656d6ba189dd78": "diff/system-settings/connectwps_001A0.5a298a4a.xor.z"
+     }
+    }
+   ],
+   "how": "Cemu 한국어 화면 캡처에서 글자 3곳; CafeKr로 다시 쓴 글자: 그만두기"
+  },
+  {
+   "id": "tvcap-datamanage_001A0",
+   "master": "system-settings/datamanage_001A0.png",
+   "master_sha1": "3599c25ac327f6514175f780260c53b56ed09730",
+   "size": [
+    854,
+    480
+   ],
+   "file": "content/{R}/Model/ConfigTvCap_{R}.szs",
+   "targets": [
+    [
+     "gsys.bfres",
+     "datamanage_001A0_{L}"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "00050010-10047000",
+     "file": "content/Jp/Model/ConfigTvCap_Jp.szs",
+     "source": [
+      "gsys.bfres",
+      "datamanage_001A0_JpJa"
+     ],
+     "diffs": {
+      "cd7ba8b7e1144e2424f0ea5bd0a473f58060135d": "diff/system-settings/datamanage_001A0.cd7ba8b7.xor.z"
+     }
+    }
+   ],
+   "how": "Cemu 한국어 화면 캡처에서 글자 4곳"
+  },
+  {
+   "id": "tvcap-datetime_001A0",
+   "master": "system-settings/datetime_001A0.png",
+   "master_sha1": "c76eb505d3f51433772116453c904f366c0abf1c",
+   "size": [
+    854,
+    480
+   ],
+   "file": "content/{R}/Model/ConfigTvCap_{R}.szs",
+   "targets": [
+    [
+     "gsys.bfres",
+     "datetime_001A0_{L}"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "00050010-10047000",
+     "file": "content/Jp/Model/ConfigTvCap_Jp.szs",
+     "source": [
+      "gsys.bfres",
+      "datetime_001A0_JpJa"
+     ],
+     "diffs": {
+      "742495163d054136e1f563073cfca3c7939b04ab": "diff/system-settings/datetime_001A0.74249516.xor.z"
+     }
+    }
+   ],
+   "how": "Cemu 한국어 화면 캡처에서 글자 6곳"
+  },
+  {
+   "id": "tvcap-datetime_002A0",
+   "master": "system-settings/datetime_002A0.png",
+   "master_sha1": "817efd2d7492e49a88abd4573791d04c0e2b58e8",
+   "size": [
+    854,
+    480
+   ],
+   "file": "content/{R}/Model/ConfigTvCap_{R}.szs",
+   "targets": [
+    [
+     "gsys.bfres",
+     "datetime_002A0_{L}"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "00050010-10047000",
+     "file": "content/Jp/Model/ConfigTvCap_Jp.szs",
+     "source": [
+      "gsys.bfres",
+      "datetime_002A0_JpJa"
+     ],
+     "diffs": {
+      "0bb29690400da57d7fcc36a95de4ea76a1a0149a": "diff/system-settings/datetime_002A0.0bb29690.xor.z"
+     }
+    }
+   ],
+   "how": "Cemu 한국어 화면 캡처에서 글자 5곳"
+  },
+  {
+   "id": "tvcap-drcsound_001A0",
+   "master": "system-settings/drcsound_001A0.png",
+   "master_sha1": "af80b06fe4e66b4aa4a9b477004b388641734c31",
+   "size": [
+    854,
+    480
+   ],
+   "file": "content/{R}/Model/ConfigTvCap_{R}.szs",
+   "targets": [
+    [
+     "gsys.bfres",
+     "drcsound_001A0_{L}"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "00050010-10047000",
+     "file": "content/Jp/Model/ConfigTvCap_Jp.szs",
+     "source": [
+      "gsys.bfres",
+      "drcsound_001A0_JpJa"
+     ],
+     "diffs": {
+      "ae13db35e052797240d3d5c8bbf6fbed394f9d8e": "diff/system-settings/drcsound_001A0.ae13db35.xor.z"
+     }
+    }
+   ],
+   "how": "Cemu 한국어 화면 캡처에서 글자 9곳"
+  },
+  {
+   "id": "tvcap-drc_002A0",
+   "master": "system-settings/drc_002A0.png",
+   "master_sha1": "f631dc76a4fd0a272403b94606c8c663007a955d",
+   "size": [
+    854,
+    480
+   ],
+   "file": "content/{R}/Model/ConfigTvCap_{R}.szs",
+   "targets": [
+    [
+     "gsys.bfres",
+     "drc_002A0_{L}"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "00050010-10047000",
+     "file": "content/Jp/Model/ConfigTvCap_Jp.szs",
+     "source": [
+      "gsys.bfres",
+      "drc_002A0_JpJa"
+     ],
+     "diffs": {
+      "2f95037b71f46610c94aab9d06c786d0a9967490": "diff/system-settings/drc_002A0.2f95037b.xor.z"
+     }
+    }
+   ],
+   "how": "Cemu 한국어 화면 캡처에서 글자 5곳"
+  },
+  {
+   "id": "tvcap-drc_002A1",
+   "master": "system-settings/drc_002A1.png",
+   "master_sha1": "1065303ed0bd2836efa415688f9a959a46d90ac3",
+   "size": [
+    854,
+    480
+   ],
+   "file": "content/{R}/Model/ConfigTvCap_{R}.szs",
+   "targets": [
+    [
+     "gsys.bfres",
+     "drc_002A1_{L}"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "00050010-10047000",
+     "file": "content/Jp/Model/ConfigTvCap_Jp.szs",
+     "source": [
+      "gsys.bfres",
+      "drc_002A1_JpJa"
+     ],
+     "diffs": {
+      "9fe5b8c3cf1d5a0eaa994253f4d6fdf3f29c9c6e": "diff/system-settings/drc_002A1.9fe5b8c3.xor.z"
+     }
+    }
+   ],
+   "how": "Cemu 한국어 화면 캡처에서 글자 5곳; CafeKr로 다시 쓴 글자: 서라운드"
+  },
+  {
+   "id": "tvcap-hbmled_004A0",
+   "master": "system-settings/hbmled_004A0.png",
+   "master_sha1": "894a3e6f73731bbe784630fc4da2d3ba1693dce6",
+   "size": [
+    854,
+    480
+   ],
+   "file": "content/{R}/Model/ConfigTvCap_{R}.szs",
+   "targets": [
+    [
+     "gsys.bfres",
+     "hbmled_004A0_{L}"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "00050010-10047000",
+     "file": "content/Jp/Model/ConfigTvCap_Jp.szs",
+     "source": [
+      "gsys.bfres",
+      "hbmled_004A0_JpJa"
+     ],
+     "diffs": {
+      "01d18444eed3094315b1ed19264a9235e4338983": "diff/system-settings/hbmled_004A0.01d18444.xor.z"
+     }
+    }
+   ],
+   "how": "Cemu 한국어 화면 캡처에서 글자 3곳; CafeKr로 다시 쓴 글자: 사용함 / 전원이 OFF일 때 / HOME 버튼 램프 사용 / 사용함"
+  },
+  {
+   "id": "tvcap-internet_001A0",
+   "master": "system-settings/internet_001A0.png",
+   "master_sha1": "e27996290fc803a54f6be43a4bea2ecec9482a59",
+   "size": [
+    854,
+    480
+   ],
+   "file": "content/{R}/Model/ConfigTvCap_{R}.szs",
+   "targets": [
+    [
+     "gsys.bfres",
+     "internet_001A0_{L}"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "00050010-10047000",
+     "file": "content/Jp/Model/ConfigTvCap_Jp.szs",
+     "source": [
+      "gsys.bfres",
+      "internet_001A0_JpJa"
+     ],
+     "diffs": {
+      "d168f9465df60d432a9f55211d0a2d8a3fde055a": "diff/system-settings/internet_001A0.d168f946.xor.z"
+     }
+    }
+   ],
+   "how": "Cemu 한국어 화면 캡처에서 글자 5곳"
+  },
+  {
+   "id": "tvcap-internet_001A1",
+   "master": "system-settings/internet_001A1.png",
+   "master_sha1": "72b2a0260be1208ff48e2d250eb39c5a5d6dcea8",
+   "size": [
+    854,
+    480
+   ],
+   "file": "content/{R}/Model/ConfigTvCap_{R}.szs",
+   "targets": [
+    [
+     "gsys.bfres",
+     "internet_001A1_{L}"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "00050010-10047000",
+     "file": "content/Jp/Model/ConfigTvCap_Jp.szs",
+     "source": [
+      "gsys.bfres",
+      "internet_001A1_JpJa"
+     ],
+     "diffs": {
+      "63eeb946e102571cbadb1aec8d31a1011461a136": "diff/system-settings/internet_001A1.63eeb946.xor.z"
+     }
+    }
+   ],
+   "how": "Cemu 한국어 화면 캡처에서 글자 5곳; CafeKr로 다시 쓴 글자: 수신하기"
+  },
+  {
+   "id": "tvcap-power_001A0",
+   "master": "system-settings/power_001A0.png",
+   "master_sha1": "052e9f67fbc87a803b908878f76591e87a731cf6",
+   "size": [
+    854,
+    480
+   ],
+   "file": "content/{R}/Model/ConfigTvCap_{R}.szs",
+   "targets": [
+    [
+     "gsys.bfres",
+     "power_001A0_{L}"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "00050010-10047000",
+     "file": "content/Jp/Model/ConfigTvCap_Jp.szs",
+     "source": [
+      "gsys.bfres",
+      "power_001A0_JpJa"
+     ],
+     "diffs": {
+      "6c74969eb869fa3e4232903fc281e30ac5ad306d": "diff/system-settings/power_001A0.6c74969e.xor.z"
+     }
+    }
+   ],
+   "how": "Cemu 한국어 화면 캡처에서 글자 6곳; CafeKr로 다시 쓴 글자: 사용함"
+  },
+  {
+   "id": "tvcap-savedata_001A0",
+   "master": "system-settings/savedata_001A0.png",
+   "master_sha1": "9e7a4b9c6bc961bdd07f216b8db715765941b828",
+   "size": [
+    854,
+    480
+   ],
+   "file": "content/{R}/Model/ConfigTvCap_{R}.szs",
+   "targets": [
+    [
+     "gsys.bfres",
+     "savedata_001A0_{L}"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "00050010-10047000",
+     "file": "content/Jp/Model/ConfigTvCap_Jp.szs",
+     "source": [
+      "gsys.bfres",
+      "savedata_001A0_JpJa"
+     ],
+     "diffs": {
+      "2bb3ea298dd3c2c8b8b162e341aa0ac435729ba9": "diff/system-settings/savedata_001A0.2bb3ea29.xor.z"
+     }
+    }
+   ],
+   "how": "Cemu 한국어 화면 캡처에서 글자 4곳; CafeKr로 다시 쓴 글자: USB 저장 장치 1 / USB 저장 장치 2 / 빈 용량 / 빈 용량"
+  },
+  {
+   "id": "tvcap-savedata_004A0",
+   "master": "system-settings/savedata_004A0.png",
+   "master_sha1": "a11ffd54327027f22342a4733298aa6435584f76",
+   "size": [
+    854,
+    480
+   ],
+   "file": "content/{R}/Model/ConfigTvCap_{R}.szs",
+   "targets": [
+    [
+     "gsys.bfres",
+     "savedata_004A0_{L}"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "00050010-10047000",
+     "file": "content/Jp/Model/ConfigTvCap_Jp.szs",
+     "source": [
+      "gsys.bfres",
+      "savedata_004A0_JpJa"
+     ],
+     "diffs": {
+      "d70a61f1ccc92a36dca78c627678210330ed09e2": "diff/system-settings/savedata_004A0.d70a61f1.xor.z"
+     }
+    }
+   ],
+   "how": "Cemu 한국어 화면 캡처에서 글자 4곳; CafeKr로 다시 쓴 글자: 게임 소프트웨어 1 / 소프트웨어 / 공유 저장 데이터 / 저장 데이터 / 마이 / 저장 데이터 / 게임 소프트웨어 1 / 추가 콘텐츠 / 아빠 / 저장 데이터 / 게임 소프트웨어 1 / 업데이트"
+  },
+  {
+   "id": "tvcap-savedata_006_topA0",
+   "master": "system-settings/savedata_006_topA0.png",
+   "master_sha1": "ad3f1cee343405eafb5c3fe65929a57c573796e7",
+   "size": [
+    854,
+    480
+   ],
+   "file": "content/{R}/Model/ConfigTvCap_{R}.szs",
+   "targets": [
+    [
+     "gsys.bfres",
+     "savedata_006_topA0_{L}"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "00050010-10047000",
+     "file": "content/Jp/Model/ConfigTvCap_Jp.szs",
+     "source": [
+      "gsys.bfres",
+      "savedata_006_topA0_JpJa"
+     ],
+     "diffs": {
+      "bc362225c3befb4b2b66c4facf585f73e2449a81": "diff/system-settings/savedata_006_topA0.bc362225.xor.z"
+     }
+    }
+   ],
+   "how": "Cemu 한국어 화면 캡처에서 글자 4곳; CafeKr로 다시 쓴 글자: 선택 삭제 / 선택 복사/이동 / 게임 소프트웨어 1 / 게임 소프트웨어 4 / 게임 소프트웨어 2 / 게임 소프트웨어 5 / 게임 소프트웨어 3 / 게임 소프트웨어 6"
+  },
+  {
+   "id": "tvcap-sensorbar_001A0",
+   "master": "system-settings/sensorbar_001A0.png",
+   "master_sha1": "5b8c25a91c3e0a03492a0a07136f1d2a45226171",
+   "size": [
+    854,
+    480
+   ],
+   "file": "content/{R}/Model/ConfigTvCap_{R}.szs",
+   "targets": [
+    [
+     "gsys.bfres",
+     "sensorbar_001A0_{L}"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "00050010-10047000",
+     "file": "content/Jp/Model/ConfigTvCap_Jp.szs",
+     "source": [
+      "gsys.bfres",
+      "sensorbar_001A0_JpJa"
+     ],
+     "diffs": {
+      "f7934c57b6b71fcabe278e2026b900f67eee7377": "diff/system-settings/sensorbar_001A0.f7934c57.xor.z"
+     }
+    }
+   ],
+   "how": "Cemu 한국어 화면 캡처에서 글자 5곳; CafeKr로 다시 쓴 글자: TV 위"
+  },
+  {
+   "id": "tvcap-wagonu_001A0",
+   "master": "system-settings/wagonu_001A0.png",
+   "master_sha1": "3882f2e5a6c4767a5d6713bf08df0698055725eb",
+   "size": [
+    854,
+    480
+   ],
+   "file": "content/{R}/Model/ConfigTvCap_{R}.szs",
+   "targets": [
+    [
+     "gsys.bfres",
+     "wagonu_001A0_{L}"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "00050010-10047000",
+     "file": "content/Jp/Model/ConfigTvCap_Jp.szs",
+     "source": [
+      "gsys.bfres",
+      "wagonu_001A0_JpJa"
+     ],
+     "diffs": {
+      "fb27e75e4ebbf7f27f850f5e1f5de5275495e17e": "diff/system-settings/wagonu_001A0.fb27e75e.xor.z"
+     }
+    }
+   ],
+   "how": "Cemu 한국어 화면 캡처에서 글자 4곳"
+  },
+  {
+   "id": "tvcap-tv_004A0",
+   "master": "system-settings/tv_004A0.png",
+   "master_sha1": "80e42a75ed00706d09f067aeec5abb8d5f7cf31f",
+   "size": [
+    854,
+    480
+   ],
+   "file": "content/{R}/Model/ConfigTvCap_{R}.szs",
+   "targets": [
+    [
+     "gsys.bfres",
+     "tv_004A0_{L}"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "00050010-10047000",
+     "file": "content/Jp/Model/ConfigTvCap_Jp.szs",
+     "source": [
+      "gsys.bfres",
+      "tv_004A0_JpJa"
+     ],
+     "diffs": {
+      "1f7c1b9803b13150da8ff67beb9fde2926f4e18c": "diff/system-settings/tv_004A0.1f7c1b98.xor.z"
+     }
+    }
+   ],
+   "how": "Cemu 한국어 화면 캡처에서 글자 1곳; CafeKr로 다시 쓴 글자: TV / TV와의 연결 방법 / 설정 / TV 해상도 설정 / 화면 비율 변경"
+  },
+  {
+   "id": "tvcap-tv_004A1",
+   "master": "system-settings/tv_004A1.png",
+   "master_sha1": "f03c4669b0277dfd179d58f3ffb3f6b6acc58afd",
+   "size": [
+    854,
+    480
+   ],
+   "file": "content/{R}/Model/ConfigTvCap_{R}.szs",
+   "targets": [
+    [
+     "gsys.bfres",
+     "tv_004A1_{L}"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "00050010-10047000",
+     "file": "content/Jp/Model/ConfigTvCap_Jp.szs",
+     "source": [
+      "gsys.bfres",
+      "tv_004A1_JpJa"
+     ],
+     "diffs": {
+      "42fe73772babe3305b2b7102add890cf8edcb2b4": "diff/system-settings/tv_004A1.42fe7377.xor.z"
+     }
+    }
+   ],
+   "how": "Cemu 한국어 화면 캡처에서 글자 1곳; CafeKr로 다시 쓴 글자: TV / 화면 비율 변경 / TV 사운드 재생 방식 / 선택 / 스테레오 / 화면 크기 조정"
+  },
+  {
+   "id": "tvcap-tvsound_001A0",
+   "master": "system-settings/tvsound_001A0.png",
+   "master_sha1": "771db3044a50aa33d34aa3ed63de854437d50cca",
+   "size": [
+    854,
+    480
+   ],
+   "file": "content/{R}/Model/ConfigTvCap_{R}.szs",
+   "targets": [
+    [
+     "gsys.bfres",
+     "tvsound_001A0_{L}"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "00050010-10047000",
+     "file": "content/Jp/Model/ConfigTvCap_Jp.szs",
+     "source": [
+      "gsys.bfres",
+      "tvsound_001A0_JpJa"
+     ],
+     "diffs": {
+      "10b9b1a1667e549983f57ec24715d6280e6e4de0": "diff/system-settings/tvsound_001A0.10b9b1a1.xor.z"
+     }
+    }
+   ],
+   "how": "Cemu 한국어 화면 캡처에서 글자 7곳; CafeKr로 다시 쓴 글자: TV 사운드 / TV의 사운드 재생 방식을 선택해 주십시오. / 출력 케이블 / 설정"
+  },
+  {
+   "id": "set2-wagon_01",
+   "master": "system-settings/Wagon_01.png",
+   "master_sha1": "1d56b3e1ee309bf793baa5a58526b572d7807585",
+   "size": [
+    427,
+    240
+   ],
+   "file": "content/Common/Package/Set2.pack",
+   "targets": [
+    [
+     "Common/Layout/Wagon_00.szs",
+     "Wagon_00.arc",
+     "timg/Wagon_01_JpJp^o.bflim"
+    ],
+    [
+     "Common/Layout/Wagon_00.szs",
+     "Wagon_00.arc",
+     "timg/Wagon_01_UsEn^o.bflim"
+    ],
+    [
+     "Common/Layout/Wagon_00.szs",
+     "Wagon_00.arc",
+     "timg/Wagon_01_UsFr^o.bflim"
+    ],
+    [
+     "Common/Layout/Wagon_00.szs",
+     "Wagon_00.arc",
+     "timg/Wagon_01_UsSp^o.bflim"
+    ],
+    [
+     "Common/Layout/Wagon_00.szs",
+     "Wagon_00.arc",
+     "timg/Wagon_01_EuEn^o.bflim"
+    ],
+    [
+     "Common/Layout/Wagon_00.szs",
+     "Wagon_00.arc",
+     "timg/Wagon_01_EuFr^o.bflim"
+    ],
+    [
+     "Common/Layout/Wagon_00.szs",
+     "Wagon_00.arc",
+     "timg/Wagon_01_EuGe^o.bflim"
+    ],
+    [
+     "Common/Layout/Wagon_00.szs",
+     "Wagon_00.arc",
+     "timg/Wagon_01_EuIt^o.bflim"
+    ],
+    [
+     "Common/Layout/Wagon_00.szs",
+     "Wagon_00.arc",
+     "timg/Wagon_01_EuSp^o.bflim"
+    ],
+    [
+     "Common/Layout/Wagon_00.szs",
+     "Wagon_00.arc",
+     "timg/Wagon_01_EuDu^o.bflim"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "{T}",
+     "file": "content/Common/Package/Set2.pack",
+     "source": [
+      "Common/Layout/Wagon_00.szs",
+      "Wagon_00.arc",
+      "timg/Wagon_01_JpJp^o.bflim"
+     ],
+     "diffs": {
+      "bcc119ff7bcf2a1f8fc61d45b89a123798c74cb2": "diff/system-settings/Wagon_01.bcc119ff.xor.z"
+     }
+    }
+   ],
+   "how": "한국판 Wii 4.3K에 들어 있는 글꼴로 다시 쓴 글자: Wii에서 / 이사 / Wii 쇼핑 채널 / Wii 메뉴 / 전자 설명서 / Wii U 메뉴로 / 9월 26일(수). 시계 'PM 3:00'은 원본(한국판 Wii도 영문)"
+  },
+  {
+   "id": "set2-trollwiiu_01",
+   "master": "system-settings/TrollWiiU_01.png",
+   "master_sha1": "f4e4c1c0529f012972b5d0bcdf9d13177e1f667f",
+   "size": [
+    560,
+    500
+   ],
+   "file": "content/Common/Package/Set2.pack",
+   "targets": [
+    [
+     "JpJapanese/Layout/Troll_06_JpJa.szs",
+     "Troll_06_JpJa.arc",
+     "timg/TrollWiiU_01_JpJa^q.bflim"
+    ],
+    [
+     "Us/Layout/Troll_06_Us.szs",
+     "Troll_06_Us.arc",
+     "timg/TrollWiiU_01_Us^q.bflim"
+    ],
+    [
+     "Eu/Layout/Troll_06_Eu.szs",
+     "Troll_06_Eu.arc",
+     "timg/TrollWiiU_01_Eu^q.bflim"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "{T}",
+     "file": "content/Common/Package/Set2.pack",
+     "source": [
+      "Us/Layout/Troll_06_Us.szs",
+      "Troll_06_Us.arc",
+      "timg/TrollWiiU_01_Us^q.bflim"
+     ],
+     "diffs": {
+      "4580923898fefd44e98fa32bef6f6498153aed3b": "diff/system-settings/TrollWiiU_01.45809238.xor.z"
+     }
+    }
+   ],
+   "how": "CafeKr로 다시 쓴 글자: TV 리모컨 닫기 / 편성표 / Wii U 플레이"
+  },
+  {
+   "id": "tvcap-troll_007A0",
+   "master": "system-settings/troll_007A0.png",
+   "master_sha1": "c8197fc79158716865588d96ce6b61f90f4681e4",
+   "size": [
+    510,
+    400
+   ],
+   "file": "content/{R}/Model/ConfigTvCap_{R}.szs",
+   "targets": [
+    [
+     "gsys.bfres",
+     "troll_007A0_{S}"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "00050010-10047100",
+     "file": "content/Us/Model/ConfigTvCap_Us.szs",
+     "source": [
+      "gsys.bfres",
+      "troll_007A0_Us"
+     ],
+     "diffs": {
+      "25e1b942bbff91281e035c121969b0b28dbbc949": "diff/system-settings/troll_007A0.25e1b942.xor.z"
+     }
+    }
+   ],
+   "how": "CafeKr로 다시 쓴 글자: TV 리모컨 닫기 / 편성표 / Wii U 플레이 (북미판 그림 바탕, 0~9 숫자판 — Set2 TV 리모컨 그림과 같은 구성)"
+  },
+  {
+   "id": "tvcap-firstboot_017A0",
+   "master": "system-settings/troll_007A0.png",
+   "master_sha1": "c8197fc79158716865588d96ce6b61f90f4681e4",
+   "size": [
+    510,
+    400
+   ],
+   "file": "content/{R}/Model/ConfigTvCap_{R}.szs",
+   "targets": [
+    [
+     "gsys.bfres",
+     "firstboot_017A0_{S}"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "00050010-10047100",
+     "file": "content/Us/Model/ConfigTvCap_Us.szs",
+     "source": [
+      "gsys.bfres",
+      "firstboot_017A0_Us"
+     ],
+     "diffs": {
+      "4ad3cc08213c74ee981bdb7065a2d537cd014799": "diff/system-settings/troll_007A0.4ad3cc08.xor.z"
+     }
+    }
+   ],
+   "how": "CafeKr로 다시 쓴 글자: TV 리모컨 닫기 / 편성표 / Wii U 플레이 (북미판 그림 바탕, 0~9 숫자판 — Set2 TV 리모컨 그림과 같은 구성)"
+  }
+ ]
+}

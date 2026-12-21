@@ -1,0 +1,97 @@
+{
+ "app": "updater",
+ "source": "v2 clean-room translation from Japanese (C2-4)",
+ "strings": {
+  "content/message/{L}/updater.msbt.zlb": {
+   "common_button_01": {
+    "ko": "OK"
+   },
+   "common_button_04": {
+    "ko": "다시 시작"
+   },
+   "common_display_00": {
+    "ko": "자동 전원 OFF 기능이 일시적으로 해제되어 있습니다."
+   },
+   "error_text_00": {
+    "ko": "Wii U GamePad와\n통신하지 못했습니다."
+   },
+   "error_text_01": {
+    "ko": "에러가 발생했습니다.\n본체를 다시 시작합니다.\n\n이 에러가 반복해서 발생하면\nWii U 사용설명서에 기재된\n닌텐도 고객지원센터에\n문의해 주십시오.",
+    "ko_EU": "에러가 발생했습니다.\n본체를 다시 시작합니다.\n문제가 계속되면 각 지역의\n고객지원센터에 문의해 주십시오.\n연락처는 Wii U 중요 정보 안내서를\n확인하거나 support.nintendo.com을\n방문해 주십시오.",
+    "ko_US": "에러가 발생했습니다.\n본체를 다시 시작합니다.\n\n이 에러가 반복해서 발생하면\nsupport.nintendo.com을 확인해 주십시오."
+   },
+   "error_text_02": {
+    "ko": "{0:2:0050}{0:3:808080ff}나중에 GamePad 업데이트가 필요할 수 있습니다.{0:3:000000ff}{0:2:0064}"
+   },
+   "error_text_03": {
+    "ko": "Wii U GamePad 업데이트에 실패했습니다.\n본체를 다시 시작합니다.\n\n이 에러가 반복해서 발생하면\nWii U 사용설명서에 기재된\n닌텐도 고객지원센터에\n문의해 주십시오.",
+    "ko_EU": "Wii U GamePad 업데이트에 실패했습니다.\n본체를 다시 시작합니다.\n문제가 계속되면 각 지역의\n고객지원센터에 문의해 주십시오.\n연락처는 Wii U 중요 정보 안내서를\n확인하거나 support.nintendo.com을\n방문해 주십시오.",
+    "ko_US": "Wii U GamePad 업데이트에 실패했습니다.\n본체를 다시 시작합니다.\n\n이 에러가 반복해서 발생하면\nsupport.nintendo.com을 확인해 주십시오."
+   },
+   "error_text_04": {
+    "ko": "Wii U GamePad의 배터리 잔량이\n부족합니다.\n\nGamePad에 AC 어댑터를\n연결해 주십시오."
+   },
+   "error_text_05": {
+    "ko": "해외용 Wii U GamePad로는\n업데이트를 완료할 수 없습니다.\n\n이 본체에 동봉된 GamePad가\n있다면 본체를 다시 시작한 후\n본체의 SYNC 버튼을 두 번 눌러\n등록해 주십시오.",
+    "ko_US": "해외용 Wii U GamePad로는\n업데이트를 완료할 수 없습니다.\n\n이 에러가 반복해서 발생하면\nsupport.nintendo.com을\n확인해 주십시오."
+   },
+   "error_text_06": {
+    "ko": "Wii U GamePad가 연결되어 있지 않습니다.\n\nGamePad의 전원을 ON으로 하고\n｢OK｣를 선택해 주십시오."
+   },
+   "error_text_07": {
+    "ko": "Wii U GamePad에 에러가 발생했습니다.\n본체를 다시 시작합니다.\n\n이 에러가 반복해서 발생하면\nWii U 사용설명서에 기재된\n닌텐도 고객지원센터에 문의해 주십시오.",
+    "ko_EU": "Wii U GamePad에 에러가 발생했습니다.\n본체를 다시 시작합니다.\n문제가 계속되면 각 지역의\n고객지원센터에 문의해 주십시오.\n연락처는 Wii U 중요 정보 안내서를\n확인하거나 support.nintendo.com을\n방문해 주십시오.",
+    "ko_US": "Wii U GamePad에 에러가 발생했습니다.\n본체를 다시 시작합니다.\n\n이 에러가 반복해서 발생하면\nsupport.nintendo.com을 확인해 주십시오."
+   },
+   "error_text_08": {
+    "ko": "Wii U GamePad 업데이트에 실패했습니다.\nGamePad 화면을 확인해 주십시오.\n\n이 에러가 반복해서 발생하면\nWii U 사용설명서에 기재된\n닌텐도 고객지원센터에\n문의해 주십시오.",
+    "ko_EU": "Wii U GamePad 업데이트에 실패했습니다.\nGamePad 화면을 확인해 주십시오.\n문제가 계속되면 각 지역의\n고객지원센터에 문의해 주십시오.\n연락처는 Wii U 중요 정보 안내서를\n확인하거나 support.nintendo.com을\n방문해 주십시오.",
+    "ko_US": "Wii U GamePad 업데이트에 실패했습니다.\nGamePad 화면을 확인해 주십시오.\n문제가 계속되면\nsupport.nintendo.com에서\n자세한 정보를 확인해 주십시오."
+   },
+   "error_text_09": {
+    "ko": "Wii U GamePad에 에러가 발생했습니다.\nGamePad 화면을 확인해 주십시오.\n\n이 에러가 반복해서 발생하면\nWii U 사용설명서에 기재된\n닌텐도 고객지원센터에 문의해 주십시오.",
+    "ko_EU": "Wii U GamePad에 에러가 발생했습니다.\nGamePad 화면을 확인해 주십시오.\n문제가 계속되면 각 지역의\n고객지원센터에 문의해 주십시오.\n연락처는 Wii U 중요 정보 안내서를\n확인하거나 support.nintendo.com을\n방문해 주십시오.",
+    "ko_US": "Wii U GamePad에 에러가 발생했습니다.\nGamePad 화면을 확인해 주십시오.\n문제가 계속되면\nsupport.nintendo.com에서\n자세한 정보를 확인해 주십시오."
+   },
+   "error_text_10": {
+    "ko": "배터리 잔량이 부족해\nWii U GamePad를 업데이트할 수 없습니다."
+   },
+   "error_text_11": {
+    "ko": "에러가 발생했습니다.\nWii U GamePad 화면을 확인해 주십시오.\n\n이 에러가 반복해서 발생하면\nWii U 사용설명서에 기재된\n닌텐도 고객지원센터에\n문의해 주십시오.",
+    "ko_EU": "에러가 발생했습니다.\nWii U GamePad 화면을 확인해 주십시오.\n문제가 계속되면 각 지역의\n고객지원센터에 문의해 주십시오.\n연락처는 Wii U 중요 정보 안내서를\n확인하거나 support.nintendo.com을\n방문해 주십시오.",
+    "ko_US": "에러가 발생했습니다.\nWii U GamePad 화면을 확인해 주십시오.\n문제가 계속되면\nsupport.nintendo.com에서\n자세한 정보를 확인해 주십시오."
+   },
+   "error_text_12": {
+    "ko": "해외용 Wii U GamePad로는 업데이트할 수 없습니다.\nGamePad 화면을 확인해 주십시오.\n\n이 본체에 동봉된 GamePad가\n있다면 본체를 다시 시작한 후\n본체의 SYNC 버튼을 두 번 눌러\n등록해 주십시오."
+   },
+   "error_text_13": {
+    "ko": "에러 코드: {1:1:}"
+   },
+   "error_text_14": {
+    "ko": "Wii U GamePad 업데이트에 실패했습니다.\nWii U 본체와 GamePad의 거리가 멀지 않은지,\n사이에 장애물이 없는지 확인해 주십시오.\n\n다른 무선 기기의 통신과 간섭했을 가능성이\n있습니다. 불필요한 기기의 무선 통신을 OFF로 하고\n다시 시도해 주십시오."
+   },
+   "error_text_15": {
+    "ko": "Wii U 본체와의 통신이 불안정해\nWii U GamePad 업데이트에 실패했습니다.\n본체를 다시 시작합니다.\n\n이 에러가 반복해서 발생하면 Wii U 사용설명서에\n기재된 닌텐도 고객지원센터에\n문의해 주십시오.",
+    "ko_EU": "Wii U 본체와의 통신이 불안정해\nWii U GamePad 업데이트에 실패했습니다.\n본체를 다시 시작합니다.\n문제가 계속되면 각 지역의 고객지원센터에\n문의해 주십시오. 연락처는 Wii U 중요 정보\n안내서를 확인하거나 support.nintendo.com을\n방문해 주십시오.",
+    "ko_US": "Wii U 본체와의 통신이 불안정해\nWii U GamePad 업데이트에 실패했습니다.\n본체를 다시 시작합니다.\n\n문제가 계속되면\nsupport.nintendo.com에서 자세한 정보를 확인해 주십시오."
+   },
+   "finish_text_01": {
+    "ko": "업데이트가 완료되었습니다.\n본체를 다시 시작합니다."
+   },
+   "finish_text_02": {
+    "ko": "업데이트가 완료되었습니다.\nWii U GamePad 화면을 확인해 주십시오."
+   },
+   "finish_text_03": {
+    "ko": "Wii U GamePad가 연결되어 있지 않은 경우\n본체의 전원 버튼으로 다시 시작해 주십시오."
+   },
+   "up_tag_01": {
+    "ko": "{1:0:}%"
+   },
+   "up_text_01": {
+    "ko": "업데이트하고 있습니다.\n{0:3:808080ff}{0:2:0050}전원을 끄거나 디스크를 꺼내지 마십시오.{0:2:0064}{0:3:000000ff}",
+    "ko_EU": "업데이트하고 있습니다.\n{0:3:808080ff}{0:2:0050}전원을 끄지 마십시오. 업데이트 방식에 따라서는\n본체의 인터넷 접속을 끊거나\n디스크를 꺼내지 마십시오.{0:2:0064}{0:3:000000ff}",
+    "ko_US": "업데이트하고 있습니다.\n\n{0:2:004b}전원을 끄거나 디스크를 꺼내지 마십시오.{0:2:0064}"
+   }
+  }
+ }
+}

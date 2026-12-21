@@ -1,0 +1,58 @@
+{
+ "title": "00050010-10062000",
+ "app": "소프트웨어와 데이터 이사",
+ "regions": [
+  "JPN",
+  "USA",
+  "EUR"
+ ],
+ "note": "빌드용 레시피(tools/masters.py diff가 만든다 — 손으로 고치지 말 것). 그림은 마스터(완성 PNG, 비공개)를 원본과 같은 형식으로 인코드해 넣고, 리포에는 마스터와 사용자 원본 텍스처의 RGBA XOR 차분만 있다. 그린 방법은 translations/images-src/00050010-10062000.json. 앱 시작 화면(meta/bootTvTex.tga 1280x720, bootDrcTex.tga 854x480 — 세 지역 같은 그림). 'Wii Uへの引っ越し'의 가나 부분을 지우고 'Wii U' 뒤에 '로 이사'(용어집 引っ越し=이사)를 원래 글자 간격·색(0,150,200)으로 쓴 뒤, 줄이 짧아진 만큼 상자 아이콘+글자 묶음을 원래 가운데로 옮긴다. 배경은 가로 줄무늬라 줄별 좌우 색으로 채운다. 'Wii U' 글자와 위쪽 그림은 원본 그대로.",
+ "images": [
+  {
+   "id": "boot-tv",
+   "master": "transfer/bootTvTex.png",
+   "master_sha1": "1d3fd139030ce0a8c44bd1580e22d3720317f12d",
+   "size": [
+    1280,
+    720
+   ],
+   "file": "meta/bootTvTex.tga",
+   "targets": [
+    []
+   ],
+   "bases": [
+    {
+     "title": "{T}",
+     "file": "meta/bootTvTex.tga",
+     "source": [],
+     "diffs": {
+      "821353b2a44d9e8735bba4e6682b536a86471bf5": "diff/transfer/bootTvTex.821353b2.xor.z"
+     }
+    }
+   ]
+  },
+  {
+   "id": "boot-drc",
+   "master": "transfer/bootDrcTex.png",
+   "master_sha1": "371fc4f3cf8aa90e81dfb73ba3feaeadd09d17f1",
+   "size": [
+    854,
+    480
+   ],
+   "file": "meta/bootDrcTex.tga",
+   "targets": [
+    []
+   ],
+   "bases": [
+    {
+     "title": "{T}",
+     "file": "meta/bootDrcTex.tga",
+     "source": [],
+     "diffs": {
+      "eb13480ed8d72bfe085046ab8d6b833298dbeb5a": "diff/transfer/bootDrcTex.eb13480e.xor.z"
+     }
+    }
+   ]
+  }
+ ]
+}

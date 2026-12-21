@@ -1,0 +1,292 @@
+{
+ "source": "v2 clean-room translation from Japanese",
+ "strings": {
+  "LayoutMessage.sarc/Body/Common/Config/FirstBootText_03/FirstBootText_03.msbt": {
+   "@T00_PG18": {
+    "ko": "{0:2:0055}에러가 발생했습니다.\nWii U 본체의 전원을 끄고 다시 시도해 주십시오.\n이 에러가 계속 발생할 경우에는 닌텐도\n고객지원센터로 문의해 주십시오. 연락처는\nWii U 중요 정보 책자 또는\nsupport.nintendo.com에서 확인해 주십시오.\n\n에러가 발생했습니다.\nWii U 본체의 전원을 끄고 다시 시도해 주십시오.\n이 에러가 계속 발생할 경우에는 닌텐도\n고객지원센터로 문의해 주십시오. 연락처는\nWii U 중요 정보 책자 또는\nsupport.nintendo.com에서 확인해 주십시오.{0:2:0064}",
+    "status": "v2"
+   },
+   "@T00_PG19": {
+    "ko": "{0:2:0055}에러가 발생했습니다.\nWii U 본체의 전원을 끄고\n다시 시도해 주십시오.\n이 에러가 계속 발생할 경우에는 닌텐도\n고객지원센터로 문의해 주십시오. 연락처는\nWii U 중요 정보 책자 또는\nsupport.nintendo.com에서 확인해 주십시오.\n\n에러가 발생했습니다.\nWii U 본체의 전원을 끄고\n다시 시도해 주십시오.\n이 에러가 계속 발생할 경우에는 닌텐도\n고객지원센터로 문의해 주십시오. 연락처는\nWii U 중요 정보 책자 또는\nsupport.nintendo.com에서 확인해 주십시오.{0:2:0064}",
+    "status": "v2"
+   },
+   "@T00_PG20": {
+    "ko": "{0:2:0055}에러가 발생했습니다.\nWii U 본체의 전원을 끄고 다시 시도해 주십시오.\n이 에러가 계속 발생할 경우에는 고객지원센터에\n에러 코드를 알려 주십시오. 연락처는\nWii U 중요 정보 책자 또는\nsupport.nintendo.com에서 확인해 주십시오.\n\n에러가 발생했습니다.\nWii U 본체의 전원을 끄고 다시 시도해 주십시오.\n이 에러가 계속 발생할 경우에는 닌텐도\n고객지원센터로 문의해 주십시오. 연락처는\nWii U 중요 정보 책자 또는\nsupport.nintendo.com에서 확인해 주십시오.{0:2:0064}",
+    "status": "v2"
+   },
+   "@T00_PG21": {
+    "ko": "{0:2:0055}에러가 발생했습니다.\nWii U 본체의 전원을 끄고 다시 시도해 주십시오.\n이 에러가 계속 발생할 경우에는 닌텐도\n고객지원센터로 문의해 주십시오. 연락처는\nWii U 중요 정보 책자 또는\nsupport.nintendo.com에서 확인해 주십시오.\n\n에러가 발생했습니다.\nWii U 본체의 전원을 끄고 다시 시도해 주십시오.\n이 에러가 계속 발생할 경우에는 닌텐도\n고객지원센터로 문의해 주십시오. 연락처는\nWii U 중요 정보 책자 또는\nsupport.nintendo.com에서 확인해 주십시오.{0:2:0064}",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/Config/FirstBoot_05/FirstBoot_05.msbt": {
+   "LBtn01_T00": {
+    "ko": "나중에",
+    "status": "v2"
+   },
+   "LBtn01_T00_PG01": {
+    "ko": "나중에",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/Config/Save_02/Save_02.msbt": {
+   "@T04_PG02": {
+    "ko": "{0:2:004b}추가 콘텐츠{0:2:0064}",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/ConfigTv/ConfigTvBase_01/ConfigTvBase_01_firstboot_014.msbt": {
+   "@T01": {
+    "ko": "브로드밴드 인터넷 접속 환경\n(ADSL, 광섬유, 케이블 등)",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/ConfigTv/ConfigTvBase_04/ConfigTvBase_04_acsCreateNA_country_001.msbt": {
+   "@T97": {
+    "ko": "거주 지역의 주 또는 도가 목록에 없으면 국가 설정이 올바르지\n않을 수 있습니다. 본체 설정 ⇒ 본체 정보에서 설정을 확인해 주십시오.\n(주의: 이 설정이 올바르지 않은 상태에서 닌텐도 네트워크 ID를 만들면\n나중에 수정할 수 없습니다.)",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/ConfigTv/ConfigTvBase_04/ConfigTvBase_04_acsCreateNA_timezone_001.msbt": {
+   "@T97": {
+    "ko": "거주 지역의 시간대가 목록에 없으면 국가 설정이 올바르지 않을 수 있습니다.\n본체 설정 ⇒ 본체 정보에서 설정을 확인해 주십시오.\n(주의: 이 설정이 올바르지 않은 상태에서 닌텐도 네트워크 ID를 만들면\n나중에 수정할 수 없습니다.)",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/ConfigTv/ConfigTvBase_06/ConfigTvBase_06_output_001.msbt": {
+   "@T01": {
+    "ko": "HDMI™",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/ConfigTv/ConfigTvBase_06/ConfigTvBase_06_tvsound_006.msbt": {
+   "@T01": {
+    "ko": "HDMI™",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/ConfigTv/ConfigTvBase_09/ConfigTvBase_09_pcontroldetail_002.msbt": {
+   "@T73": {
+    "ko": "일부 기능은 친구로 등록되지 않은 유저와도 통신할 수 있습니다.\n친구로 등록되지 않은 유저와의 통신을 제한하려면\n｢게임 소프트웨어 통신 기능｣, ｢인터넷 브라우저｣,\n｢Miiverse｣ 제한을 설정해 주십시오.",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/ConfigTv/ConfigTvBase_10/ConfigTvBase_10_rating_002_eur_ukwii.msbt": {
+   "@T12": {
+    "ko": "(유럽판 전용)",
+    "status": "v2"
+   },
+   "@T16": {
+    "ko": "(유럽판 전용)",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/ConfigTv/ConfigTvBase_13/ConfigTvBase_13_acsCreateNA_intro_001.msbt": {
+   "@T07": {
+    "ko": "시간대",
+    "status": "v2"
+   },
+   "@T96": {
+    "ko": "지역 및 시간대 설정 화면은 해당 설정이\n필요한 경우에만 표시됩니다.",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/Launcher/CaffeineNews/CaffeineNews.msbt": {
+   "T06": {
+    "ko": "수신한 알림을 표시하기 위해\nWii U GamePad가 자동으로 켜집니다.\n{0:2:0050}{0:3:0000}자동 표시는 언제든지 해제할 수 있습니다.\n다음에서 선택: {0:3:ffff}{0:2:0064}{0:2:0050}{0:3:0000}본체 설정 ⇒ 전원 설정 {0:2:0050}{0:3:0000}⇒\n{0:3:0000}{0:2:0050}퀵 스타트 화면 설정 {0:3:ffff}{0:2:0064}{0:2:0050}{0:3:0000}⇒ 알림 자동 표시{0:3:ffff}{0:2:0064}",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/Launcher/PushNews/PushNews.msbt": {
+   "T01": {
+    "ko": "닌텐도에서 체험판이나 추천 소프트웨어를\n｢어느새 통신｣으로 보내 드립니다.\n\n현재 다른 유저에 의해\n소프트웨어를 수신하도록 설정되어 있습니다.\n{0:3:0000}{0:2:0050}{0:3:0000}{0:2:0050}이 설정은 본체 설정의 ｢인터넷｣에서 변경할 수 있습니다.{0:2:0050}{0:3:0000}{0:2:0064}{0:3:ffff}",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Parts/Common/BtnFrdRequest/BtnFrdRequest/BtnFrdRequest.msbt": {
+   "T00": {
+    "ko": "친구 요청이 도착했습니다!",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Parts/Common/BtnPictSave_01/BtnPictSave_01/BtnPictSave_01.msbt": {
+   "@T03_PG02": {
+    "ko": "{0:2:004b}추가 콘텐츠{0:2:0064}",
+    "status": "v2"
+   }
+  },
+  "SceneMessage.sarc/AcsScene/AcsDialog.msbt": {
+   "acsCoppaCC_014": {
+    "ko": "등록이 완료되었습니다.\n등록한 메일 주소로\n영수증 메일을 송신했습니다.\n{0:3:0000}{0:2:0050}{0:3:0000}{0:2:0050}1시간 이상 지나도 메일이 오지 않을 경우에는\nsupport.nintendo.com을 방문해 주십시오.{0:2:0050}{0:3:0000}{0:2:0064}{0:3:ffff}",
+    "status": "v2"
+   },
+   "acsCoppaMailSend_001": {
+    "ko": "메일을 송신했습니다.\n{0:3:0000}{0:2:0050}{0:3:0000}{0:2:0050}{0:3:0000}{0:2:0050}1시간 이상 지나도 메일이 오지 않을 경우에는\nsupport.nintendo.com을 방문해 주십시오.{0:2:0050}{0:3:0000}{0:2:0050}{0:3:0000}{0:2:0064}{0:3:ffff}",
+    "status": "v2"
+   },
+   "acsCoppaStart_002": {
+    "ko": "자녀의 닌텐도 네트워크 ID를\n만들려면 닌텐도 고객지원센터로\n문의해 주십시오.\n\n1-800-255-3700",
+    "status": "v2"
+   },
+   "acsCreateNA_cancel_001": {
+    "ko": "닌텐도 네트워크 ID 등록을 중지했습니다.\n\n유저 설정에서 나중에\nID를 등록할 수 있습니다.",
+    "status": "v2"
+   },
+   "acsDelete_confirmNA_000": {
+    "ko": "이 닌텐도 네트워크 ID와\n연결된 유저를 삭제할 수 있습니다.\n\nTV 화면의 주의 사항을 읽고\nID를 삭제할지 결정해 주십시오.\n{0:2:0050}{0:3:0000}삭제하지 않은 ID는 계속 사용할 수 있습니다.{0:3:ffff}{0:2:0064}",
+    "status": "v2"
+   },
+   "acsDelete_warningNA_001": {
+    "ko": "닌텐도 네트워크 ID를 삭제하면\n닌텐도 e숍에서 구입한\n소프트웨어를 사용하거나 재다운로드할 수\n없게 되며, 닌텐도 네트워크 ID에 연결된\n모든 잔액도 삭제되어\n사용할 수 없게 됩니다.\n정말 삭제하시겠습니까?",
+    "status": "v2"
+   },
+   "acsLinking_invalid_003": {
+    "ko": "이 닌텐도 네트워크 ID는 이미\n이 본체의 다른 유저에게 등록되어 있습니다.\n\n다른 ID를 등록해 주십시오.\n{0:2:0050}{0:3:0000}같은 ID를 여러 유저에게 등록할 수 없습니다.{0:3:ffff}{0:2:0064}",
+    "status": "v2"
+   },
+   "acsLinking_reLink_001": {
+    "ko": "이 유저에게는 이전에 사용하던\n다음 닌텐도 네트워크 ID를\n등록할 수 있습니다.\n{0:2:006e}{0:3:0001}{2:9:00000000}{0:3:ffff}{0:2:0064}\n이 ID의 정보를 입력해 주십시오.\n{0:3:0000}{0:2:0050}{0:3:0000}{0:2:0050}다른 ID는 등록할 수 없습니다.{0:2:0050}{0:3:0000}{0:2:0064}{0:3:ffff}",
+    "status": "v2"
+   },
+   "acsSetting_sendInfo_005": {
+    "ko": "{0:2:0050}닌텐도의 제품 및 서비스 개선을 위한\n이용 데이터의 수집 및 사용을\n거부하려면 아래의 ｢거부｣를 선택해 주십시오.\n오프라인 상태에서 거부하면 이후에 생성되는\n이용 정보에만 적용됩니다. 이미 수집된 데이터의\n사용도 중지하려면 온라인 상태에서\n거부해 주십시오. 거부하시겠습니까?{0:2:0064}",
+    "status": "v2"
+   },
+   "acsSetting_sendInfo_006": {
+    "ko": "{0:2:0050}현재 닌텐도의 제품 및 서비스 개선을 위한\n이용 데이터의 수집 및 사용을 거부한 상태입니다.\n이용 데이터에는 본체 이용 정보(플레이 기록 등)와\n시스템 설정 내용이 포함됩니다.\n이전 선택을 취소하고\n수집 및 사용을 다시\n허용하시겠습니까?{0:2:0064}",
+    "status": "v2"
+   },
+   "acsSetting_sendinfo_004": {
+    "ko": "{0:2:0050}닌텐도의 제품 및 서비스 개선을 위한\n이용 정보의 수집 및 사용을\n거부했습니다. 참고:\n오프라인 상태에서 거부한 경우 이후에\n생성되는 이용 정보에만 적용됩니다. 이미 수집된\n이용 정보의 사용도 중지하려면\n온라인 상태에서 다시 거부해 주십시오.{0:2:0064}",
+    "status": "v2"
+   }
+  },
+  "SceneMessage.sarc/AcsScene/AcsNavi.msbt": {
+   "acsCreateNavi_toParent_001": {
+    "ko": "새 유저는 반드시 보호자가 추가해 주십시오.",
+    "status": "v2"
+   },
+   "acsLinkCheckNavi_guide_009": {
+    "ko": "닌텐도 네트워크 ID를 만든 적이 있습니까?\n{0:3:0000}{0:2:0050}{0:3:0000}{0:2:0050}잘 모르겠으면 ｢아니요｣를 선택해 주십시오.{0:2:0050}{0:3:0000}{0:2:0064}{0:3:ffff}",
+    "status": "v2"
+   },
+   "acsLinkCheckNavi_toLink_002": {
+    "ko": "보유 중인 ID를 이 Wii U 본체에 등록하시겠습니까?\n{0:3:0000}{0:2:0050}{0:3:0000}{0:2:0050}{0:3:0000}{0:2:0050}ID는 Wii U 본체 한 대에만 등록할 수 있습니다.{0:2:0050}{0:3:0000}{0:2:0050}{0:3:0000}{0:2:0064}{0:3:ffff}",
+    "status": "v2"
+   },
+   "acsLinkingNavi_toParent_001": {
+    "ko": "닌텐도 네트워크 ID는 반드시 보호자가\n만들거나 등록해 주십시오.",
+    "status": "v2"
+   }
+  },
+  "SceneMessage.sarc/AcsScene/AcsScene.msbt": {
+   "acsTextCreateBusinessMail": {
+    "ko": "닌텐도의 제품 업데이트 소식, 신작 소프트웨어,\n세일 및 특별 혜택 정보를 메일로\n받아 보시겠습니까?\n{0:2:0050}이 설정은 유저 설정에서 언제든지 변경할 수 있습니다.{0:2:0064}",
+    "status": "v2"
+   }
+  },
+  "SceneMessage.sarc/CommonScene/PinCodeUnlock.msbt": {
+   "PinCodeUnlock_MenHighRating": {
+    "ko": "청소년 보호 기능의 ｢이용등급 제한｣으로\n이 소프트웨어의 사용이 제한되어 있습니다.\n\n만 18세 이상인 경우 비밀번호를\n입력하여 이 소프트웨어를 사용해 주십시오.",
+    "status": "v2"
+   }
+  },
+  "SceneMessage.sarc/FrdScene/FrdDialogRequestHandling.msbt": {
+   "scene_ConfirmDeletingRequest": {
+    "ko": "이 유저의 친구 요청을 삭제하시겠습니까?\n{0:2:0050}{0:3:0000}친구 요청을 삭제한 사실은\n상대에게 전달되지 않습니다.{0:3:ffff}{0:2:0064}",
+    "status": "v2"
+   }
+  },
+  "SceneMessage.sarc/MenuScene/MenuDialog.msbt": {
+   "actSelect_confirmPassSkip_001": {
+    "ko": "비밀번호를 저장했습니다.\n\n이 유저는 선택할 때\n비밀번호를 입력하지 않아도 됩니다.\n{0:3:0000}{0:2:0050}{0:3:0000}{0:2:0050}저장 데이터와 닌텐도 e숍 잔액에 대한\n무단 접근을 막으려면\n유저 설정에서 이 설정을 변경해 주십시오.{0:2:0050}{0:3:0000}{0:2:0064}{0:3:ffff}",
+    "status": "v2"
+   }
+  },
+  "SceneMessage.sarc/ParentalScene/ParentalDialogPControl.msbt": {
+   "@T00_PG28": {
+    "ko": "비밀번호로 보호되지 않은 유저가 있습니다.\n어린 플레이어가 청소년 보호 기능이 적절하지\n않게 설정된 유저를 선택하지 못하도록\n유저마다 서로 다른 비밀번호를 설정하고\n항상 비밀번호를 입력하도록\n설정해 두실 것을 권장합니다.\n{0:2:0050}{0:3:0000}{0:2:0050}{0:3:0000}설정 변경은 유저 설정에서 할 수 있습니다.{0:3:0000}{0:2:0050}{0:3:ffff}{0:2:0064}",
+    "status": "v2"
+   }
+  },
+  "SceneMessage.sarc/SetScene/SetDialogDataManage.msbt": {
+   "@T00_PG48": {
+    "ko": "이동 중입니다...\n\nUSB 저장 장치를 뽑거나\n본체의 전원을 끄지 마십시오.\n{0:2:0050}{0:3:0000}자동 전원 OFF 기능이\n일시적으로 해제되어 있습니다.{0:3:ffff}{0:2:0064}",
+    "status": "v2"
+   },
+   "@T00_PG57": {
+    "ko": "데이터를 본체 저장 메모리로\n복사했습니다.\n{0:3:0000}{0:2:0050}본체 저장 메모리와 USB 저장 장치 양쪽에\n같은 소프트웨어 데이터가 있는 경우에는\nUSB 저장 장치의 데이터를 사용합니다.{0:2:0064}{0:3:ffff}",
+    "status": "v2"
+   },
+   "@T00_PG58": {
+    "ko": "데이터를 USB 저장 장치 1로\n복사했습니다.\n{0:3:0000}{0:2:0050}본체 저장 메모리와 USB 저장 장치 양쪽에\n같은 소프트웨어 데이터가 있는 경우에는\nUSB 저장 장치의 데이터를 사용합니다.{0:2:0064}{0:3:ffff}",
+    "status": "v2"
+   },
+   "@T00_PG59": {
+    "ko": "데이터를 USB 저장 장치 2로\n복사했습니다.\n{0:3:0000}{0:2:0050}본체 저장 메모리와 USB 저장 장치 양쪽에\n같은 소프트웨어 데이터가 있는 경우에는\nUSB 저장 장치의 데이터를 사용합니다.{0:2:0064}{0:3:ffff}",
+    "status": "v2"
+   },
+   "@T00_PG77": {
+    "ko": "복사를 중지했습니다.\n\n일부 데이터는 이미 복사되었습니다.\n{0:2:0050}{0:3:0000}{0:2:0050}{0:3:0000}이 처리에서 덮어쓸 예정이었던\n데이터는 이미 삭제되었습니다.{0:3:0000}{0:2:0050}{0:3:ffff}{0:2:0064}",
+    "status": "v2"
+   },
+   "@T00_PG85": {
+    "ko": "소프트웨어를 삭제했습니다.\n\n저장 데이터도 삭제하시겠습니까?\n{0:3:0000}{0:2:0050}Wii 메뉴의 Wii 옵션으로 이동합니다.\n{0:3:0000}{0:2:0050}Wii 메뉴를 사용하려면 Wii 리모컨이 필요합니다.{0:2:0050}{0:3:0000}{0:2:0064}{0:3:ffff}",
+    "status": "v2"
+   },
+   "@T00_PG86": {
+    "ko": "이 소프트웨어의 저장 데이터는\n데이터 관리에 표시되지 않게 됩니다.\n{0:3:0000}{0:2:0050}저장 데이터는 {0:3:0000}{0:2:0050}Wii 메뉴의\nWii 옵션{0:2:0050}{0:3:0000}에서 확인하거나 삭제할 수 있습니다.{0:2:0064}{0:3:ffff}",
+    "status": "v2"
+   }
+  },
+  "SceneMessage.sarc/SetScene/SetDialogInitialize.msbt": {
+   "@T00_PG00": {
+    "ko": "TV 화면에 표시된\n주의 사항을 읽고\n｢다음｣을 터치해 주십시오.\n{0:3:0000}{0:2:0050}모든 콘텐츠와 설정이 삭제될 때까지\nTV에 Wii U 화면을 표시해 두십시오.{0:2:0064}{0:3:ffff}",
+    "status": "v2"
+   },
+   "@T00_PG07": {
+    "ko": "아직 초기화가 완료되지 않았습니다.\n\nTV에서 ｢다시 시도｣를 선택해 주십시오.\n{0:3:0000}{0:2:0050}{0:3:0000}{0:2:0050}{0:3:0000}{0:2:0050}모든 콘텐츠와 설정이 삭제될 때까지\nTV에 Wii U 화면을 표시해 두십시오.{0:2:0050}{0:3:0000}{0:2:0050}{0:3:0000}{0:2:0064}{0:3:ffff}",
+    "status": "v2"
+   }
+  },
+  "SceneMessage.sarc/SetScene/SetDialogInternet.msbt": {
+   "@T00_PG10": {
+    "ko": "connectraku_004",
+    "status": "v2"
+   },
+   "@T00_PG23": {
+    "ko": "인터넷 접속 설정을 중지합니다.\n계속하시겠습니까?\n{0:2:0050}{0:3:0000}{0:2:0050}{0:3:0000}네트워크 정보는 저장됩니다.{0:3:0000}{0:2:0050}{0:3:ffff}{0:2:0064}",
+    "status": "v2"
+   }
+  },
+  "SceneMessage.sarc/SetScene/SetDialogRegion.msbt": {
+   "@T00_PG00": {
+    "ko": "｢청소년 보호 기능｣의 ｢이용등급 제한｣이\n초기화되며 모든 유저에게\n적용됩니다. 계속하시겠습니까?",
+    "status": "v2"
+   }
+  },
+  "SceneMessage.sarc/SetScene/SetDialogTroll.msbt": {
+   "@T00_PG06": {
+    "ko": "목록에 없는 제조사의 기기는\n지원하지 않습니다.\n{0:2:0050}{0:3:0000}{0:2:0050}{0:3:0000}TV를 시청할 때 사용하는 다른 기기가 있다면\n그 기기로 TV 리모컨을\n설정해 보십시오.{0:3:0000}{0:2:0050}{0:3:ffff}{0:2:0064}",
+    "status": "v2"
+   }
+  },
+  "SceneMessage.sarc/SetScene/SetMessageInternet.msbt": {
+   "@T00_PG07": {
+    "ko": "connectraku_001",
+    "status": "v2"
+   },
+   "@T00_PG08": {
+    "ko": "connectraku_002",
+    "status": "v2"
+   }
+  },
+  "SceneMessage.sarc/SetScene/SetMessageSupportInfo.msbt": {
+   "@T00_PG03": {
+    "ko": "Nintendo of America Inc.\n4600 150th Ave NE\nRedmond, WA 98052 USA\n\n고객 지원은 아래를 방문해 주십시오.\n{0:2:005f}http://support.nintendo.com/wiiu/devicehelp{0:2:0064}",
+    "status": "v2"
+   }
+  }
+ },
+ "title": "00050010/10040000"
+}

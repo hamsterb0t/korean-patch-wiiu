@@ -1,0 +1,98 @@
+{
+ "title": "00050010-10048000",
+ "app": "청소년 보호 기능",
+ "regions": [
+  "JPN",
+  "USA",
+  "EUR"
+ ],
+ "region_dirs": {
+  "JPN": "Jp",
+  "USA": "Us",
+  "EUR": "Eu"
+ },
+ "langs": {
+  "JPN": [
+   "JpJa"
+  ],
+  "USA": [
+   "UsEn",
+   "UsFr",
+   "UsSp",
+   "UsPo"
+  ],
+  "EUR": [
+   "EuEn",
+   "EuFr",
+   "EuGe",
+   "EuIt",
+   "EuSp",
+   "EuPo",
+   "EuDu",
+   "EuRu"
+  ]
+ },
+ "note": "빌드용 레시피(tools/masters.py diff가 만든다 — 손으로 고치지 말 것). 그림은 마스터(완성 PNG, 비공개)를 원본과 같은 형식으로 인코드해 넣고, 리포에는 마스터와 사용자 원본 텍스처의 RGBA XOR 차분만 있다. 그린 방법은 translations/images-src/00050010-10048000.json. 청소년 보호 기능의 TV 안내용 GamePad 화면 캡처 2장(C2-3, ParentalTvCap_<R>.szs). 이 화면은 Cemu에서 비밀번호 설정을 거쳐야 열려 원본 캡처 위에 CafeKr.ttf로 글자만 다시 썼다(문구는 리포 번역 00050010-10048000.ko.json 그대로, 제목은 용어집 '청소년 보호 기능'). 모서리 버튼 글자는 본체 설정 Cemu 캡처에서 가져왔다. 완성 그림 대신 원본 대비 XOR 차분만 두며, 바탕은 모든 지역 공통으로 일본판 00050010-10048000의 ParentalTvCap_Jp.szs다. 연령 등급 그림(rating_002_jpn*, CERO)은 결정 전이라 유지.",
+ "images": [
+  {
+   "id": "pcl-pcontroldetail_001A0",
+   "master": "parental-controls/pcontroldetail_001A0.png",
+   "master_sha1": "4c2d1ff3c8e9117b1b6fc28976ab2107d1789e4c",
+   "size": [
+    854,
+    480
+   ],
+   "file": "content/{R}/Model/ParentalTvCap_{R}.szs",
+   "targets": [
+    [
+     "gsys.bfres",
+     "pcontroldetail_001A0_{L}"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "00050010-10048000",
+     "file": "content/Jp/Model/ParentalTvCap_Jp.szs",
+     "source": [
+      "gsys.bfres",
+      "pcontroldetail_001A0_JpJa"
+     ],
+     "diffs": {
+      "579601f0ed2f956ccca9bfc3c599d7c4a2e5412d": "diff/parental-controls/pcontroldetail_001A0.579601f0.xor.z"
+     }
+    }
+   ],
+   "how": "CafeKr로 다시 쓴 글자: 청소년 보호 기능 / 설정 삭제 / 제한할 항목 선택 / 비밀번호 변경 / 메일 주소 변경; 왼쪽 아래 '종료'는 본체 설정 Cemu 캡처의 글자"
+  },
+  {
+   "id": "pcl-pcontrol_009A0",
+   "master": "parental-controls/pcontrol_009A0.png",
+   "master_sha1": "0732bcd167af76a42393154576a1474232220ea1",
+   "size": [
+    854,
+    480
+   ],
+   "file": "content/{R}/Model/ParentalTvCap_{R}.szs",
+   "targets": [
+    [
+     "gsys.bfres",
+     "pcontrol_009A0_{L}"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "00050010-10048000",
+     "file": "content/Jp/Model/ParentalTvCap_Jp.szs",
+     "source": [
+      "gsys.bfres",
+      "pcontrol_009A0_JpJa"
+     ],
+     "diffs": {
+      "b910c77ec1b80b014f90751e1b7b9c1715c222f7": "diff/parental-controls/pcontrol_009A0.b910c77e.xor.z"
+     }
+    }
+   ],
+   "how": "CafeKr로 다시 쓴 글자: 청소년 보호 기능 / 처음 키운 반려동물의 이름은? / 졸업한 초등학교의 이름은? / 처음 산 자동차의 차종은?; 왼쪽 아래 '뒤로'는 본체 설정 Cemu 캡처의 글자"
+  }
+ ]
+}

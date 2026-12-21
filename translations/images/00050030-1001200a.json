@@ -1,0 +1,50 @@
+{
+ "title": "00050030-1001200a",
+ "app": "인터넷 브라우저",
+ "regions": [
+  "JPN",
+  "USA",
+  "EUR"
+ ],
+ "note": "빌드용 레시피(tools/masters.py diff가 만든다 — 손으로 고치지 말 것). 그림은 마스터(완성 PNG, 비공개)를 원본과 같은 형식으로 인코드해 넣고, 리포에는 마스터와 사용자 원본 텍스처의 RGBA XOR 차분만 있다. 그린 방법은 translations/images-src/00050030-1001200a.json. 로딩 화면 로고. 일본어판 SurfLogo_JP의 가타카나 줄(インターネットブラウザー)을 '인터넷 브라우저'로 바꾸고(글자색은 원본 가타카나의 줄별 그라데이션을 그대로 씀), 영문판 SurfLogo_EN에도 같은 그림을 넣는다. 'Internet Browser' 영문 로고는 원본 그대로. 자간 0, 굵은 가타카나에 맞춰 획 1px 덧그림.",
+ "images": [
+  {
+   "id": "logo",
+   "master": "browser/SurfLogo_JP.png",
+   "master_sha1": "c04f50c790968ffc8df65191e1bbb97a91adb6d1",
+   "size": [
+    400,
+    100
+   ],
+   "file": "content/initial.oma",
+   "targets": [
+    [
+     "layouts/bodies/AppLoading.arc",
+     "timg/SurfLogo_JP^q.bflim"
+    ],
+    [
+     "layouts/bodies/AppLoading.arc",
+     "timg/SurfLogo_EN^q.bflim"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "{T}",
+     "file": "content/initial.oma",
+     "source": [
+      "layouts/bodies/AppLoading.arc",
+      "timg/SurfLogo_JP^q.bflim"
+     ],
+     "diffs": {
+      "b14220cd1becf0a2c55e74f30ce01bbe05048b5b": "diff/browser/SurfLogo_JP.b14220cd.xor.z"
+     }
+    }
+   ],
+   "preview_bg": [
+    255,
+    255,
+    255
+   ]
+  }
+ ]
+}

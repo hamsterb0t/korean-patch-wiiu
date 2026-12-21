@@ -1,0 +1,320 @@
+{
+ "title": "00050030-1001300a",
+ "app": "Nintendo TVii",
+ "regions": [
+  "JPN",
+  "USA",
+  "EUR"
+ ],
+ "region_suffix": {
+  "JPN": "JP",
+  "USA": "",
+  "EUR": "JP"
+ },
+ "note": "빌드용 레시피(tools/masters.py diff가 만든다 — 손으로 고치지 말 것). 그림은 마스터(완성 PNG, 비공개)를 원본과 같은 형식으로 인코드해 넣고, 리포에는 마스터와 사용자 원본 텍스처의 RGBA XOR 차분만 있다. 그린 방법은 translations/images-src/00050030-1001300a.json. C2-5b: Nintendo TVii(JPN 1001300A·USA 1001310A·EUR 1001320A) 로컬 그림 속 글자. 기동 로딩 화면 레이아웃 content/layouts/AppLoading{JP}.arc.lh(LH 압축 SARC, tools/lh.py; EUR 타이틀도 일본판 AppLoadingJP를 씀)의 오전/오후·월·일·로고, 공통 UI unified_lyt.arc.lh의 큰 로고, 요일 GFX2 week_JP.gfx(JPN)·week_US*.gfx(USA). unified_lyt의 나머지 텍스처와 meta/*.tga(Nintendo 로고·검은 화면)·vino_Logo_854.png(상표 로고)는 글자 없음/원문 유지. 편성표 등 본 화면은 서버 웹(서비스 종료)이라 로컬 그림이 없다. 글꼴 CafeKr. 마스터 PNG는 비공개, 만든 스크립트는 (비공개 스크립트) ops가 비어 있으므로 masters.py export로는 다시 만들 수 없고 masters.json specs의 마스터를 쓴다.",
+ "images": [
+  {
+   "id": "ampmJP",
+   "master": "tvii/ampmJP.png",
+   "master_sha1": "843cfcc50470611ce731514c0bea36206ef093e3",
+   "size": [
+    120,
+    100
+   ],
+   "file": "content/layouts/AppLoading{S}.arc.lh",
+   "targets": [
+    [
+     "timg/ampmJP^s.bflim"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "{T}",
+     "file": "content/layouts/AppLoading{S}.arc.lh",
+     "source": [
+      "timg/ampmJP^s.bflim"
+     ],
+     "diffs": {
+      "523339fb8fa7929b46cbc283d361b23c1ddf9d3a": "diff/tvii/ampmJP.523339fb.xor.z"
+     }
+    }
+   ],
+   "how": "기동 로딩 화면 시각 옆 AM/PM(일본식, 두 글자 세로) → 왼쪽 칸 '오/전', 오른쪽 칸 '오/후'(본체 시계 표기 오전·오후)"
+  },
+  {
+   "id": "ampmUsEn",
+   "master": "tvii/ampmUsEn.png",
+   "master_sha1": "73a5172d0e91f313e85b36abfdb03bcd12d29a0f",
+   "size": [
+    256,
+    62
+   ],
+   "file": "content/layouts/AppLoading{S}.arc.lh",
+   "targets": [
+    [
+     "timg/ampmUsEn^s.bflim"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "{T}",
+     "file": "content/layouts/AppLoading{S}.arc.lh",
+     "source": [
+      "timg/ampmUsEn^s.bflim"
+     ],
+     "diffs": {
+      "bed77ca05b1185235a67d55d254b94563298130a": "diff/tvii/ampmUsEn.bed77ca0.xor.z"
+     }
+    }
+   ],
+   "how": "기동 로딩 화면 시각 옆 a.m./p.m.(북미식, 가로) → 왼쪽 반 '오전', 오른쪽 반 '오후'(두 칸 같은 높이)"
+  },
+  {
+   "id": "monthJP",
+   "master": "tvii/monthJP.png",
+   "master_sha1": "6d2f2f754a4f744ee3aa5ea5ab95742accae0124",
+   "size": [
+    80,
+    80
+   ],
+   "file": "content/layouts/AppLoading{S}.arc.lh",
+   "targets": [
+    [
+     "timg/monthJP^s.bflim"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "{T}",
+     "file": "content/layouts/AppLoading{S}.arc.lh",
+     "source": [
+      "timg/monthJP^s.bflim"
+     ],
+     "diffs": {
+      "27451bdde0354177dbb294f08aca32e41a808ca0": "diff/tvii/monthJP.27451bdd.xor.z"
+     }
+    }
+   ],
+   "how": "기동 로딩 화면 날짜의 月 → '월'"
+  },
+  {
+   "id": "dayJP",
+   "master": "tvii/dayJP.png",
+   "master_sha1": "dc115db5f37a2cd1be63e3c36e7ab19cd4185349",
+   "size": [
+    80,
+    80
+   ],
+   "file": "content/layouts/AppLoading{S}.arc.lh",
+   "targets": [
+    [
+     "timg/dayJP^s.bflim"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "{T}",
+     "file": "content/layouts/AppLoading{S}.arc.lh",
+     "source": [
+      "timg/dayJP^s.bflim"
+     ],
+     "diffs": {
+      "50c95f8d8c93ccfabb96bced9afd6e09b0f8e970": "diff/tvii/dayJP.50c95f8d.xor.z"
+     }
+    }
+   ],
+   "how": "기동 로딩 화면 날짜의 日 → '일'"
+  },
+  {
+   "id": "vino_logo_380_JP",
+   "master": "tvii/vino_logo_380_JP.png",
+   "master_sha1": "a9c24062de81981bd0ec466255a3a054de7059eb",
+   "size": [
+    380,
+    80
+   ],
+   "file": "content/layouts/AppLoading{S}.arc.lh",
+   "targets": [
+    [
+     "timg/vino_logo_380_JP^q.bflim"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "{T}",
+     "file": "content/layouts/AppLoading{S}.arc.lh",
+     "source": [
+      "timg/vino_logo_380_JP^q.bflim"
+     ],
+     "diffs": {
+      "22ef654ea288abccb33096574014b5035c440409": "diff/tvii/vino_logo_380_JP.22ef654e.xor.z"
+     }
+    }
+   ],
+   "how": "'Nintendo TVii' 상표 로고는 원문 그대로, 일본어판 로고 아래 가타카나 읽기 줄(ニンテンドー ティービー)만 지움"
+  },
+  {
+   "id": "vino_logo_490_JP",
+   "master": "tvii/vino_logo_490_JP.png",
+   "master_sha1": "7c1b67fe4cca9f955f4b611447ceb2d7b1190fc7",
+   "size": [
+    490,
+    104
+   ],
+   "file": "content/layouts/unified_lyt.arc.lh",
+   "targets": [
+    [
+     "timg/vino_logo_490_JP^q.bflim"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "{T}",
+     "file": "content/layouts/unified_lyt.arc.lh",
+     "source": [
+      "timg/vino_logo_490_JP^q.bflim"
+     ],
+     "diffs": {
+      "ac96630bbf0644021f435830b56d7ed45fd52910": "diff/tvii/vino_logo_490_JP.ac96630b.xor.z"
+     }
+    }
+   ],
+   "how": "공통 UI의 큰 로고: 'Nintendo TVii' 원문 그대로, 가타카나 읽기 줄만 지움"
+  },
+  {
+   "id": "week_JP",
+   "master": "tvii/week_JP.png",
+   "master_sha1": "a32c223f84bde6531cbd79e2d0b140a0b14ba1e5",
+   "size": [
+    100,
+    630
+   ],
+   "file": "content/layouts/week_JP.gfx",
+   "targets": [
+    []
+   ],
+   "bases": [
+    {
+     "title": "{T}",
+     "file": "content/layouts/week_JP.gfx",
+     "source": [],
+     "diffs": {
+      "0b865ff82657ecf0c0eb21575694849b94797695": "diff/tvii/week_JP.0b865ff8.xor.z"
+     }
+    }
+   ],
+   "regions": [
+    "JPN"
+   ],
+   "how": "요일 글자(GFX2/GTX, BC4 흑백) 日月火水木金土 → 일월화수목금토, 흰 둥근 상자는 원본 그대로"
+  },
+  {
+   "id": "week_USEn",
+   "master": "tvii/week_US.png",
+   "master_sha1": "ab908eb1684ca219e470821356bdcd1b6f7cd11d",
+   "size": [
+    196,
+    490
+   ],
+   "file": "content/layouts/week_USEn.gfx",
+   "targets": [
+    []
+   ],
+   "bases": [
+    {
+     "title": "{T}",
+     "file": "content/layouts/week_USEn.gfx",
+     "source": [],
+     "diffs": {
+      "28a4259efc776ed06db31e6f769c8e94663d25ea": "diff/tvii/week_US.28a4259e.xor.z"
+     }
+    }
+   ],
+   "regions": [
+    "USA"
+   ],
+   "how": "북미판 요일 글자(영·불·포·서 4벌) → 한 마스터 '(일)'~'(토)'로 통일"
+  },
+  {
+   "id": "week_USFr",
+   "master": "tvii/week_US.png",
+   "master_sha1": "ab908eb1684ca219e470821356bdcd1b6f7cd11d",
+   "size": [
+    196,
+    490
+   ],
+   "file": "content/layouts/week_USFr.gfx",
+   "targets": [
+    []
+   ],
+   "bases": [
+    {
+     "title": "{T}",
+     "file": "content/layouts/week_USFr.gfx",
+     "source": [],
+     "diffs": {
+      "98ee6628d8f15112a832e23a1a3853463b199338": "diff/tvii/week_US.98ee6628.xor.z"
+     }
+    }
+   ],
+   "regions": [
+    "USA"
+   ],
+   "how": "북미판 요일 글자(영·불·포·서 4벌) → 한 마스터 '(일)'~'(토)'로 통일"
+  },
+  {
+   "id": "week_USPo",
+   "master": "tvii/week_US.png",
+   "master_sha1": "ab908eb1684ca219e470821356bdcd1b6f7cd11d",
+   "size": [
+    196,
+    490
+   ],
+   "file": "content/layouts/week_USPo.gfx",
+   "targets": [
+    []
+   ],
+   "bases": [
+    {
+     "title": "{T}",
+     "file": "content/layouts/week_USPo.gfx",
+     "source": [],
+     "diffs": {
+      "10f22455a36ce3181a51149672c26d9127c24d28": "diff/tvii/week_US.10f22455.xor.z"
+     }
+    }
+   ],
+   "regions": [
+    "USA"
+   ],
+   "how": "북미판 요일 글자(영·불·포·서 4벌) → 한 마스터 '(일)'~'(토)'로 통일"
+  },
+  {
+   "id": "week_USSp",
+   "master": "tvii/week_US.png",
+   "master_sha1": "ab908eb1684ca219e470821356bdcd1b6f7cd11d",
+   "size": [
+    196,
+    490
+   ],
+   "file": "content/layouts/week_USSp.gfx",
+   "targets": [
+    []
+   ],
+   "bases": [
+    {
+     "title": "{T}",
+     "file": "content/layouts/week_USSp.gfx",
+     "source": [],
+     "diffs": {
+      "51c34f0236565ab89d5288ec5121f3168f1bb346": "diff/tvii/week_US.51c34f02.xor.z"
+     }
+    }
+   ],
+   "regions": [
+    "USA"
+   ],
+   "how": "북미판 요일 글자(영·불·포·서 4벌) → 한 마스터 '(일)'~'(토)'로 통일"
+  }
+ ]
+}

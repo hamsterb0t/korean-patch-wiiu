@@ -1,0 +1,50 @@
+{
+ "title": "00050030-1001600a",
+ "app": "Miiverse",
+ "regions": [
+  "JPN",
+  "USA",
+  "EUR"
+ ],
+ "note": "빌드용 레시피(tools/masters.py diff가 만든다 — 손으로 고치지 말 것). 그림은 마스터(완성 PNG, 비공개)를 원본과 같은 형식으로 인코드해 넣고, 리포에는 마스터와 사용자 원본 텍스처의 RGBA XOR 차분만 있다. 그린 방법은 translations/images-src/00050030-1001600a.json. 로딩 화면 로고. 일본어판 Logo_JP의 가타카나 줄(ミーバース)을 한국어 읽기 '미버스'로 바꾸고, 영문판 Logo(가타카나 없음)에도 같은 그림을 넣어 본체 언어와 상관없이 한국어 병기판이 보이게 한다. 'Miiverse' 상표 글자와 TM은 원본 그대로. 자간: 원본과 나란히 비교(0 / 상자 폭 80% / 100%로 벌림)해 0으로 정함 — 한글 3음절을 가타카나 줄 폭만큼 벌리면 '미 버 스'처럼 낱글자로 흩어져 읽히고, 원본의 넓은 폭은 자간이 아니라 장음 부호(ー)·글자 수(5자) 때문이다(인터넷 브라우저 가타카나는 자간 없이 붙여 씀). 굵기는 로고체 가타카나에 맞춰 획 1px 덧그림.",
+ "images": [
+  {
+   "id": "logo",
+   "master": "miiverse/Logo_JP.png",
+   "master_sha1": "4fca9d824821d428300aabf57625e1f60d544b37",
+   "size": [
+    600,
+    150
+   ],
+   "file": "content/initial.oma",
+   "targets": [
+    [
+     "layouts/bodies/Boot.arc",
+     "timg/Logo_JP^l.bflim"
+    ],
+    [
+     "layouts/bodies/Boot.arc",
+     "timg/Logo^l.bflim"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "{T}",
+     "file": "content/initial.oma",
+     "source": [
+      "layouts/bodies/Boot.arc",
+      "timg/Logo_JP^l.bflim"
+     ],
+     "diffs": {
+      "3a7de13634a91c007cc97df225be2793714cb1b4": "diff/miiverse/Logo_JP.3a7de136.xor.z"
+     }
+    }
+   ],
+   "preview_bg": [
+    255,
+    255,
+    255
+   ]
+  }
+ ]
+}

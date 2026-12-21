@@ -1,0 +1,136 @@
+{
+ "source": "v2 clean-room translation from Japanese",
+ "strings": {
+  "LayoutMessage.sarc/Body/Common/SWKBD/Alert/Alert.msbt": {
+   "T_HWKBDGuide": {
+    "ko": "USB 키보드로는 입력할 수 없습니다.",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/SWKBD/BtnScene/BtnScene.msbt": {
+   "@T_BtnSceneR": {
+    "ko": "OK",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/SWKBD/KeyTop50on/KeyTop50on.msbt": {
+   "L_BtnSpace": {
+    "ko": "공백",
+    "status": "v2"
+   },
+   "L_BtnInputMode": {
+    "ko": "전환",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/SWKBD/KeyTopCellPhone/KeyTopCellPhone.msbt": {
+   "L_BtnPreEnter": {
+    "ko": "다음 글자",
+    "status": "v2"
+   },
+   "L_BtnSpace": {
+    "ko": "공백",
+    "status": "v2"
+   },
+   "L_BtnInputMode": {
+    "ko": "전환",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/SWKBD/KeyTopHandwriting/KeyTopHandwriting.msbt": {
+   "L_BtnSpace": {
+    "ko": "공백",
+    "status": "v2"
+   },
+   "L_BtnChangeAll": {
+    "ko": "전부",
+    "status": "v2"
+   },
+   "L_BtnDeleteChar": {
+    "ko": "다시 쓰기",
+    "status": "v2"
+   },
+   "L_BtnInputMode": {
+    "ko": "전환",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/SWKBD/KeyTopInputMode/KeyTopInputMode.msbt": {
+   "L_BtnInputEuroEU": {
+    "ko": "특수문자",
+    "status": "v2"
+   },
+   "L_BtnInputSignUS": {
+    "ko": "기호",
+    "status": "v2"
+   },
+   "L_BtnInputEuroUS": {
+    "ko": "특수문자",
+    "status": "v2"
+   },
+   "L_BtnInputHand": {
+    "ko": "손글씨",
+    "status": "v2"
+   },
+   "L_BtnInputCell": {
+    "ko": "휴대",
+    "status": "v2"
+   },
+   "L_BtnInputSign": {
+    "ko": "기호",
+    "status": "v2"
+   },
+   "L_BtnInputKana": {
+    "ko": "50음",
+    "status": "v2"
+   },
+   "L_BtnInputQweJPN": {
+    "ko": "키보드",
+    "status": "v2"
+   },
+   "L_BtnInputSignEU": {
+    "ko": "기호",
+    "status": "v2"
+   },
+   "T_InputModeJP": {
+    "ko": "입력 방법 전환",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/SWKBD/KeyTopQwerty_QT3/KeyTopQwerty_QT3.msbt": {
+   "L_BtnSpace": {
+    "ko": "공백",
+    "status": "v2"
+   },
+   "L_BtnInputMode": {
+    "ko": "전환",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/SWKBD/KeyTopSign/KeyTopSign.msbt": {
+   "L_BtnSpace": {
+    "ko": "공백",
+    "status": "v2"
+   },
+   "L_BtnInputMode": {
+    "ko": "전환",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/SWKBD/TextAreaPro_00/TextAreaPro_00.msbt": {
+   "L_Copy": {
+    "ko": "복사",
+    "status": "v2"
+   },
+   "L_Paste": {
+    "ko": "붙여넣기",
+    "status": "v2"
+   },
+   "T_guide": {
+    "ko": "가이드",
+    "status": "v2"
+   }
+  }
+ },
+ "title": "swkbd"
+}

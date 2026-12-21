@@ -1,0 +1,61 @@
+# build
+build/
+dist/
+out/
+*.o
+*.d
+*.elf
+*.3dsx
+*.smdh
+*.rpx
+*.wuhb
+*.wps
+*.map
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+
+# 로컬 입력(사용자 덤프에서 추출한 원본) — 절대 커밋 금지
+inputs/
+dumps/
+private/
+
+# 기기 고유 데이터·키
+otp.bin
+seeprom.bin
+boot9*.bin
+boot11*.bin
+movable.sed
+SecureInfo_*
+LocalFriendCodeSeed_*
+HWCAL*
+essential.exefs
+*sysnand*.bin
+slc*.bin
+mlc*.bin
+keys.txt
+aes_keys.txt
+*common_key*
+
+# 닌텐도 원본 바이너리
+*.cia
+*.3ds
+*.cci
+*.cxi
+*.app
+*.tmd
+*.tik
+*.wud
+*.wux
+*.szs
+*.sarc
+*.msbt
+*.bcfnt
+*.bffnt
+code.bin
+
+# 닌텐도 원본 패키지·글꼴
+*.pack
+*.ttf
+*.bfttf

@@ -1,0 +1,906 @@
+{
+ "app": "aoc",
+ "source": "v2 clean-room translation from Japanese (C2-4)",
+ "strings": {
+  "content/message/{L}/mintU.msbt.zlb": {
+   "123-1000": {
+    "ko": "이 소프트웨어의 다른 추가 콘텐츠를\n설치 중이므로\n현재 다운로드할 수 없습니다.\n\n설치가 완료된 후\n다시 시도해 주십시오."
+   },
+   "123-1001": {
+    "ko": "이 소프트웨어의 다른 추가 콘텐츠\n다운로드에서 에러가 발생하여\n현재 다운로드할 수 없습니다.\n\nHOME 버튼 메뉴의\n｢다운로드 관리｣에서\n에러를 확인할 수 있습니다.\n에러를 해결한 후\n다시 시도해 주십시오."
+   },
+   "123-1002": {
+    "ko": "이 소프트웨어의 추가 콘텐츠\n설치가 완료되지 않았으므로\n현재 다운로드할 수 없습니다.\n\n이 소프트웨어를 한 번 종료한 후\n다시 시작해 주십시오."
+   },
+   "123-1003": {
+    "ko": "더 이상 동시에 다운로드할 수 없습니다.\n잠시 기다린 후 다시 시도해 주십시오."
+   },
+   "123-1011": {
+    "ko": "합계 금액이 구입 상한을 초과했습니다.\n\n한 번에 구입할 수 있는 상한은\n{1:2:}까지입니다.\n구입할 상품을 줄인 후\n다시 시도해 주십시오."
+   },
+   "123-1100": {
+    "ko": "번호를 확인할 수 없었습니다.\n\n번호를 다시 확인한 후\n입력해 주십시오.\n\n이 에러가 여러 번 발생하면\nWii U 사용설명서(책자)에 기재된\n닌텐도 고객지원센터에\n에러 코드를 알려 주십시오.",
+    "ko_EU": "번호를 확인할 수 없었습니다.\n\n번호를 확인한 후\n다시 입력해 주십시오.\n\n문제가 계속되면 에러 코드를\n알리고 해당 지역의 고객지원센터에\n문의해 주십시오. 연락처는\nWii U 중요 안내 책자 또는\nsupport.nintendo.com에서\n확인할 수 있습니다.",
+    "ko_US": "입력하신 코드를\n확인할 수 없었습니다.\n\n입력하신 내용을 확인한 후\n다시 시도해 주십시오.\n도움이 필요하시면\nsupport.nintendo.com에 문의해 주십시오."
+   },
+   "123-1101": {
+    "ko": "번호를 확인할 수 없었습니다.\n\n번호를 다시 확인한 후\n입력해 주십시오.\n\n이 에러가 여러 번 발생하면\nWii U 사용설명서(책자)에 기재된\n닌텐도 고객지원센터에\n에러 코드를 알려 주십시오.",
+    "ko_EU": "번호를 확인할 수 없었습니다.\n\n번호를 확인한 후\n다시 입력해 주십시오.\n\n문제가 계속되면 에러 코드를\n알리고 해당 지역의 고객지원센터에\n문의해 주십시오. 연락처는\nWii U 중요 안내 책자 또는\nsupport.nintendo.com에서\n확인할 수 있습니다.",
+    "ko_US": "입력하신 코드를\n확인할 수 없었습니다.\n\n입력하신 내용을 확인한 후\n다시 시도해 주십시오.\n도움이 필요하시면\nsupport.nintendo.com에 문의해 주십시오."
+   },
+   "123-1102": {
+    "ko": "입력하신 다운로드 번호로\n교환할 수 있는 추가 콘텐츠를\n이미 가지고 있습니다."
+   },
+   "123-1200": {
+    "ko": "추가 콘텐츠 업데이트는 없었습니다."
+   },
+   "123-1201": {
+    "ko": "일부 추가 콘텐츠의 업데이트가\n끝나지 않았습니다.\n나머지는 소프트웨어를 다시 시작할 때나\n소프트웨어 안에서 추가 콘텐츠를\n구입할 때 진행됩니다."
+   },
+   "123-1202": {
+    "ko": "이 소프트웨어의 추가 콘텐츠\n설치가 완료되지 않았으므로\n현재 추가 콘텐츠를 업데이트할 수 없습니다.\n\n설치가 완료된 후\n다시 시도해 주십시오."
+   },
+   "123-1300": {
+    "ko": "고객님이 거주하시는 지역에서는\n현재 잔액을 추가할 수 없습니다.\n양해해 주십시오."
+   },
+   "123-1301": {
+    "ko": "잔액이 {1:2:} 초과가 되는 금액을\n추가할 수 없습니다."
+   },
+   "123-1321": {
+    "ko": "Wii U GamePad와 통신할 수 없었습니다.\nGamePad 화면을 확인해 주십시오."
+   },
+   "123-1323": {
+    "ko": "현재 시스템 일부를\n점검 중입니다.\n\n잠시 기다리시거나\n다른 결제 방법을 이용해 주십시오."
+   },
+   "123-1324": {
+    "ko": "현재 서버에 접속할 수 없어\n전자 화폐 결제를 중지했습니다.\n\n잠시 기다리시거나\n다른 결제 방법을 이용해 주십시오."
+   },
+   "123-9008": {
+    "ko": "본체 업데이트가 있습니다.\n본체 설정에서 본체를 업데이트한 후\n다시 시도해 주십시오.\n(구입이나 교환을 한 경우에는\n다운로드해 주십시오.)\n지금 바로 소프트웨어를 종료하고\n본체를 업데이트하시겠습니까?\n저장하지 않은 내용은 사라집니다."
+   },
+   "AU.card.tax_warning_wide": {
+    "ko": "신용카드 회사에서 이 구입에\n해외 결제 수수료를 부과할\n수 있습니다.\n자세한 내용은 카드 회사에 문의해 주십시오."
+   },
+   "addr_city": {
+    "ko": "City",
+    "ko_US": "City:"
+   },
+   "addr_county": {
+    "ko": "County",
+    "ko_US": "County:"
+   },
+   "addr_state": {
+    "ko": "State",
+    "ko_US": "State:"
+   },
+   "addr_zip": {
+    "ko": "Zip",
+    "ko_US": "Zip:"
+   },
+   "amount": {
+    "ko": "{1:1:}"
+   },
+   "button.age.agree": {
+    "ko": "동의함"
+   },
+   "button.back": {
+    "ko": "뒤로"
+   },
+   "button.buy_a": {
+    "ko": "구입"
+   },
+   "button.buy_a_free": {
+    "ko": "다운로드"
+   },
+   "button.buy_choose_pay_x": {
+    "ko": "결제 방법 선택"
+   },
+   "button.buy_choose_pay_x_dr": {
+    "ko": "다른 방법으로 구입"
+   },
+   "button.buy_with_charge": {
+    "ko": "잔액을 추가하고 구입",
+    "ko_EU": "구입"
+   },
+   "button.charge_choose_pay_x": {
+    "ko": "결제 방법 선택"
+   },
+   "button.charge_choose_pay_x_dr": {
+    "ko": "다른 방법으로 추가"
+   },
+   "button.confirm": {
+    "ko": "동의함"
+   },
+   "button.continue": {
+    "ko": "계속"
+   },
+   "button.credit.other_card": {
+    "ko": "다른 신용카드 사용"
+   },
+   "button.credit.use_current": {
+    "ko": "사용"
+   },
+   "button.credit2.h_sec_code": {
+    "ko": "보안 코드란"
+   },
+   "button.credit2.statement": {
+    "ko": "정보의 이용 목적",
+    "ko_EU": "신용카드 보안 안내",
+    "ko_US": "신용카드 보안 안내"
+   },
+   "button.data_mngr": {
+    "ko": "데이터 관리로"
+   },
+   "button.data_usb": {
+    "ko": "USB 저장 장치에 대해"
+   },
+   "button.input": {
+    "ko": "입력"
+   },
+   "button.later": {
+    "ko": "나중에",
+    "ko_EU": "나중에 다운로드"
+   },
+   "button.money.add": {
+    "ko": "추가"
+   },
+   "button.money.add_prepaid": {
+    "ko": "추가"
+   },
+   "button.next": {
+    "ko": "다음"
+   },
+   "button.not_store": {
+    "ko": "등록하지 않음"
+   },
+   "button.ok": {
+    "ko": "OK"
+   },
+   "button.redownload": {
+    "ko": "재다운로드"
+   },
+   "button.set_again": {
+    "ko": "설정"
+   },
+   "button.show_fund_info": {
+    "ko": "자금결제법에 따른 표시",
+    "ko_EU": "잔액 추가 한도",
+    "ko_US": "추가 정보"
+   },
+   "button.show_more_info": {
+    "ko": "법령에 따른 표시",
+    "ko_EU": "추가 정보",
+    "ko_US": "추가 정보"
+   },
+   "button.store": {
+    "ko": "등록"
+   },
+   "button.use_credit": {
+    "ko": "신용카드"
+   },
+   "button.use_ic": {
+    "ko": "{0:2:0064}전자 화폐{0:2:0064}"
+   },
+   "button.use_ic_active": {
+    "ko": "(IC 카드를 준비해 주십시오)"
+   },
+   "button.use_ic_inactive": {
+    "ko": "{0:2:0064}(Wii U GamePad를 사용합니다){0:2:0064}"
+   },
+   "button.use_prepaid": {
+    "ko": "닌텐도\n선불 번호",
+    "ko_EU": "닌텐도 e숍\n카드",
+    "ko_US": "닌텐도\ne숍 카드"
+   },
+   "buy.complete.notice": {
+    "ko": "구입 내용의 상세 및 법령에 따른 표시는 이용 명세서에 기재되어 있습니다.\n이용 명세서는 닌텐도 e숍의 ｢이용 기록｣에서 언제든지 확인할 수 있습니다.",
+    "ko_EU": "구입 내용의 상세는 닌텐도 e숍의\n메뉴 ⇒ 이용 기록에서 확인할 수 있습니다.",
+    "ko_US": "닌텐도 e숍에서 영수증을 확인해 주십시오.\n영수증을 받는 데 도움이 필요하시면 support.nintendo.com에 문의해 주십시오."
+   },
+   "buy.complete.published_number": {
+    "ko": "발행된 번호"
+   },
+   "buy.complete.published_number.detail": {
+    "ko": "구입 내용의 상세, 발행된 번호 및 법령에 따른 표시는\n이용 명세서에 기재되어 있습니다.\n이용 명세서는 닌텐도 e숍의 ｢이용 기록｣에서 언제든지 확인할 수 있습니다.",
+    "ko_US": "발행된 코드는 위의 상세 내용에서 확인할 수 있습니다.\n닌텐도 e숍에서 영수증을 확인해 주십시오.\n영수증 수령에 도움이 필요하시면 support.nintendo.com에 문의해 주십시오."
+   },
+   "buy.complete.thanks": {
+    "ko": "감사합니다!",
+    "ko_US": "구입이 확정되었습니다.\n감사합니다!"
+   },
+   "buy.confirm.bulk": {
+    "ko": "추가 콘텐츠 {1:0:}개"
+   },
+   "buy.confirm.buy_with_ic": {
+    "ko": "전자 화폐를 에 터치해 주십시오."
+   },
+   "buy.confirm.charge_with_ic": {
+    "ko": "전자 화폐를 에 터치해 주십시오."
+   },
+   "buy.confirm.choose_payment": {
+    "ko": "잔액을 추가하고 구입",
+    "ko_EU": "잔액 추가"
+   },
+   "buy.confirm.item_size": {
+    "ko": "용량:"
+   },
+   "buy.confirm.size": {
+    "ko": "설치에 필요한 용량:"
+   },
+   "buy.confirm.tax_in": {
+    "ko": "{0:2:0050}(세금 포함){0:2:0064}",
+    "ko_EU": "{0:2:0050}(VAT 포함){0:2:0064}",
+    "ko_US": "{0:2:0064}(세금 포함){0:2:0064}"
+   },
+   "buy.confirm.tax_in_AU": {
+    "ko": "{0:2:0050}(세금 포함){0:2:0064}",
+    "ko_EU": "{0:2:0050}(GST 포함){0:2:0064}",
+    "ko_US": "(세금 포함)"
+   },
+   "buy.confirm.title": {
+    "ko": "구입",
+    "ko_EU": "최종 구입 확인"
+   },
+   "buy.confirm.title_credit": {
+    "ko": "구입",
+    "ko_EU": "신용카드로 구입"
+   },
+   "buy.confirm.title_free": {
+    "ko": "다운로드"
+   },
+   "buy.confirm.title_nfc": {
+    "ko": "구입",
+    "ko_EU": "최종 구입 확인"
+   },
+   "buy.confirm.title_prepaid": {
+    "ko": "구입",
+    "ko_EU": "닌텐도 e숍 카드로 구입"
+   },
+   "buy.confirm.total_price": {
+    "ko": "합계 금액:"
+   },
+   "buy.credit.amount": {
+    "ko": "신용카드로 결제할 금액:"
+   },
+   "buy.dlcode.choose_item": {
+    "ko": "교환할 추가 콘텐츠를 선택해 주십시오"
+   },
+   "buy.dlcode.confirm": {
+    "ko": "이 추가 콘텐츠를 교환하시겠습니까?"
+   },
+   "buy.dlcode.exchange": {
+    "ko": "교환"
+   },
+   "buy.dlcode.free": {
+    "ko": "교환이므로 잔액은 줄어들지 않습니다."
+   },
+   "buy.dlcode.free2": {
+    "ko": "교환이므로 잔액은 줄어들지 않습니다.",
+    "ko_EU": "교환이므로 잔액은 줄어들지 않습니다.\n아래 가격은 닌텐도 e숍의 현재 가격입니다."
+   },
+   "buy.dlcode.info": {
+    "ko": "다운로드 번호를 가지고 계시면\n다운로드 번호를 입력해 주십시오"
+   },
+   "buy.dlcode.info2": {
+    "ko": "추가 콘텐츠를 다운로드할 수 있습니다."
+   },
+   "buy.dlcode.input": {
+    "ko": "다운로드 번호를 입력해 주십시오"
+   },
+   "buy.dlcode.owned": {
+    "ko": "교환할 추가 콘텐츠에\n이미 가지고 있는 것이 포함되어 있습니다.\n\n다운로드하시겠습니까?",
+    "ko_EU": "선택하신 추가 콘텐츠에\n이미 가지고 있는 것이 포함되어 있습니다.\n계속하시겠습니까?",
+    "ko_US": "선택하신 항목에 이미 가지고 있는\n추가 콘텐츠가 포함되어 있습니다.\n계속하시겠습니까?"
+   },
+   "buy.dlcode.title": {
+    "ko": "추가 콘텐츠 교환"
+   },
+   "buy.lack_balance": {
+    "ko": "추가 콘텐츠를 구입하려면\n잔액을 {1:2:} 추가해야 합니다."
+   },
+   "buy.lack_space": {
+    "ko": "빈 용량 부족"
+   },
+   "buy.legal.from_nintendo": {
+    "ko": "판매: 닌텐도"
+   },
+   "buy.nfc.amount": {
+    "ko": "전자 화폐로 결제할 금액:"
+   },
+   "buy.nfc.amount_explain": {
+    "ko": "(잔액 추가액)"
+   },
+   "buy.nfc.balance": {
+    "ko": "전자 화폐 잔액:"
+   },
+   "buy.nfc.buy_with_ic": {
+    "ko": "전자 화폐 결제 처리 중입니다\n카드를 떼지 마십시오!"
+   },
+   "buy.nfc.card_error": {
+    "ko": "이 카드는 취급할 수 없습니다"
+   },
+   "buy.nfc.first_card": {
+    "ko": "다른 카드가 터치되었습니다\n처음에 터치한 카드를 터치해 주십시오"
+   },
+   "buy.nfc.header": {
+    "ko": "전자 화폐로 구입"
+   },
+   "buy.nfc.lack_balance": {
+    "ko": "전자 화폐 잔액이 부족합니다"
+   },
+   "buy.nfc.other_payment": {
+    "ko": "다른 결제 방법을 이용해 주십시오."
+   },
+   "buy.nfc.payment": {
+    "ko": "전자 화폐로 결제한 금액:"
+   },
+   "buy.nfc.read_error": {
+    "ko": "카드를 읽을 수 없었습니다"
+   },
+   "buy.nfc.ready_card": {
+    "ko": "이용 가능한 전자 화폐 IC 카드를 준비한 후 다시 시도해 주십시오."
+   },
+   "buy.nfc.retry_seq": {
+    "ko": "결제 절차가 완료되지 않았습니다.\n절차를 확정하기 위해\n닌텐도 e숍을 시작합니다."
+   },
+   "buy.nfc.revert_seq": {
+    "ko": "완료되지 않은 결제 절차가 있습니다.\n절차를 확정하기 위해\n닌텐도 e숍을 시작합니다."
+   },
+   "buy.nfc.touch_again": {
+    "ko": "카드를 읽을 수 없었습니다\n다시 카드를 터치해 주십시오"
+   },
+   "buy.nfc.warning": {
+    "ko": "결제 처리 중에는 IC 카드를 떼지 말고\n다시 시도해 주십시오.\n이 에러가 계속 발생하면\n다른 결제 방법을 이용해 주십시오."
+   },
+   "buy.notice.legal_russia": {
+    "ko": "계속 진행하면 아래 사항에 동의한 것으로 간주됩니다.<br>\n<br>\n본 소프트웨어는 비상업적인 개인 이용을 위해 단순\n비독점적 사용권을 아래 조항에 따라 닌텐도가 허락하는 것입니다.\n닌텐도의 서면 사전 승낙 없이 본 소프트웨어의\n서브라이선스를 제3자에게 양도할 수 없습니다.\n본 소프트웨어의 라이선스는 본 소프트웨어에 지정된\n라이선스 요금이 지불된 날부터 유효합니다.\n본 약관에 정해지지 않은 사항에 대해서는 모두 닌텐도\n네트워크 이용 약관이 적용됩니다."
+   },
+   "buy.progress.download": {
+    "ko": "다운로드 중입니다"
+   },
+   "buy.progress.download_explain": {
+    "ko": "자동 전원 OFF 기능이 일시적으로 해제되어 있습니다.\n다운로드 후 이어서 설치가 진행됩니다.\n설치 중에는 중단 등의 조작을 할 수 없습니다."
+   },
+   "buy.progress.download_later": {
+    "ko": "｢나중에｣를 선택하면 바로 게임을 계속할 수 있지만 추가 콘텐츠를 지금 바로 사용할 수는 없습니다.",
+    "ko_EU": "｢나중에 다운로드｣를 선택하면 게임을 계속할 수 있지만,\n추가 콘텐츠는 아직 사용할 수 없습니다."
+   },
+   "buy.progress.download_state": {
+    "ko": "다운로드 상황은 HOME 버튼 메뉴의 ｢다운로드 관리｣에서 확인할 수 있습니다.\n※｢다운로드 관리｣의 설정이나 소프트웨어에 따라 다운로드가\n　일시적으로 OFF로 되어 있을 수 있으니 주의해 주십시오."
+   },
+   "buy.progress.install": {
+    "ko": "설치 중입니다"
+   },
+   "buy.progress.install_finish": {
+    "ko": "설치가 완료되었습니다"
+   },
+   "buy.progress.invalid_APD": {
+    "ko": "자동 전원 OFF 기능이 일시적으로 해제되어 있습니다."
+   },
+   "buy.progress.later_notice": {
+    "ko": "다운로드가 완료되면\n소프트웨어를 한 번 종료한 후 다시 시작해 주십시오"
+   },
+   "buy.progress.remain_time": {
+    "ko": "남은 시간:"
+   },
+   "buy.progress.time_format": {
+    "ko": "{1:4:}시간{1:5:}분",
+    "ko_EU": "{1:4:}:{1:5:}",
+    "ko_US": "{1:4:}:{1:5:}"
+   },
+   "buy.progress.time_under_1min": {
+    "ko": "1분 이내"
+   },
+   "buy.progress.time_unknown": {
+    "ko": "-시간-분",
+    "ko_EU": "계산 중...",
+    "ko_US": "계산 중..."
+   },
+   "buy.purchase.progress": {
+    "ko": "처리하고 있습니다"
+   },
+   "buy.purchase.progress_notice": {
+    "ko": "이 절차에는 시간이 걸릴 수 있습니다.\nWii U 본체의 전원을 끄지 말고 잠시 기다려 주십시오."
+   },
+   "buy.purchase_confirm": {
+    "ko": "내용 확인"
+   },
+   "buy.shortage.description": {
+    "ko": "빈 용량이 부족할 때는 본체 설정의 데이터 관리에서\n소프트웨어를 정리하여 빈 용량을 확보해 주십시오.\n\n데이터 관리 화면으로 이동하려면 소프트웨어를 종료해야 합니다."
+   },
+   "buy.shortage.detail": {
+    "ko": "{0:2:0078}소프트웨어를 정리해도 빈 용량이 부족한 경우\n용량이 큰 USB 저장 장치를 이용해 주십시오.\n자세한 내용은 Wii U 사용설명서(책자) 또는\n닌텐도 홈페이지를 확인해 주십시오.\n\n설치 위치에 대해\n\n설치 위치는 USB 저장 장치가 우선됩니다. 또한\n설치할 소프트웨어의 데이터(저장 데이터 등)가\n이미 있는 경우에는 그 데이터가 있는 곳에 설치됩니다.\n데이터가 있는 곳에 빈 용량이 없는 경우에는\n다른 설치 위치로 데이터를 이동한 후 시도해 주십시오.\n(데이터 이동은 본체 설정의 데이터 관리에서 해 주십시오.){0:2:0064}"
+   },
+   "buy.shortage.header": {
+    "ko": "빈 용량이 부족합니다."
+   },
+   "buy.shortage.target": {
+    "ko": "설치 위치:"
+   },
+   "buy.shortage.title": {
+    "ko": "USB 저장 장치에 대해"
+   },
+   "buy.use_balance": {
+    "ko": "구입 시에는 닌텐도 e숍의\n잔액이 사용됩니다.",
+    "ko_US": "다음 화면에서 ｢구입｣을 누르면\n결제가 확정되며, 닌텐도 e숍\n잔액으로 지불됩니다."
+   },
+   "charge.nfc.header": {
+    "ko": "전자 화폐로 잔액 추가"
+   },
+   "dl.already_installed": {
+    "ko": "이미 설치되어 있어\n다운로드할 필요가 없었습니다."
+   },
+   "dl.confirm.redownload": {
+    "ko": "재다운로드"
+   },
+   "dl.progress.title": {
+    "ko": "다운로드"
+   },
+   "error.address.invalid_zip_code": {
+    "ko": "입력하신 Zip Code에 해당하는\n지역을 찾을 수 없었습니다."
+   },
+   "error.address.invalid_zip_code2": {
+    "ko": "입력 내용을 확인한 후\n다시 시도해 주십시오."
+   },
+   "error.buy.already_owned": {
+    "ko": "구입하려는 추가 콘텐츠에\n이미 가지고 있는 것이 포함되어 있습니다.\n\n중복분의 감액이나\n환불은 할 수 없지만 계속하시겠습니까?"
+   },
+   "error.credit.invalid_password": {
+    "ko": "입력하신 비밀번호가 올바르지 않습니다."
+   },
+   "error.credit.need_parental": {
+    "ko": "신용카드로\n잔액을 추가하려면\n보호자의 허가가 필요합니다.\n보호자에게 ｢청소년 보호 기능｣에서\n｢닌텐도 e숍 등의 상품 및\n서비스 구입｣을 제한하도록 한 후\n다시 시도해 주십시오."
+   },
+   "error.credit2.invalid_characters": {
+    "ko": "비밀번호에 영문자·숫자 이외의\n문자가 입력되어 있습니다.\n\n비밀번호는 영문자와 숫자만으로\n만들어 주십시오."
+   },
+   "error.credit2.invalid_info": {
+    "ko": "신용카드 정보가\n올바르게 입력되지 않았습니다.\n\n입력 내용을 확인한 후\n다시 시도해 주십시오."
+   },
+   "error.credit2.password_mismatch": {
+    "ko": "입력하신 비밀번호가 일치하지 않습니다.\n\n다시 입력해 주십시오."
+   },
+   "error.credit2.same_characters": {
+    "ko": "입력하신 비밀번호가\n모두 같은 문자입니다.\n\n안전을 위해 서로 다른 영문자와 숫자를\n사용하여 4~8글자로 입력해 주십시오."
+   },
+   "error.dlcode.invalid_number": {
+    "ko": "다운로드 번호를 확인할 수 없었습니다.\n\n만일을 위해 가지고 계신 번호를\n다시 한번 확인해 주십시오."
+   },
+   "error.exchange.to_input": {
+    "ko": "입력하신 번호는\n닌텐도 선불 번호입니다.\n\n고객님이 거주하시는 지역에서는\n닌텐도 선불 번호를\n이용하실 수 없습니다."
+   },
+   "error.exchange.to_prepaid": {
+    "ko": "입력하신 번호는\n닌텐도 선불 번호입니다.\n\n이대로 잔액 추가를 진행합니다."
+   },
+   "error.general": {
+    "ko": "에러가 발생했습니다.\n\n잠시 기다린 후 다시 시도해 주십시오.\n\n이 에러가 여러 번 발생하면\nWii U 사용설명서(책자)에 기재된\n닌텐도 고객지원센터에\n에러 코드를 알려 주십시오.",
+    "ko_EU": "에러가 발생했습니다.\n\n잠시 후 다시 시도해 주십시오.\n\n문제가 계속되면 에러 코드를\n알리고 해당 지역의 고객지원센터에\n문의해 주십시오. 연락처는\nWii U 중요 안내 책자 또는\nsupport.nintendo.com에서\n확인할 수 있습니다.",
+    "ko_US": "에러가 발생했습니다.\n\n잠시 후 다시 시도해 주십시오.\n\n문제가 계속되면 에러 코드를 기록해 두고\n다음에서 확인해 주십시오.\nsupport.nintendo.com"
+   },
+   "error.legal.wrong_pin": {
+    "ko": "비밀번호가 다릅니다."
+   },
+   "error.no_DRC": {
+    "ko": "전자 화폐로 잔액 추가나 구입을 하려면\nWii U GamePad가 필요합니다.\n\nGamePad의 전원을 ON으로 해 주십시오."
+   },
+   "error.prepaid.invalid_char": {
+    "ko": "번호를 확인할 수 없었습니다.\n입력한 번호가 잘못되었을 수 있습니다.\n가지고 계신 번호를 확인한 후\n다시 입력해 주십시오.\nI(아이), O(오), Z(제트),\n-(하이픈)은 사용되지 않는 문자입니다.\n1, 0, 2 등과 혼동하지 않았는지 확인해 주십시오."
+   },
+   "error.prepaid.invalid_number": {
+    "ko": "닌텐도 선불 번호를\n확인할 수 없었습니다.\n\n만일을 위해 가지고 계신 번호를\n다시 한번 확인해 주십시오."
+   },
+   "error.prepaid.to_exchange": {
+    "ko": "입력하신 번호는\n추가 콘텐츠의 다운로드 번호입니다.\n\n이대로 추가 콘텐츠 교환을 진행합니다."
+   },
+   "error.server.timeout": {
+    "ko": "오랫동안 조작이 없어\n서버와의 접속이 끊어졌습니다.\n\n다시 시도해 주십시오."
+   },
+   "exchange.complete.thanks": {
+    "ko": "감사합니다!",
+    "ko_EU": "감사합니다!\n코드가 교환되었습니다.",
+    "ko_US": "코드가 교환되었습니다.\n감사합니다!"
+   },
+   "free.complete.thanks": {
+    "ko": "감사합니다!",
+    "ko_EU": "감사합니다!\n거래가 확정되었습니다.",
+    "ko_US": "거래가 확정되었습니다.\n감사합니다!"
+   },
+   "icon.new": {
+    "ko": "NEW"
+   },
+   "icon.sale": {
+    "ko": "SALE"
+   },
+   "item.owned": {
+    "ko": "이미 가지고 있습니다"
+   },
+   "legal.address.info_postal_code": {
+    "ko": "카드 발급 시 등록한 Postal Code를 입력해 주십시오."
+   },
+   "legal.address.info_postal_code2": {
+    "ko": "신용카드 정보를 확인합니다."
+   },
+   "legal.address.info_zip_code": {
+    "ko": "카드 발급 시 등록한 Zip Code를 입력해 주십시오."
+   },
+   "legal.address.info_zip_code2": {
+    "ko": "신용카드 정보를 확인합니다."
+   },
+   "legal.address.input_postal_code": {
+    "ko": "Postal Code를 입력해 주십시오"
+   },
+   "legal.address.input_zip_code": {
+    "ko": "Zip Code를 입력해 주십시오"
+   },
+   "legal.address.title": {
+    "ko": "신용카드 주소 설정"
+   },
+   "legal.aos.title": {
+    "ko": "특정상거래법에 따른 표시",
+    "ko_EU": "중요 정보",
+    "ko_US": "추가 정보"
+   },
+   "legal.europe.withdrawal": {
+    "ko": "청약 철회 기간이 끝나기 전에 닌텐도가 서비스 제공을 시작하는 데 동의합니다. 이로 인해 청약 철회권을 잃게 됨을 인정합니다.",
+    "ko_EU": "청약 철회 기간이 끝나기 전에\n닌텐도가 서비스 제공을\n시작하는 데 동의합니다.\n이로 인해 청약 철회권을\n잃게 됨을 인정합니다."
+   },
+   "legal.europe.withdrawal_charge": {
+    "ko": "청약 철회 기간이 끝나기 전에 닌텐도가 서비스 제공을 시작하는 데 동의합니다. 이로 인해 청약 철회권을 잃게 됨을 인정합니다.",
+    "ko_EU": "청약 철회 기간이 끝나기 전에\n닌텐도가 서비스 제공을\n시작하는 데 동의합니다.\n이로 인해 청약 철회권을\n잃게 됨을 인정합니다."
+   },
+   "legal.fund_info.title": {
+    "ko": "자금결제법에 따른 표시",
+    "ko_EU": "잔액 추가 한도",
+    "ko_US": "추가 정보"
+   },
+   "legal.parental.input_pin": {
+    "ko": "비밀번호를 입력해 주십시오"
+   },
+   "legal.parental.notice": {
+    "ko": "이 기능은 ｢청소년 보호 기능｣으로 제한되어 있습니다.\n\n일시적으로 제한을 해제하려면 ｢청소년 보호 기능｣에서 설정한\n비밀번호를 입력해 주십시오.",
+    "ko_EU": "다음 거래에 한해 제한을 해제하려면\n비밀번호를 입력해 주십시오.",
+    "ko_US": "쇼핑 서비스 이용이 ｢청소년 보호 기능｣으로 제한되어 있습니다.\n\n｢청소년 보호 기능｣의 비밀번호를 입력하면 다음 거래에 한해 제한이 해제됩니다."
+   },
+   "legal.parental.swkbd": {
+    "ko": "4자리 비밀번호를 입력해 주십시오"
+   },
+   "legal.parental.title": {
+    "ko": "청소년 보호 기능"
+   },
+   "legal.parental2.notice": {
+    "ko": "보호자에게 읽어 달라고 하십시오",
+    "ko_EU": "이 기능은 ｢청소년 보호 기능｣으로 제한되어 있습니다.",
+    "ko_US": "만 18세 미만이라면\n보호자에게 이 내용을 읽어 달라고 하십시오."
+   },
+   "legal.parental2.notice2": {
+    "ko": "현재 유저의 연령으로는 신용카드를\n사용하여 잔액을 추가할 수 없습니다.\n\n일시적으로 제한을 해제하려면 ｢청소년 보호 기능｣에서 설정한\n비밀번호를 입력해 주십시오."
+   },
+   "legal.tax.choose_area_cn": {
+    "ko": "소프트웨어 구입 시 세율 계산에 필요하므로\n거주하시는 지역을 선택해 주십시오.",
+    "ko_US": "거주하시는 Province를 입력해 주십시오.\n판매세 계산에 필요합니다."
+   },
+   "legal.tax.choose_area_us": {
+    "ko": "거주 지역에 해당하는 항목을 선택해 주십시오.",
+    "ko_US": "{0:2:005a}거주 지역에 가장 가까운 항목을 선택해 주십시오.{0:2:0064}"
+   },
+   "legal.tax.confirm": {
+    "ko": "이 정보가 맞으면\n｢OK｣ 버튼을 눌러 주십시오."
+   },
+   "legal.tax.info_input_zip": {
+    "ko": "소프트웨어 구입 시 세율 계산에 필요하므로\n거주하시는 지역의\nZip Code를 입력해 주십시오."
+   },
+   "legal.tax.input_zip": {
+    "ko": "Zip Code를 입력해 주십시오"
+   },
+   "legal.tax.old_address": {
+    "ko": "주소 정보를 설정하시겠습니까?"
+   },
+   "legal.tax.old_address2": {
+    "ko": "아직 주소가 등록되지 않았거나 등록된 정보가 오래되었습니다.\n구입을 계속하려면 현재 주소를 설정해야 합니다."
+   },
+   "legal.tax.province": {
+    "ko": "■Province :"
+   },
+   "legal.tax.title": {
+    "ko": "주소 정보 설정"
+   },
+   "legal.title.fund_aos": {
+    "ko": "법령에 따른 표시"
+   },
+   "money.add.info": {
+    "ko": "잔액 추가 방법을 선택해 주십시오"
+   },
+   "money.add.info2": {
+    "ko": "미리 잔액을 추가하지 않아도 구입 시 부족분을 추가할 수도 있습니다.\nWii 소프트웨어와 관련된 것(소프트웨어 본체·추가 콘텐츠·이용권)을 구입하는 경우에는\nWii 메뉴의 Wii 쇼핑 채널에서 포인트를 추가해 주십시오."
+   },
+   "money.add.title": {
+    "ko": "잔액 추가"
+   },
+   "money.age.for_parents": {
+    "ko": "보호자께"
+   },
+   "money.age.for_parents2": {
+    "ko": "이 유저가 신용카드를 사용하려면\n보호자의 승낙이 필요합니다.\n또한 카드 정보 입력과 잔액 추가 조작은\n보호자(카드 소지자) 본인이 해 주십시오.\n또한 카드 정보 저장 기능을 이용하면\n저장된 카드 정보를 사용한 이 유저의\n향후 모든 카드 결제에 대해 포괄적으로\n동의한 것으로 간주됩니다.\n\n※카드 정보는 저장하지 않을 수도 있습니다.\n※｢청소년 보호 기능｣의\n｢닌텐도 e숍 등의 상품 및 서비스 구입｣을 설정하면\n카드 정보 저장 기능과 추가된 잔액의 사용을\n제한할 수 있습니다.\n\n위 내용을 승낙하고 이 유저로 신용카드를 사용하시겠습니까?",
+    "ko_EU": "이 유저가 신용카드를 사용하려면\n보호자 또는 법정 대리인의 승낙이 필요합니다.\n잔액을 추가하려면 카드 소지자 본인이\n신용카드 정보를 입력하고\n구입에 직접 동의해야 합니다.\n\n신용카드 정보를 저장하면\n이 유저가 저장된 신용카드로\n향후 모든 결제를 하는 것에 대해\n포괄적으로 동의한 것으로 간주됩니다.\n\n신용카드 정보를 저장하고 싶지 않다면\nWii U 메뉴의 청소년 보호 기능에서\n신용카드 정보 저장과 잔액 추가를\n제한할 수 있습니다.\n(청소년 보호 기능 ⇒ Wii U 쇼핑 서비스)\n\n이 설명에 동의하고 이 유저가\n신용카드를 사용하는 것에 동의하십니까?"
+   },
+   "money.already_bought": {
+    "ko": "이미 구입했으므로 잔액은 줄어들지 않습니다."
+   },
+   "money.balance_current": {
+    "ko": "잔액"
+   },
+   "money.balance_to_add": {
+    "ko": "추가할 금액"
+   },
+   "money.charge.complete": {
+    "ko": "{1:2:} 추가되었습니다!"
+   },
+   "money.confirm_add": {
+    "ko": "{0:2:0064}선택 중인 유저(닌텐도 네트워크 ID)에\n{1:2:} 금액을 추가하시겠습니까?{0:2:0064}",
+    "ko_EU": "{1:2:} 금액을\n닌텐도 네트워크 ID\n{1:6:}에 추가합니다.",
+    "ko_US": "현재 유저의 잔액에\n{1:2:} 금액을 추가하시겠습니까?"
+   },
+   "money.confirm_notice": {
+    "ko": "추가한 후에는 취소하거나 환불할 수 없습니다.\n여기서 추가한 금액은\n닌텐도 네트워크 ID: {1:6:}에서 이용하실 수 있습니다.",
+    "ko_US": "법령상 필요한 경우를 제외하고 환불되지 않습니다. 잔액은 게임 내 콘텐츠를 포함한\n디지털 콘텐츠(각각 별도 판매)를 구입하는 데 사용할 수 있습니다.\n쇼핑 서비스 이용은 ｢청소년 보호 기능｣으로 제한할 수 있습니다.\n잔액 추가 후에는 법령상 필요한 경우를 제외하고 환불받을 수 없습니다.\n여기서 추가한 잔액은 다음 닌텐도 네트워크 ID에서만 사용할 수 있습니다:\n{1:6:}"
+   },
+   "money.credit.card_expire": {
+    "ko": "신용카드 유효기간"
+   },
+   "money.credit.card_number": {
+    "ko": "신용카드 번호"
+   },
+   "money.credit.confirm_delete": {
+    "ko": "다른 신용카드를 사용하기 위해\n신용카드 정보를 새로 입력합니다.\n등록된 정보는 삭제됩니다.\n\n계속하시겠습니까?"
+   },
+   "money.credit.country": {
+    "ko": "일본",
+    "ko_EU": "독일",
+    "ko_US": "미국"
+   },
+   "money.credit.country_au": {
+    "ko": "호주"
+   },
+   "money.credit.info_card_use": {
+    "ko": "이 신용카드를 사용하시겠습니까?"
+   },
+   "money.credit.info_choose_add": {
+    "ko": "추가(등록)할 금액을 선택해 주십시오"
+   },
+   "money.credit.info_choose_add2": {
+    "ko": "잔액이 {1:2:} 초과가 되는 금액은 추가할 수 없습니다."
+   },
+   "money.credit.info_input_password": {
+    "ko": "신용카드 정보를 관리하기 위한\n비밀번호(4~8자리)를 입력해 주십시오"
+   },
+   "money.credit.title": {
+    "ko": "신용카드로 잔액 추가"
+   },
+   "money.credit2.card_number": {
+    "ko": "신용카드 번호"
+   },
+   "money.credit2.confirm_save": {
+    "ko": "신용카드 정보를 등록하시겠습니까?"
+   },
+   "money.credit2.confirm_store": {
+    "ko": "신용카드 정보를 등록하면 다음부터 입력을 생략할 수 있습니다.\n※정보를 보호하기 위해 비밀번호를 설정하셔야 합니다."
+   },
+   "money.credit2.cryptogram": {
+    "ko": "고객님의 카드 정보는 암호화되어 전송됩니다."
+   },
+   "money.credit2.expire": {
+    "ko": "유효기간(월/년)"
+   },
+   "money.credit2.header_h_sec_code": {
+    "ko": "보안 코드란"
+   },
+   "money.credit2.header_security_statement": {
+    "ko": "신용카드 정보의 이용 목적에 대해",
+    "ko_EU": "신용카드 보안 안내",
+    "ko_US": "신용카드 보안 안내"
+   },
+   "money.credit2.info_h_sec_code": {
+    "ko": "보안 코드란 신용카드를 인터넷에서 이용할 때의 부정 사용 방지를\n위해 마련된 장치입니다. 보안 코드는 신용카드 이용 명세서 등에\n표시되지 않으므로 인터넷 이용 시의 안전성이 높아집니다.\n\n보안 코드는 대부분 카드 뒷면의 서명란(앞면인 경우도 있습니다)에\n3자리 숫자로 기재되어 있습니다. 또한 보안 코드는 이번 이용의 안전을\n확보하기 위해서만 참조되며, 당사에 저장되는 일은 전혀 없습니다.",
+    "ko_EU": "보안 코드는 신용카드 뒷면에 기재되어 있습니다.",
+    "ko_US": "보안 코드는 신용카드 뒷면에 기재되어 있습니다."
+   },
+   "money.credit2.info_input_card_info": {
+    "ko": "신용카드 정보를 입력해 주십시오"
+   },
+   "money.credit2.info_password": {
+    "ko": "신용카드 정보를 관리하기 위한\n비밀번호(4~8자리)를 입력해 주십시오"
+   },
+   "money.credit2.info_password2": {
+    "ko": "※등록한 비밀번호를 다시 입력하실 때 3회 연속으로 잘못 입력하시면\n안전을 위해 등록된 신용카드 정보가 삭제되니 주의해 주십시오."
+   },
+   "money.credit2.info_security_statement": {
+    "ko": "고객님이 입력하신 신용카드 정보는 해당 신용카드로\n결제하는 목적으로만 사용합니다.",
+    "ko_EU": "보안 서버는 쇼핑 서비스 구입을 위해 전송 및 저장되는\n신용카드 데이터를 암호화합니다. 이렇게 암호화된 모든 정보는\n닌텐도와 신뢰할 수 있는 제3자 신용카드 처리 업체가\n인터넷에서 접근할 수 없는 보안 컴퓨터에서\n관리 및 처리합니다.",
+    "ko_US": "닌텐도는 고객님의 신용카드 정보를 보호하기 위해\n결제 카드 업계 표준(PCI)을 준수합니다."
+   },
+   "money.credit2.input_by_adult": {
+    "ko": "신용카드 정보 입력은 반드시 성인이 해 주십시오.",
+    "ko_US": "미성년자는 보호자 또는 법정 대리인이 대신 이 정보를 입력해 주십시오."
+   },
+   "money.credit2.input_password": {
+    "ko": "비밀번호를 입력해 주십시오"
+   },
+   "money.credit2.input_password2": {
+    "ko": "확인을 위해 한 번 더 입력해 주십시오"
+   },
+   "money.credit2.sec_code": {
+    "ko": "보안 코드"
+   },
+   "money.credit2.select_card": {
+    "ko": "사용할 신용카드를 선택해 주십시오"
+   },
+   "money.credit2.type.jcb": {
+    "ko": "JCB"
+   },
+   "money.credit2.type.master_card": {
+    "ko": "마스터카드"
+   },
+   "money.credit2.type.visa": {
+    "ko": "VISA"
+   },
+   "money.free": {
+    "ko": "무료"
+   },
+   "money.not_for_sale": {
+    "ko": "비매품",
+    "ko_EU": "다운로드 번호 전용",
+    "ko_US": "무료"
+   },
+   "money.prepaid.card_seller.card": {
+    "ko": "닌텐도 제품 취급점 등"
+   },
+   "money.prepaid.card_seller.convenience": {
+    "ko": "편의점"
+   },
+   "money.prepaid.card_seller_info": {
+    "ko": "아래 취급점에서 닌텐도 선불 번호를\n구입할 수 있습니다"
+   },
+   "money.prepaid.header_card": {
+    "ko": "닌텐도 제품 취급점 등에서\n닌텐도 선불 카드 구입"
+   },
+   "money.prepaid.header_convenience": {
+    "ko": "편의점에서\n닌텐도 선불 번호 구입"
+   },
+   "money.prepaid.how_to_buy": {
+    "ko": "닌텐도 선불 번호를\n구입하려면?"
+   },
+   "money.prepaid.info_card1": {
+    "ko": "잔액 추가에는\n닌텐도 선불 카드를 이용하실 수 있습니다."
+   },
+   "money.prepaid.info_card2": {
+    "ko": "카드 뒷면의 스크래치 부분을 긁으면\n닌텐도 선불 번호가 나타납니다."
+   },
+   "money.prepaid.info_card3": {
+    "ko": "기존 닌텐도 포인트 선불 카드,\n닌텐도 포인트 선불 번호는\nWii U의 닌텐도 e숍에서는 이용하실 수 없습니다.\nWii 쇼핑 채널, 닌텐도 DSi 숍에서 이용해 주십시오."
+   },
+   "money.prepaid.info_convenience1": {
+    "ko": "아래 편의점에서 취급하고 있습니다."
+   },
+   "money.prepaid.info_convenience2": {
+    "ko": "위 편의점에서는 닌텐도 선불 카드를\n판매하고 있습니다. 닌텐도 선불 카드를 구입하신 경우에는\n카드 뒷면의 스크래치를 긁어 거기에 기재된\n닌텐도 선불 번호를 등록해 주십시오."
+   },
+   "money.prepaid.info_convenience3": {
+    "ko": "편의점 일부 점포에서는 멀티미디어 단말기 등에서도\n｢닌텐도 선불 번호｣를 구입하실 수 있습니다.\n구입 시 받는 명세서(영수증) 또는 전용 시트에 기재된\n닌텐도 선불 번호를 이용하실 수 있습니다.\n각 편의점마다 형태와 표기가 다릅니다.\n\n기존 닌텐도 포인트 선불 카드,\n닌텐도 포인트 선불 번호는\nWii U의 닌텐도 e숍에서는 이용하실 수 없습니다.\nWii 쇼핑 채널, 닌텐도 DSi 숍에서 이용해 주십시오.\n"
+   },
+   "money.prepaid.info_input_number": {
+    "ko": "16자리 닌텐도 선불 번호를\n입력해 주십시오"
+   },
+   "money.prepaid.input_number": {
+    "ko": "닌텐도 선불 번호를 입력해 주십시오"
+   },
+   "money.prepaid.notice": {
+    "ko": "닌텐도 e숍에서는 기존 닌텐도 포인트 선불 카드,\n닌텐도 포인트 선불 번호를 이용하실 수 없습니다."
+   },
+   "money.prepaid.notice_card_description": {
+    "ko": "닌텐도 선불 카드에 적힌 설명을 잘 읽어 주십시오",
+    "ko_US": "카드 뒷면의 코드를\n입력해 주십시오."
+   },
+   "money.prepaid.title": {
+    "ko": "닌텐도 선불 번호로 잔액 추가",
+    "ko_EU": "닌텐도 e숍 카드로 잔액 추가",
+    "ko_US": "닌텐도 e숍 카드로 잔액 추가"
+   },
+   "money.receipt_info": {
+    "ko": "명세는 닌텐도 e숍의 ｢이용 기록｣에서 언제든지 확인할 수 있습니다.",
+    "ko_EU": "상세 내용은 닌텐도 e숍의\n메뉴 ⇒ 이용 기록에서 언제든지 확인할 수 있습니다.",
+    "ko_US": "닌텐도 e숍에서 영수증을 확인해 주십시오.\n영수증 수령에 도움이 필요하시면 support.nintendo.com에 문의해 주십시오."
+   },
+   "money.still_lack": {
+    "ko": "구입하려면 아직 잔액이 부족합니다.\n이어서 잔액을 추가해 주십시오."
+   },
+   "money.use_code": {
+    "ko": "교환이므로 잔액은 줄어들지 않습니다."
+   },
+   "nfc.pay.cancel": {
+    "ko": "전자 화폐 결제를 취소했습니다."
+   },
+   "nfc.support_processing": {
+    "ko": "현재 닌텐도 고객지원센터에서\n고객님의 상황을 확인하고 있으나\n계속 전자 화폐를 이용하실 수 있습니다.\n\n{0:2:005a}관리 번호(문의용):{1:7:}\n{0:2:0064}{0:2:005a}에러 발생일:{0:2:0064}{1:8:}"
+   },
+   "nfc.warning.only_nfc": {
+    "ko": "결제 처리 중에는 IC 카드를 떼지 말고\n다시 시도해 주십시오."
+   },
+   "notice.buy_a": {
+    "ko": "(결제가 확정됩니다)"
+   },
+   "notice.buy_with_charge": {
+    "ko": "(주문이 확정됩니다)",
+    "ko_US": "(먼저 잔액을 추가할 수 있습니다)"
+   },
+   "notice.look_DRC": {
+    "ko": "Wii U GamePad를 보고 조작해 주십시오."
+   },
+   "notice.look_tv": {
+    "ko": "TV 화면을 보고 조작해 주십시오."
+   },
+   "notice.prepare_DRC": {
+    "ko": "입력을 하려면\nWii U GamePad가 필요합니다.\n\nGamePad의 전원을 ON으로 해 주십시오."
+   },
+   "price": {
+    "ko": "{1:2:}"
+   },
+   "price.only_price": {
+    "ko": "금액:"
+   },
+   "price.price": {
+    "ko": "가격:"
+   },
+   "price.tax": {
+    "ko": "세금:"
+   },
+   "price.total": {
+    "ko": "합계:"
+   },
+   "size.byte": {
+    "ko": "Bytes"
+   },
+   "size.gb": {
+    "ko": "{0:3:e65532ff}GB{0:3:000000ff}"
+   },
+   "size.kb": {
+    "ko": "{0:3:0078f0ff}KB{0:3:000000ff}"
+   },
+   "size.mb": {
+    "ko": "{0:3:8cdc00ff}MB{0:3:000000ff}"
+   },
+   "storage.nand": {
+    "ko": "본체 저장 메모리"
+   },
+   "storage.usb": {
+    "ko": "USB 저장 장치"
+   },
+   "swkbd.address.input_postal_code": {
+    "ko": "Postal Code를 입력해 주십시오"
+   },
+   "swkbd.address.input_zip_code": {
+    "ko": "Zip Code를 입력해 주십시오"
+   },
+   "swkbd.credit_info_month": {
+    "ko": "신용카드 유효기간(월)을 입력해 주십시오"
+   },
+   "swkbd.credit_info_number": {
+    "ko": "신용카드 번호를 입력해 주십시오"
+   },
+   "swkbd.credit_info_sec_code": {
+    "ko": "신용카드 보안 코드를 입력해 주십시오"
+   },
+   "swkbd.credit_info_year": {
+    "ko": "신용카드 유효기간을 입력해 주십시오\n(연도 끝 2자리를 입력해 주십시오)"
+   },
+   "swkbd.dlcode.input": {
+    "ko": "다운로드 번호를 입력해 주십시오"
+   },
+   "swkbd.prepaid.input_number": {
+    "ko": "닌텐도 선불 번호를 입력해 주십시오"
+   },
+   "year_20XX": {
+    "ko": "/20"
+   }
+  }
+ }
+}

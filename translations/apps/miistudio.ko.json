@@ -1,0 +1,1129 @@
+{
+ "app": "miistudio",
+ "source": "v2 clean-room translation from Japanese (C2-4)",
+ "strings": {
+  "content/arcboot/boot.sgarc.cmp | message/{L}/Account.msbt": {
+   "AccountTopDrc2Btn_Massage": {
+    "ko": "어떻게 Mii를 등록하시겠습니까?"
+   },
+   "AccountTopDrc_Massage": {
+    "ko": "어떻게 Mii를 변경하시겠습니까?"
+   },
+   "BtnAccountMiiNew2Btn_3DS_Text_AA": {
+    "ko": "닌텐도 3DS와\n통신"
+   },
+   "BtnAccountMiiNew2Btn_BtnName": {
+    "ko": "Mii 만들기・받기"
+   },
+   "BtnAccountMiiNew2Btn_New_Text_AA": {
+    "ko": "파츠를 골라\n만들기"
+   },
+   "BtnAccountMiiNew2Btn_Photo_Text_AA": {
+    "ko": "사진으로\n만들기"
+   },
+   "BtnAccountMiiNew2Btn_ReadQR_Text_AA": {
+    "ko": "QR 코드\n읽기"
+   },
+   "BtnAccountMiiNew2Btn_Title": {
+    "ko": "어떻게 Mii를 만드시겠습니까?"
+   },
+   "BtnAccountMiiNew_3DS_Text_AA": {
+    "ko": "닌텐도 3DS와\n통신"
+   },
+   "BtnAccountMiiNew_BtnName": {
+    "ko": "Mii 만들기・받기"
+   },
+   "BtnAccountMiiNew_New_Text_AA": {
+    "ko": "파츠를 골라\n만들기"
+   },
+   "BtnAccountMiiNew_Photo_Text_AA": {
+    "ko": "사진으로\n만들기"
+   },
+   "BtnAccountMiiNew_ReadQR_Text_AA": {
+    "ko": "QR 코드\n읽기"
+   },
+   "BtnAccountMiiNew_Title": {
+    "ko": "어떻게 Mii를 만드시겠습니까?"
+   },
+   "BtnAccountMiiRetouch_BtnName": {
+    "ko": "등록한 Mii 수정"
+   },
+   "BtnAccountMiiSearch_BtnName": {
+    "ko": "Mii 스튜디오의 Mii에서\n선택"
+   }
+  },
+  "content/arcboot/boot.sgarc.cmp | message/{L}/Common.msbt": {
+   "AccountGuideTv_Message_01": {
+    "ko": "얼굴 파츠를 조합해\n처음부터 만들려면\n{0:3:00accaff}파츠를 골라 만들기{0:3:000000ff}를\n터치해 주십시오."
+   },
+   "AccountGuideTv_Message_02": {
+    "ko": "{0:2:0064}사진을 찍어\n자동으로 Mii를 만들려면\n{0:3:00accaff}사진으로 만들기{0:3:000000ff}를\n터치해 주십시오.{0:2:0064}"
+   },
+   "AccountGuideTv_Message_03": {
+    "ko": "닌텐도 3DS 본체의\nMii 스튜디오와 통신해\nMii를 받으려면\n{0:3:00accaff}닌텐도 3DS와 통신{0:3:000000ff}을\n터치해 주십시오."
+   },
+   "AccountGuideTv_Message_04": {
+    "ko": "QR 코드를 카메라로 읽어\nMii를 만들려면\n{0:3:00accaff}QR 코드 읽기{0:3:000000ff}를\n터치해 주십시오."
+   },
+   "BtnCornerSgrCamRB_Text_00": {
+    "ko": "촬영"
+   },
+   "BtnCornerSgrLongLB_Text_00": {
+    "ko": "목록으로"
+   },
+   "FirstMakeMiiGuideTv_Message_01": {
+    "ko": "얼굴 파츠를 조합해\n처음부터 만들려면\n{0:3:00accaff}파츠를 골라 만들기{0:3:000000ff}를\n터치해 주십시오."
+   },
+   "FirstMakeMiiGuideTv_Message_02": {
+    "ko": "{0:2:0064}사진을 찍어\n자동으로 Mii를 만들려면\n{0:3:00accaff}사진으로 만들기{0:3:000000ff}를\n터치해 주십시오.{0:2:0064}"
+   },
+   "MakeMiiGuideTv_Message_01": {
+    "ko": "얼굴 파츠를 조합해\n처음부터 만들려면\n{0:3:00accaff}파츠를 골라 만들기{0:3:000000ff}를\n터치해 주십시오."
+   },
+   "MakeMiiGuideTv_Message_02": {
+    "ko": "사진을 찍어\n자동으로 Mii를 만들려면\n{0:3:00accaff}사진으로 만들기{0:3:000000ff}를\n터치해 주십시오."
+   },
+   "QrJpgGuideTv_Message_01": {
+    "ko": "QR 코드를 카메라로 읽어\nMii를 만들려면\n{0:3:00accaff}QR 코드 읽기{0:3:000000ff}를\n터치해 주십시오."
+   },
+   "QrJpgGuideTv_Message_02": {
+    "ko": "다른 사람에게 주기 위해\nMii로 QR 코드를 만들려면\n{0:3:00accaff}QR 코드 만들기{0:3:000000ff}를\n터치해 주십시오."
+   },
+   "QrJpgGuideTv_Message_03": {
+    "ko": "Mii의 이미지를 만들려면\n{0:3:00accaff}Mii를 이미지로{0:3:000000ff} 버튼을\n터치해 주십시오.\n이미지는 얼굴 확대/전신 중 선택 가능"
+   },
+   "SendGiveGuideTv_Message_01": {
+    "ko": "Wii 메뉴의 Mii 채널에서\nMii를 복사하려면\n{0:3:00accaff}Wii 메뉴에서 복사{0:3:000000ff}를\n터치해 주십시오."
+   },
+   "SendGiveGuideTv_Message_02": {
+    "ko": "닌텐도 3DS 본체의\nMii 스튜디오와 통신해\nMii를 받거나 보내려면\n{0:3:00accaff}닌텐도 3DS와 통신{0:3:000000ff}을\n터치해 주십시오."
+   },
+   "TopGuideTv_Message_01": {
+    "ko": "새로 Mii를 만들려면\n{0:3:00accaff}Mii 만들기{0:3:000000ff}를\n터치해 주십시오."
+   },
+   "TopGuideTv_Message_02": {
+    "ko": "직접 만든 Mii를 수정하거나\n받은 Mii를 찾으려면\n{0:3:00accaff}Mii 선택{0:3:000000ff}을\n터치해 주십시오."
+   },
+   "TopGuideTv_Message_03": {
+    "ko": "닌텐도 3DS 본체와 통신하거나\nWii 메뉴의 Mii 채널에서\nMii를 복사하려면\n{0:3:00accaff}Mii 보내기・받기{0:3:000000ff}를\n터치해 주십시오."
+   },
+   "TopGuideTv_Message_04": {
+    "ko": "QR 코드로 Mii를 만들거나\nMii로 이미지나 QR 코드를\n만들려면\n{0:3:00accaff}QR 코드・이미지{0:3:000000ff}를\n터치해 주십시오."
+   }
+  },
+  "content/arcboot/boot.sgarc.cmp | message/{L}/EditorE.msbt": {
+   "BtnAdjustResetE_TexBox": {
+    "ko": "리셋"
+   },
+   "BtnAdjustScrollBarPict_TexBox": {
+    "ko": "OK"
+   },
+   "BtnProfileAuthorE_Title": {
+    "ko": "작성자"
+   },
+   "BtnProfileBirthdayE_Title": {
+    "ko": "생일"
+   },
+   "BtnProfileColorE_Title": {
+    "ko": "좋아하는 색"
+   },
+   "BtnProfileCopyE_FieldNo": {
+    "ko": "허용하지 않음"
+   },
+   "BtnProfileCopyE_FieldYes": {
+    "ko": "허용함"
+   },
+   "BtnProfileCopyE_Title": {
+    "ko": "복사"
+   },
+   "BtnProfileFavoriteE_Title": {
+    "ko": "즐겨찾기"
+   },
+   "BtnProfileNicknameE_Title": {
+    "ko": "닉네임"
+   },
+   "BtnProfileOpenE_FieldNo": {
+    "ko": "비공개"
+   },
+   "BtnProfileOpenE_FieldYes": {
+    "ko": "공개"
+   },
+   "BtnProfileOpenE_Title": {
+    "ko": "공개"
+   },
+   "BtnProfileSexE_Title": {
+    "ko": "성별"
+   },
+   "DialogCamE_BtnDialogClose_BtnDialogClose": {
+    "ko": "뒤로"
+   },
+   "DialogCamE_BtnDialogL_BtnDialog": {
+    "ko": "전부\n다시 만들기"
+   },
+   "DialogCamE_BtnDialogR_BtnDialog": {
+    "ko": "얼굴만\n다시 만들기"
+   },
+   "DialogCamE_TextBox": {
+    "ko": "헤어스타일 등의 정보는 남기고\n얼굴만 사진으로 다시 만드시겠습니까?"
+   },
+   "DialogProfileBirthdayE_BtnDialogL_BtnDialog": {
+    "ko": "지우기"
+   },
+   "DialogProfileBirthdayE_BtnDialogR_BtnDialog": {
+    "ko": "OK"
+   },
+   "DialogProfileBirthdayE_Period": {
+    "ko": "."
+   },
+   "DialogProfileBirthdayE_Slash": {
+    "ko": "/"
+   },
+   "DialogProfileBirthdayE_TextBox": {
+    "ko": "생일을 입력해 주십시오."
+   },
+   "DialogProfileCopyE_BtnDialogL_BtnDialog": {
+    "ko": "허용하지 않음"
+   },
+   "DialogProfileCopyE_BtnDialogR_BtnDialog": {
+    "ko": "허용함"
+   },
+   "DialogProfileCopyE_DialogTitleIcon_DialogTitle": {
+    "ko": "이 Mii의 복사를 허용하시겠습니까?"
+   },
+   "DialogProfileCopyE_TextBox": {
+    "ko": "복사를 허용해 다른 사람에게 간 Mii는\n받은 사람이 수정하거나\n또 다른 사람에게 건네질 수 있습니다.\n\n다른 사람에게 보낸 Mii는\n이쪽에서 삭제할 수 없습니다."
+   },
+   "DialogProfileOpenE_BtnDialogL_BtnDialog": {
+    "ko": "비공개"
+   },
+   "DialogProfileOpenE_BtnDialogR_BtnDialog": {
+    "ko": "공개"
+   },
+   "DialogProfileOpenE_DialogTitleIcon_DialogTitle": {
+    "ko": "이 Mii를 공개하시겠습니까?"
+   },
+   "DialogProfileOpenE_TextBox": {
+    "ko": "｢공개｣로 한 Mii를 통신에서 사용하면\n그 후에도 통신 상대가 플레이하는\n게임에 등장하게 됩니다.\n(작성자 이름과 생일은 공개되지 않습니다)\n\n｢비공개｣로 한 Mii도\n통신에서 사용할 수 있습니다."
+   },
+   "DialogProfileSexE_Btn_00_TexBox": {
+    "ko": "남자"
+   },
+   "DialogProfileSexE_Btn_01_TexBox": {
+    "ko": "여자"
+   },
+   "DialogProfileSexE_TextBox": {
+    "ko": "성별을 선택해 주십시오."
+   },
+   "DialogSaveOpenE_DialogTitleIcon_DialogTitle": {
+    "ko": "이 Mii를 ｢공개｣로 해서\n저장하시겠습니까?"
+   },
+   "DialogSaveOpenE_TextBox": {
+    "ko": "｢공개｣로 한 Mii를 통신에서 사용하면\n그 후에도 통신 상대가 플레이하는\n게임에 등장하게 됩니다.\n(작성자 이름과 생일은 공개되지 않습니다)\n\n｢비공개｣로 한 Mii도\n통신에서 사용할 수 있습니다."
+   },
+   "EditorSelectGender_BtnReturn_Text_00": {
+    "ko": "뒤로"
+   },
+   "EditorSelectGender_Btn_00_TexBox": {
+    "ko": "남자"
+   },
+   "EditorSelectGender_Btn_01_TexBox": {
+    "ko": "여자"
+   },
+   "EditorSelectGender_TextBox": {
+    "ko": "성별을 선택해 주십시오."
+   },
+   "EditorTv_GuideTv_Guide": {
+    "ko": "+를 누른 채\nWii 리모컨을 움직이면\nMii를 회전할 수 있습니다"
+   }
+  },
+  "content/arcboot/boot.sgarc.cmp | message/{L}/Error.msbt": {
+   "Account_Error_CopyBtn_01": {
+    "ko": "복사"
+   },
+   "Account_Error_CopyBtn_02": {
+    "ko": "취소"
+   },
+   "Account_Error_Copy_01": {
+    "ko": "이 Mii는 복사하면\n유저의 Mii로 등록할 수 있습니다.\n\n복사하시겠습니까?"
+   },
+   "Account_Error_Invalid_Mii_01": {
+    "ko": "유저의 Mii 데이터에 이상이 있습니다.\n\n이 Mii는 사용할 수 없으니\n새 Mii를 등록해 주십시오."
+   },
+   "Account_Error_MiiFull_01": {
+    "ko": "Mii 스튜디오에 빈 공간이 없어\n유저의 Mii를 새로 등록할 수 없습니다.\n\nMii 스튜디오에서 Mii를 삭제한 뒤\n다시 조작해 주십시오."
+   },
+   "Account_Error_NGword_01": {
+    "ko": "이 Mii는\n닉네임에 제한이 걸려 있어\n유저의 Mii로 등록할 수 없습니다.\n\n다른 Mii를 선택해 주십시오."
+   },
+   "Account_Error_NGword_02": {
+    "ko": "복사를 ｢허용함｣으로 설정하지 않은\n받은 Mii는\n유저의 Mii로 등록할 수 없습니다."
+   },
+   "Account_Error_NGword_03": {
+    "ko": "사용할 수 없는 말이 있습니다.\n닉네임을 변경해 주십시오."
+   },
+   "Account_Error_NGword_04": {
+    "ko": "이 Mii는\n닉네임에 제한이 걸려 있어\n유저의 Mii로 등록할 수 없습니다.\n다른 Mii를 선택하거나\n닉네임을 변경해 주십시오."
+   },
+   "Account_Error_NGword_05": {
+    "ko": "사용할 수 없는 말이 있습니다.\n작성자 이름을 변경해 주십시오."
+   },
+   "Account_Error_NGword_06": {
+    "ko": "스페셜 Mii는\n유저의 Mii로 등록할 수 없습니다."
+   },
+   "Account_Error_NGword_07": {
+    "ko": "스페셜 Mii는\n유저의 Mii로 등록할 수 없습니다.\n\n다른 Mii를 선택해 주십시오."
+   },
+   "Account_Error_NGword_08": {
+    "ko": "닉네임에 사용할 수 있는 숫자는\n5글자까지입니다.\n\n닉네임을 변경해 주십시오."
+   },
+   "Account_Error_NGword_09": {
+    "ko": "이 Mii는\n작성자 이름에 제한이 걸려 있어\n유저의 Mii로 등록할 수 없습니다.\n\n다른 Mii를 선택해 주십시오."
+   },
+   "Account_Error_NGword_11": {
+    "ko": "이 Mii는 닉네임 또는 작성자 이름에\n제한이 걸려 있어\n유저의 Mii로 등록할 수 없습니다.\n\n다른 Mii를 선택해 주십시오."
+   },
+   "Account_Error_NGword_Btn_01": {
+    "ko": "닉네임\n변경"
+   },
+   "Account_Error_NGword_Btn_02": {
+    "ko": "다른 Mii\n선택"
+   },
+   "Account_Error_NoUsableMii_01": {
+    "ko": "Mii 스튜디오에\n유저의 Mii로\n등록할 수 있는 Mii가 없습니다."
+   },
+   "Common_Error_Account_02": {
+    "ko": "유저의 Mii는 유저 설정에서\n변경/수정할 수 있습니다.\n\nMii 스튜디오에서는\n수정/삭제할 수 없습니다."
+   },
+   "Common_Error_Account_10": {
+    "ko": "유저의 Mii는\n즐겨찾기 Mii처럼\n다른 게임에 등장하기 쉬워집니다.\n\n이 설정은 변경할 수 없습니다."
+   },
+   "Common_Error_Favorite_01": {
+    "ko": "즐겨찾기는\n50명까지만 등록할 수 있습니다.\n\n새로 등록하려면\n다른 Mii를 변경해 주십시오."
+   },
+   "Common_Error_GetMiiFull_01": {
+    "ko": "Mii가 가득 차서\n받을 수 없습니다."
+   },
+   "Common_Error_GetMiiFull_02": {
+    "ko": "Mii 채널에서 Mii를 복사하려면\nMii 스튜디오에 빈 공간이 {1:6:}개 필요합니다.\n\n{0:3:00accaff}Mii 선택{0:3:000000ff}에서 Mii를 정리해\n빈 공간을 만들어 주십시오."
+   },
+   "Common_Error_MiiFull_01": {
+    "ko": "Mii가 가득 차서\n새로 Mii를 만들 수 없습니다.\n\nMii를 만들거나 받으려면\n{0:3:00accaff}Mii 선택{0:3:000000ff}을 터치해\n정리해 주십시오."
+   },
+   "Common_Error_MiiFull_02": {
+    "ko": "Mii가 가득 차서\n새로 Mii를 만들 수 없습니다.\n\nMii를 정리해 주십시오."
+   },
+   "Common_Error_Public_01": {
+    "ko": "유저의 Mii는 반드시 공개됩니다.\n\n비공개로 설정할\n수 없습니다."
+   },
+   "Common_Error_Public_02": {
+    "ko": "｢공개｣로 설정하지 않은 Mii는\n유저의 Mii로 등록할 수 없습니다.\n\n이 Mii를 ｢공개｣로 설정하시겠습니까?"
+   },
+   "Common_Error_SameMii_01": {
+    "ko": "직접 만든\n같은 Mii가 있어\n받지 못했습니다."
+   },
+   "Common_Error_SameMii_02": {
+    "ko": "같은 Mii가 있어\n덮어씁니다."
+   },
+   "EditorE_Error_03": {
+    "ko": "{0:2:0064}닉네임 또는 작성자 이름에 다른 사람이\n불쾌하게 느낄 말이 포함되어 있습니다.\n이대로는 통신 상대의 본체에서\n표시에 제한이 걸릴 수 있습니다.\n다른 사람이 불쾌하게 느낄 말을\n사용하지 마십시오.{0:2:0064}"
+   },
+   "EditorE_Error_04": {
+    "ko": "닉네임을 입력해 주십시오."
+   },
+   "EditorE_Error_05": {
+    "ko": "찾으려는 Mii의\n닉네임을 입력해 주십시오."
+   },
+   "Generate_Error_01": {
+    "ko": "얼굴을 인식하지 못했습니다.\n\n다시 촬영합니다."
+   },
+   "Jpg_Error_01": {
+    "ko": "이 Mii는 이미지로\n만들 수 없습니다."
+   },
+   "MiiSelect_Error_01": {
+    "ko": "이 Mii는\n스페셜 Mii입니다.\n\n정말 삭제하시겠습니까?"
+   },
+   "MiiSelect_Error_02": {
+    "ko": "복사를 ｢허용함｣으로 설정하지 않은\n받은 Mii는\n수정할 수 없습니다."
+   },
+   "MiiSelect_Error_03": {
+    "ko": "이 Mii는 복사하면\n수정할 수 있습니다.\n복사해서 수정하시겠습니까?"
+   },
+   "MiiSelect_Error_04": {
+    "ko": "이 Mii는 수정할 수 없습니다."
+   },
+   "MiiSelect_Error_Btn_01": {
+    "ko": "수정"
+   },
+   "MiiSelect_Error_Btn_02": {
+    "ko": "취소"
+   },
+   "Mii_DataBase_Error_01": {
+    "ko": "중단하는 동안\nMii가 추가되었습니다.\n\nMii 스튜디오를 다시 시작합니다."
+   },
+   "Mii_DataBase_Error_02": {
+    "ko": "Mii 스튜디오의 저장 데이터가\n손상되어 초기화했습니다."
+   },
+   "Profile_BtnDialog_No": {
+    "ko": "다른 Mii\n선택"
+   },
+   "Profile_BtnDialog_Yes": {
+    "ko": "｢공개｣로\n변경"
+   },
+   "QrJpg_Error_01": {
+    "ko": "QR 코드화할 수 없는 Mii입니다."
+   },
+   "QrJpg_Error_02": {
+    "ko": "QR 코드 생성에 실패했습니다."
+   },
+   "Qr_Error_02": {
+    "ko": "이것은 Mii의 QR 코드가\n아닙니다."
+   },
+   "Qr_Error_03": {
+    "ko": "이 Mii는 받을 수 없습니다."
+   },
+   "SD_Error_01": {
+    "ko": "저장하려면\n본체의 SD 카드 슬롯에\nSD 카드를 꽂아 주십시오."
+   },
+   "SD_Error_Full": {
+    "ko": "SD 카드가 가득 차서\n저장할 수 없습니다.\n\n컴퓨터 등으로 데이터를 정리해\nSD 카드의 빈 용량을 늘리거나\n빈 용량이 더 큰 SD 카드로\n교체해 주십시오."
+   },
+   "SendGiveDrcCut": {
+    "ko": "닌텐도 3DS와의 통신을\n끊으시겠습니까?"
+   },
+   "SendGiveDrcFinish": {
+    "ko": "통신이 끊어졌습니다."
+   },
+   "SendGive_Error_02": {
+    "ko": "Mii 스튜디오에서 사용할 수 없는\n닉네임과 작성자 이름은\n｢???｣로 변경했습니다."
+   },
+   "SendGive_Error_03": {
+    "ko": "상대가 저장한 Mii가\n가득 차서\n보내지 못했습니다."
+   },
+   "SendGive_Error_05": {
+    "ko": "Mii를 받지 못했습니다."
+   },
+   "SendGive_Error_06": {
+    "ko": "이 Mii는 보낼 수 없습니다."
+   },
+   "SendGive_Error_09": {
+    "ko": "통신 중 에러가 발생했습니다."
+   },
+   "SendGive_Error_11": {
+    "ko": "Wii 메뉴의 Mii 채널에\n복사할 수 있는 Mii가 없습니다."
+   },
+   "SendGive_Error_12": {
+    "ko": "Mii 채널의 데이터가\n손상되어 있습니다.\n\nMii를 복사할 수 없습니다."
+   },
+   "SendGive_Error_13": {
+    "ko": "복사할 수 없는 Mii가 있습니다.\n\n그 외의 Mii를 복사합니다."
+   },
+   "SendGive_Save_ERR_01": {
+    "ko": "에러가 발생했습니다.\n다시 시도해 주십시오.\n\n다시 해도 같은 에러가 발생하면\nWii U 사용설명서에 기재된\n닌텐도 고객지원센터로\n문의해 주십시오."
+   }
+  },
+  "content/arcboot/boot.sgarc.cmp | message/{L}/FirstGuide.msbt": {
+   "FirstMakeGroupDrc_BtnCancel_BtnDialogClose": {
+    "ko": "취소"
+   },
+   "FirstMakeGroupDrc_BtnOk_BtnDialog": {
+    "ko": "OK"
+   },
+   "FirstMiiSelectDrc_BtnOk_BtnDialog": {
+    "ko": "OK"
+   },
+   "FirstMiiSelectDrc_Message": {
+    "ko": "만든 Mii와 받은 Mii는\n3000명까지 저장할 수 있습니다.\n다양한 Mii를 만들거나\n친구와 교환해 보십시오."
+   },
+   "FirstSortingGroupDrc_BtnOk_BtnDialog": {
+    "ko": "OK"
+   },
+   "FirstSortingGroupDrc_Message": {
+    "ko": "Mii의 프로필 정보별로\n그룹을 만들어\nMii를 정렬할 수 있습니다."
+   },
+   "MakeGroupGuide_01_BtnOk_BtnDialog": {
+    "ko": "OK"
+   },
+   "MakeGroupGuide_01_Message": {
+    "ko": "Mii를 터치해 슬라이드하면\nMii의 위치를 바꾸거나\n다른 그룹으로 이동시킬 수\n있습니다."
+   },
+   "MakeGroupGuide_02_BtnOk_BtnDialog": {
+    "ko": "OK"
+   },
+   "MakeGroupGuide_02_Message": {
+    "ko": "게임에서 Mii를 사용할 때는\n｢자주 쓰는 Mii｣ 그룹의 Mii가\n우선해서 호출됩니다.\n게임에 사용할 Mii는\n그룹을 변경해 주십시오."
+   }
+  },
+  "content/arcboot/boot.sgarc.cmp | message/{L}/Generate.msbt": {
+   "RecordDrc_Message": {
+    "ko": "머리 꼭대기와 턱을\n빨간 선에 맞춰 주십시오."
+   },
+   "RecordDrc_MessageChin": {
+    "ko": "턱"
+   },
+   "RecordDrc_MessageHead": {
+    "ko": "머리"
+   },
+   "RecordTV_MessageContents": {
+    "ko": "・정면에서 찍기\n・밝은 곳에서 찍기\n・눈썹이 가려지지 않게 하기\n・자연스러운 표정으로 찍기\n・깔끔한 배경에서 찍기"
+   },
+   "RecordTV_MessageFirst": {
+    "ko": "Wii U GamePad를 양손으로 잡고\n얼굴 사진을 찍어 보십시오."
+   },
+   "RecordTV_MessagePoint": {
+    "ko": "사진 촬영 포인트"
+   }
+  },
+  "content/arcboot/boot.sgarc.cmp | message/{L}/Jpg.msbt": {
+   "DialogJpgSelectImg_BtnDialogClose_BtnDialogClose": {
+    "ko": "뒤로"
+   },
+   "DialogJpgSelectImg_BtnDialogL_TexBox": {
+    "ko": "얼굴 확대"
+   },
+   "DialogJpgSelectImg_BtnDialogR_TexBox": {
+    "ko": "전신"
+   },
+   "DialogJpgSelectImg_TextBox": {
+    "ko": "어느 쪽 이미지로 하시겠습니까?"
+   },
+   "JpgSelectFaceDrc_Massage": {
+    "ko": "Mii의 표정을 선택해 주십시오."
+   },
+   "JpgSelectPoseDrc_Massage": {
+    "ko": "Mii의 포즈를 선택해 주십시오."
+   }
+  },
+  "content/arcboot/boot.sgarc.cmp | message/{L}/Layout.msbt": {
+   "Account_Btn_Cancel": {
+    "ko": "중지"
+   },
+   "Account_Info_02": {
+    "ko": "유저의 Mii 등록을\n중지하시겠습니까?"
+   },
+   "Account_Info_03": {
+    "ko": "유저의 Mii 변경을\n중지하시겠습니까?"
+   },
+   "Account_NetworkAccount_01": {
+    "ko": "닌텐도 네트워크 ID에 등록되어\n있는 Mii를 유저의 Mii로 사용하려면\n{0:3:00accaff}이미 있는 Mii에서 선택{0:3:000000ff}으로\n다시 Mii를 선택해 주십시오."
+   },
+   "BtnAccountMiiSearch_BtnName": {
+    "ko": "Mii 스튜디오의 Mii에서\n선택"
+   },
+   "BtnAccountMiiSearch_BtnName_02": {
+    "ko": "이미 있는 Mii에서\n선택"
+   },
+   "BtnProfileBirthdayE_Field": {
+    "ko": "{1:3:}/{1:4:}"
+   },
+   "Btn_MiiSelect_Modify": {
+    "ko": "수정"
+   },
+   "Btn_MiiSelect_Registration": {
+    "ko": "등록"
+   },
+   "Common_Btn_Back": {
+    "ko": "뒤로"
+   },
+   "Common_Btn_Choice": {
+    "ko": "만들기"
+   },
+   "Common_Btn_Close": {
+    "ko": "닫기"
+   },
+   "Common_Btn_Decide": {
+    "ko": "OK"
+   },
+   "Common_Btn_End": {
+    "ko": "종료"
+   },
+   "Common_Btn_Man": {
+    "ko": "남자"
+   },
+   "Common_Btn_Next": {
+    "ko": "다음"
+   },
+   "Common_Btn_Not": {
+    "ko": "그만두기"
+   },
+   "Common_Btn_Ok": {
+    "ko": "OK"
+   },
+   "Common_Btn_Woman": {
+    "ko": "여자"
+   },
+   "Common_Info_AddMii_01": {
+    "ko": "Mii가 추가되었습니다!\n\n{0:3:00accaff}Mii 선택{0:3:000000ff}에서 확인해 보십시오."
+   },
+   "DialogFromCam_Message": {
+    "ko": "신경 쓰이는 곳이 있으면\n수정해 주십시오."
+   },
+   "DialogMiiDelete_BtnMiiDeleteBack_BtnDialog": {
+    "ko": "취소"
+   },
+   "DialogMiiDelete_BtnMiiDelete_BtnDialog": {
+    "ko": "삭제"
+   },
+   "DialogMiiDelete_DecideSort": {
+    "ko": "이 Mii를\n삭제하시겠습니까?"
+   },
+   "DialogMiiRegister_BtnBack_BtnDialog": {
+    "ko": "뒤로"
+   },
+   "DialogMiiRegister_BtnRegister_BtnDialog": {
+    "ko": "등록"
+   },
+   "DialogMiiRegister_BtnRegister_BtnDialog2": {
+    "ko": "등록"
+   },
+   "DialogMiiRegister_Text": {
+    "ko": "{1:0:000a00300030003000300030}\n\n이 Mii를\n유저의 Mii로\n등록하시겠습니까?"
+   },
+   "DialogProfileBirthdayE_TexDay": {
+    "ko": "일"
+   },
+   "DialogProfileBirthdayE_TexMonth": {
+    "ko": "월"
+   },
+   "DialogQrSave_Text": {
+    "ko": "{1:0:000a00300030003000300030}의\nQR 코드를\nSD 카드에 저장했습니다.\n\n다른 것도 만드시겠습니까?"
+   },
+   "DialogSearchFailed_Failed_1": {
+    "ko": "｢{1:2:000a00300030003000300030}｣ 포함\n닉네임의 Mii를\n찾지 못했습니다."
+   },
+   "Display_Reminder_00": {
+    "ko": "Wii U GamePad를 봐 주십시오."
+   },
+   "EditorE_Btn_01": {
+    "ko": "저장"
+   },
+   "EditorE_Btn_02": {
+    "ko": "저장"
+   },
+   "EditorE_Btn_03": {
+    "ko": "저장하지 않음"
+   },
+   "EditorE_Btn_End": {
+    "ko": "종료"
+   },
+   "EditorE_Btn_NotEnd": {
+    "ko": "종료 안 함"
+   },
+   "EditorE_Info_01": {
+    "ko": "이 Mii를 저장하시겠습니까?"
+   },
+   "EditorE_Info_02": {
+    "ko": "저장 없이\nMii 편집을 끝내시겠습니까?"
+   },
+   "EditorE_Info_11": {
+    "ko": "이 파츠의\n위치, 기울기, 크기를\n리셋하시겠습니까?"
+   },
+   "EditorE_Info_12": {
+    "ko": "이 파츠의\n위치, 크기를\n리셋하시겠습니까?"
+   },
+   "EditorE_Info_Name_01": {
+    "ko": "이 Mii의 닉네임을 입력해 주십시오."
+   },
+   "EditorE_Info_Name_02": {
+    "ko": "작성자 이름을 입력해 주십시오."
+   },
+   "FirstEditChoosePartsDrc": {
+    "ko": "좋아하는 파츠를 골라\n원하는 얼굴로 만들어 보십시오.\n파츠에 따라 이동, 확대,\n회전시킬 수도 있습니다."
+   },
+   "FirstEditFromCamDrc": {
+    "ko": "신경 쓰이는 곳이 있으면\n파츠를 선택해 수정해 주십시오.\n\n파츠에 따라 이동, 확대,\n회전시킬 수도 있습니다."
+   },
+   "FirstGuideDrc_01": {
+    "ko": "Mii 스튜디오에 오셨습니다!\n여기서는 Mii라는\n캐릭터를 만들거나\n교환할 수 있습니다."
+   },
+   "FirstGuideDrc_02": {
+    "ko": "Mii는 다른 게임에도\n등장시킬 수 있습니다.\n가족이나 친구의 Mii를\n많이 만들어 보십시오!"
+   },
+   "FirstGuideDrc_03": {
+    "ko": "TV 화면에 표시되는\n가이드를 보면서\nWii U GamePad를 터치해\n조작해 주십시오."
+   },
+   "FirstGuideTv_01": {
+    "ko": "Mii 스튜디오에 오셨습니다!\n여기서는 Mii라는\n캐릭터를 만들거나\n교환할 수 있습니다."
+   },
+   "FirstGuideTv_02": {
+    "ko": "Mii는 다른 게임에도\n등장시킬 수 있습니다.\n가족이나 친구의 Mii를\n많이 만들어 보십시오!"
+   },
+   "FirstTouchNameAuthorDrc": {
+    "ko": "{0:2:0064}닉네임 또는 작성자 이름에\n다른 사람이 불쾌하게 느낄 말이\n포함되어 있으면 통신 상대의 본체에서\n표시에 제한이 걸릴 수 있습니다.\n다른 사람이 불쾌하게 느낄 말을\n사용하지 마십시오.{0:2:0064}"
+   },
+   "First_Select_Info_00": {
+    "ko": "만든 Mii나 받은 Mii는\n3000명까지 저장할 수 있습니다.\n다양한 Mii를 만들거나\n친구와 교환해 보십시오!"
+   },
+   "First_Studio_Group_10": {
+    "ko": "게임에서 Mii를 사용할 때는\n{0:3:00accaff}즐겨찾기{0:3:000000ff}에 등록한 Mii가\n우선해서 등장합니다.\n\n즐겨찾기는 50명까지\n등록할 수 있습니다."
+   },
+   "First_Studio_Group_11": {
+    "ko": "즐겨찾기를 해제하면\n해제된 Mii는 다른 게임에\n등장하지 않게 될 수 있습니다.\n\n즐겨찾기는 50명까지 등록할 수 있습니다."
+   },
+   "First_Studio_Group_12": {
+    "ko": "게임에 등장시키고 싶은 Mii는\n{0:3:00accaff}즐겨찾기{0:3:000000ff}에 등록해 보십시오.\n\n{0:3:00accaff}즐겨찾기{0:3:000000ff}의 Mii는 50명까지\n등록할 수 있습니다."
+   },
+   "First_WiiU_Info_drc_00": {
+    "ko": "Mii라는 캐릭터를 만들어 보십시오.\n만든 Mii는 게임에 등장하거나\n가족이나 친구와의 교류에 사용됩니다."
+   },
+   "First_WiiU_Info_drc_04": {
+    "ko": "유저의 Mii 얼굴은\n언제든 수정 가능합니다."
+   },
+   "First_WiiU_Info_drc_08": {
+    "ko": "유저의 Mii를 등록했습니다.\n\n유저의 Mii는\n나중에도 변경할 수 있습니다."
+   },
+   "First_WiiU_Info_tv_01": {
+    "ko": "유저의 Mii 성별을 선택해 주십시오."
+   },
+   "First_WiiU_Info_tv_02": {
+    "ko": "유저의 Mii를 변경할 방법을\n선택해 주십시오."
+   },
+   "First_WiiU_Info_tv_03": {
+    "ko": "유저의 Mii를 만들 방법을\n선택해 주십시오."
+   },
+   "First_WiiU_Info_tv_04": {
+    "ko": "유저의 Mii를 등록할 방법을\n선택해 주십시오."
+   },
+   "Generate_Btn_ReShoot": {
+    "ko": "다시 찍기"
+   },
+   "Generate_Info_01": {
+    "ko": "이제부터 촬영합니다!"
+   },
+   "Generate_Info_02": {
+    "ko": "얼굴 사진을 찍어\n자동으로 Mii를 만듭니다.\n\n먼저 성별과 헤어스타일 등을\n선택해 주십시오."
+   },
+   "Generate_Info_03": {
+    "ko": "Mii 제작 중..."
+   },
+   "Generate_Info_05": {
+    "ko": "이제부터 촬영합니다!\n\n촬영한 얼굴 사진으로\n자동으로 Mii를 만듭니다."
+   },
+   "Generate_Title_01": {
+    "ko": "성별을 선택해 주십시오."
+   },
+   "Generate_Title_02": {
+    "ko": "피부색을 선택해 주십시오."
+   },
+   "Generate_Title_03": {
+    "ko": "눈 색을 선택해 주십시오."
+   },
+   "Generate_Title_04": {
+    "ko": "머리 색을 선택해 주십시오."
+   },
+   "Generate_Title_05": {
+    "ko": "헤어를 선택해 주십시오."
+   },
+   "Generate_Title_06": {
+    "ko": "좋아하는 얼굴을 고르십시오."
+   },
+   "Jpg_Info_01": {
+    "ko": "이미지로 만들 Mii를 선택해 주십시오."
+   },
+   "Jpg_Info_03": {
+    "ko": "이미지 제작 중..."
+   },
+   "KeyWord_famale": {
+    "ko": "여자"
+   },
+   "KeyWord_famale_01": {
+    "ko": "여자 Mii"
+   },
+   "KeyWord_famale_02": {
+    "ko": "소녀 Mii"
+   },
+   "KeyWord_famale_03": {
+    "ko": ""
+   },
+   "KeyWord_famale_04": {
+    "ko": ""
+   },
+   "KeyWord_famale_05": {
+    "ko": ""
+   },
+   "KeyWord_famale_06": {
+    "ko": ""
+   },
+   "KeyWord_favorite": {
+    "ko": "즐겨찾기"
+   },
+   "KeyWord_favorite_01": {
+    "ko": "즐겨찾기 Mii"
+   },
+   "KeyWord_favorite_02": {
+    "ko": ""
+   },
+   "KeyWord_favorite_03": {
+    "ko": ""
+   },
+   "KeyWord_favorite_04": {
+    "ko": ""
+   },
+   "KeyWord_favorite_05": {
+    "ko": ""
+   },
+   "KeyWord_male": {
+    "ko": "남자"
+   },
+   "KeyWord_male_01": {
+    "ko": "남자 Mii"
+   },
+   "KeyWord_male_02": {
+    "ko": "소년 Mii"
+   },
+   "KeyWord_male_03": {
+    "ko": ""
+   },
+   "KeyWord_male_04": {
+    "ko": ""
+   },
+   "KeyWord_male_05": {
+    "ko": ""
+   },
+   "KeyWord_male_06": {
+    "ko": ""
+   },
+   "KeyWord_special": {
+    "ko": "스페셜"
+   },
+   "KeyWord_special_01": {
+    "ko": "스페셜 Mii"
+   },
+   "KeyWord_special_02": {
+    "ko": ""
+   },
+   "KeyWord_user": {
+    "ko": "유저"
+   },
+   "KeyWord_user_01": {
+    "ko": "유저의 Mii"
+   },
+   "KeyWord_user_02": {
+    "ko": "유저의 Mii"
+   },
+   "KeyWord_user_03": {
+    "ko": "유저의 Mii"
+   },
+   "MiiSelect_Search_Text_01": {
+    "ko": "찾으려는 Mii의 닉네임을 입력해 주십시오.\n(최대 10글자)"
+   },
+   "QrJpg_Btn_End": {
+    "ko": "종료"
+   },
+   "QrJpg_Btn_MakeOther": {
+    "ko": "다른 것도 만들기"
+   },
+   "QrJpg_Info_01": {
+    "ko": "QR 코드로 만들 Mii를 선택해 주십시오."
+   },
+   "QrJpg_Info_02": {
+    "ko": "QR 코드 제작 중..."
+   },
+   "QrJpg_Info_03": {
+    "ko": "{1:0:000a00300030003000300030}의\n이미지를\nSD 카드에 저장했습니다.\n\n다른 것도 만드시겠습니까?"
+   },
+   "Qr_Info_02": {
+    "ko": "{1:0:000a00300030003000300030} 님이 왔습니다.\nMii를 저장하시겠습니까?"
+   },
+   "SendGiveDrcConnect_01": {
+    "ko": "{1:1:000a00300030003000300030}의\n닌텐도 3DS와\n연결되었습니다.\n\n보낼 Mii를 선택해 주십시오."
+   },
+   "SendGiveDrcConnect_02": {
+    "ko": "잠시 기다려 주십시오."
+   },
+   "SendGiveDrcGiving": {
+    "ko": "수신 중입니다..."
+   },
+   "SendGiveDrcGuideLast_Message_01": {
+    "ko": "닌텐도 3DS를 조작합니다.\n보내고 싶은 Mii를 선택해\n{0:3:00accaff}보내기{0:3:000000ff}를 터치해 주십시오."
+   },
+   "SendGiveDrcGuide_Message_01": {
+    "ko": "닌텐도 3DS의\n{0:3:00accaff}Mii 스튜디오{0:3:000000ff}를 시작해 주십시오."
+   },
+   "SendGiveDrcGuide_Message_02": {
+    "ko": "Mii 스튜디오의\n{0:3:00accaff}보내기/받기{0:3:000000ff}를 선택해 주십시오."
+   },
+   "SendGiveDrcGuide_Message_03": {
+    "ko": "통신 상대로\n{0:3:00accaff}Mii 스튜디오{0:3:000000ff}를 선택해 주십시오."
+   },
+   "SendGiveDrcGuide_Message_04": {
+    "ko": "통신 방법으로\n{0:3:00accaff}모집 중인 상대를 찾기{0:3:000000ff}를 선택해 주십시오."
+   },
+   "SendGiveDrcGuide_Message_05": {
+    "ko": "{0:2:005f}통신 상대를 찾을 때까지 잠시 기다려 주십시오.\n찾으면 가이드를 다음으로 진행해 주십시오.{0:2:0064}"
+   },
+   "SendGiveDrcGuide_Message_06": {
+    "ko": "상대로\n{0:3:00accaff}Wii U{0:3:000000ff}를 선택해 주십시오."
+   },
+   "SendGiveDrcSending": {
+    "ko": "송신 중입니다..."
+   },
+   "SendGiveTvGuideLast_Message_01": {
+    "ko": "닌텐도 3DS를\n조작합니다.\n\n보낼 Mii를 선택해\n{0:3:00accaff}보내기{0:3:000000ff}를\n터치해 주십시오."
+   },
+   "SendGiveTvGuide_01_Message_01": {
+    "ko": "{0:2:0064}닌텐도 3DS의\n{0:3:00accaff}Mii 스튜디오{0:3:000000ff}를\n시작해 주십시오.{0:2:0064}"
+   },
+   "SendGiveTvGuide_01_Message_02": {
+    "ko": "{0:2:0064}Mii 스튜디오의\n{0:3:00accaff}보내기/받기{0:3:000000ff}를\n선택해{0:2:0064} 주십{0:2:0064}시오.{0:2:0064}"
+   },
+   "SendGiveTvGuide_01_Message_03": {
+    "ko": "{0:2:0064}통신 상대로\n{0:3:00accaff}Mii 스튜디오{0:3:000000ff}를\n선택해 주십시오.{0:2:0064}"
+   },
+   "SendGiveTvGuide_01_Message_04": {
+    "ko": "{0:2:0064}통신 방법으로\n{0:3:00accaff}모집 중인 상대를 찾기{0:3:000000ff}를\n선택해 주십시오.{0:2:0064}"
+   },
+   "SendGiveTvGuide_01_Message_05": {
+    "ko": "통신 상대를 찾을 때까지\n잠시 기다려 주십시오.\n\n찾으면 가이드를\n다음으로 진행해 주십시오."
+   },
+   "SendGiveTvGuide_01_Message_06": {
+    "ko": "{0:2:0064}상대로\n{0:3:00accaff}Wii U{0:3:000000ff}를\n선택해 주십시오.{0:2:0064}"
+   },
+   "SendGive_Btn_Check": {
+    "ko": "확인"
+   },
+   "SendGive_Btn_Moving": {
+    "ko": "복사"
+   },
+   "SendGive_Guide_00": {
+    "ko": "Wii 메뉴의 Mii 채널에\n저장된 Mii를 복사할 수 있습니다."
+   },
+   "SendGive_Guide_01": {
+    "ko": "Mii 채널에 Mii가 저장되어 있는지\n확인합니다.\n\n이 확인에는\n시간이 걸릴 수 있습니다."
+   },
+   "SendGive_Info_00": {
+    "ko": "{1:1:000a00300030003000300030}의\n닌텐도 3DS와\n연결되었습니다.\n\n닌텐도 3DS가 준비 중입니다.\n잠시 기다려 주십시오..."
+   },
+   "SendGive_Info_05": {
+    "ko": "{1:1:000a00300030003000300030}의\n닌텐도 3DS에서\nMii를 수신했습니다."
+   },
+   "SendGive_NGword_01": {
+    "ko": "닉네임 또는 작성자 이름에 다른 사람이\n불쾌하게 여길 말을 쓴 Mii가 있습니다.\n\n이 Mii를 보내면 통신 상대의 본체에서\n표시에 제한이 걸릴 수 있습니다."
+   },
+   "SendGive_Text_11": {
+    "ko": "Mii를 찾았습니다!\n\nMii 스튜디오에 복사하시겠습니까?"
+   },
+   "SendGive_Text_13": {
+    "ko": "Mii 채널의 Mii를\nMii 스튜디오에 복사했습니다!"
+   },
+   "SendGive_Text_21": {
+    "ko": "복사한 적 있는 Mii를 찾았습니다.\n다시 Mii 스튜디오에 복사하시겠습니까?\n\n복사하면 유저의 Mii를 제외한\n같은 Mii는 덮어씁니다."
+   }
+  },
+  "content/arcboot/boot.sgarc.cmp | message/{L}/MiiSelect.msbt": {
+   "BtnCornerSgrSmallBody_Btn_Text_00": {
+    "ko": "뒤로"
+   },
+   "BtnFavoriteMii_FavoriteMiiText": {
+    "ko": "즐겨찾기 등록"
+   },
+   "BtnFavoriteMii_FavoriteMiiText_00": {
+    "ko": "즐겨찾기 해제"
+   },
+   "BtnMiiSelectDelete_Delete": {
+    "ko": "삭제"
+   },
+   "BtnMiiSelectInputWord_SearchWord": {
+    "ko": "닉네임 검색"
+   },
+   "BtnMiiSelectModify_Modify": {
+    "ko": "수정"
+   },
+   "InformationPlate_Text": {
+    "ko": "{0:2:007f}Mii 수　합계{0:2:0064}"
+   },
+   "InformationPlate_Text_00": {
+    "ko": ":"
+   },
+   "MiiSelectNull_SearchResult": {
+    "ko": "｢{1:2:000a00300030003000300030}｣ 검색 결과"
+   },
+   "MiiSelectNull_SearchSeveral": {
+    "ko": "{1:5:}명의 Mii를 찾았습니다."
+   },
+   "MiiSelectTV_GuideTv_Guide": {
+    "ko": " 포즈 변경\n 방향 변경"
+   }
+  },
+  "content/arcboot/boot.sgarc.cmp | message/{L}/Qr.msbt": {
+   "DialogQrRead_Text": {
+    "ko": "SAMPLE"
+   },
+   "DialogQrRead_TextBox": {
+    "ko": "전용 QR 코드를 카메라로 읽어\nMii를 만들 수 있습니다."
+   },
+   "QrReadDrc_TextBox": {
+    "ko": "QR 코드를 자동으로 인식합니다.\n점선 안에 Mii의 QR 코드를 맞춰 주십시오."
+   },
+   "QrReadFinish_Btn_00_BtnDialog": {
+    "ko": "OK"
+   },
+   "QrReadFinish_TextBox": {
+    "ko": "저장했습니다."
+   },
+   "QrReadSave_BtnL_BtnDialog": {
+    "ko": "저장"
+   },
+   "QrReadSave_BtnR_BtnDialog": {
+    "ko": "저장하지 않음"
+   },
+   "QrReadTv_TextBox": {
+    "ko": "Wii U GamePad의 카메라에\nQR 코드를 비춰 주십시오."
+   }
+  },
+  "content/arcboot/boot.sgarc.cmp | message/{L}/QrJpgImage.msbt": {
+   "QrJpgImageDrc_BtnCreate_CornerMiiSelect": {
+    "ko": "만들기"
+   },
+   "QrJpgImageDrc_BtnReturn_Text_00": {
+    "ko": "뒤로"
+   }
+  },
+  "content/arcboot/boot.sgarc.cmp | message/{L}/SendGive.msbt": {
+   "BtnGuideL_BtnWord": {
+    "ko": "가이드\n뒤로"
+   },
+   "BtnGuideR_BtnWord": {
+    "ko": "가이드\n다음"
+   },
+   "MovingCheckDrc_TextBox": {
+    "ko": "잠시 기다려 주십시오..."
+   },
+   "MovingCheckTv_TextBox": {
+    "ko": "Mii 채널에 Mii가 저장되어 있는지\n확인하고 있습니다.\n\n잠시 기다려 주십시오..."
+   },
+   "MovingCopy_TextBox": {
+    "ko": "Mii를 복사하고 있습니다.\n잠시 기다려 주십시오..."
+   },
+   "SendGiveDrcGave_BtnOk_BtnDialog": {
+    "ko": "OK"
+   },
+   "SendGiveDrcGave_MiiName": {
+    "ko": "{1:0:000a00300030003000300030}"
+   },
+   "SendGiveDrcSelect_BtnSend_CornerMiiSelect": {
+    "ko": "보내기"
+   },
+   "SendGiveDrcSent_BtnOk_BtnDialog": {
+    "ko": "OK"
+   },
+   "SendGiveDrcSent_Message": {
+    "ko": "{1:1:000a00300030003000300030}의\n닌텐도 3DS에\nMii를 송신했습니다."
+   },
+   "SendGiveDrcSent_MiiName": {
+    "ko": "{1:0:000a00300030003000300030}"
+   },
+   "SendGiveGuideDrc_BtnReturn_Text_00": {
+    "ko": "그만두기"
+   }
+  },
+  "content/arcboot/boot.sgarc.cmp | message/{L}/TopMenu.msbt": {
+   "BtnImageCreate_BtnName": {
+    "ko": "QR 코드・이미지"
+   },
+   "BtnImageCreate_Image_Text_AA": {
+    "ko": "Mii를\n이미지로"
+   },
+   "BtnImageCreate_MakeQR_Text_AA": {
+    "ko": "QR 코드\n만들기"
+   },
+   "BtnImageCreate_ReadQR_Text_AA": {
+    "ko": "QR 코드\n읽기"
+   },
+   "BtnImageCreate_Select": {
+    "ko": "무엇을 하시겠습니까?"
+   },
+   "BtnImageCreate_Title": {
+    "ko": "QR 코드・이미지"
+   },
+   "BtnMiiCreate_BtnName": {
+    "ko": "{0:2:0064}Mii\n만들기{0:2:0064}"
+   },
+   "BtnMiiCreate_New_Text_AA": {
+    "ko": "파츠를 골라\n만들기"
+   },
+   "BtnMiiCreate_Photo_Text_AA": {
+    "ko": "사진으로\n만들기"
+   },
+   "BtnMiiCreate_Select": {
+    "ko": "어떻게 만드시겠습니까?"
+   },
+   "BtnMiiCreate_Title": {
+    "ko": "Mii 만들기"
+   },
+   "BtnMiiSearch_BtnName": {
+    "ko": "Mii\n선택"
+   },
+   "BtnMiiSend_3DS_Text_AA": {
+    "ko": "닌텐도 3DS와\n통신"
+   },
+   "BtnMiiSend_BtnName": {
+    "ko": "Mii 보내기・받기"
+   },
+   "BtnMiiSend_BtnName3DS": {
+    "ko": "닌텐도 3DS와 통신"
+   },
+   "BtnMiiSend_Select": {
+    "ko": "보내거나 받을 상대를 선택해 주십시오."
+   },
+   "BtnMiiSend_Title": {
+    "ko": "Mii 보내기・받기"
+   },
+   "BtnMiiSend_Wii_Text_AA": {
+    "ko": "Wii 메뉴에서\n복사"
+   }
+  },
+  "content/arcboot/boot.sgarc.cmp | message/{L}/WiiUFirstStart.msbt": {
+   "BtnMiiChange_TexBox": {
+    "ko": "후보 Mii 교체"
+   },
+   "BtnMiiCreateWiiUFirstStart_3DS_Text_AA": {
+    "ko": "닌텐도 3DS와\n통신"
+   },
+   "BtnMiiCreateWiiUFirstStart_BtnName": {
+    "ko": "Mii\n만들기・받기"
+   },
+   "BtnMiiCreateWiiUFirstStart_New_Text_AA": {
+    "ko": "파츠를 골라\n만들기"
+   },
+   "BtnMiiCreateWiiUFirstStart_Photo_Text_AA": {
+    "ko": "사진으로\n만들기"
+   },
+   "BtnMiiCreateWiiUFirstStart_ReadQR_Text_AA": {
+    "ko": "QR 코드\n읽기"
+   },
+   "BtnMiiCreateWiiUFirstStart_Title": {
+    "ko": "어떻게 Mii를 만드시겠습니까?"
+   },
+   "BtnRandomMii_BtnName": {
+    "ko": "후보 Mii에서\n선택"
+   },
+   "ChoiceGenderScene_BtnFemale_TexBox": {
+    "ko": "여자"
+   },
+   "ChoiceGenderScene_BtnMale_TexBox": {
+    "ko": "남자"
+   },
+   "ChoiceGenderScene_Massage": {
+    "ko": "Mii의 성별은 어느 쪽입니까?"
+   },
+   "ChoiceHowToMakeScene_Massage": {
+    "ko": "어떻게 Mii를 등록하시겠습니까?"
+   },
+   "ChoiceMiiScene_Massage": {
+    "ko": "어느 Mii를 등록하시겠습니까?"
+   },
+   "SetUpBodyScene_TextBox": {
+    "ko": "Mii의 체형을 설정해 주십시오."
+   },
+   "TextTv_00_TextBox": {
+    "ko": "Mii라는 캐릭터를 만들어 보십시오.\n만든 Mii는 게임에 등장하거나\n가족이나 친구와의 교류에 사용됩니다."
+   },
+   "WiiUFirstStartDrc_BtnNext_Text_00": {
+    "ko": "OK"
+   },
+   "WiiUFirstStartDrc_BtnReturn_Text_00": {
+    "ko": "뒤로"
+   }
+  }
+ }
+}

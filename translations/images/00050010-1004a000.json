@@ -1,0 +1,1258 @@
+{
+ "title": "00050010-1004a000",
+ "app": "Mii 스튜디오",
+ "regions": [
+  "JPN",
+  "USA",
+  "EUR"
+ ],
+ "note": "빌드용 레시피(tools/masters.py diff가 만든다 — 손으로 고치지 말 것). 그림은 마스터(완성 PNG, 비공개)를 원본과 같은 형식으로 인코드해 넣고, 리포에는 마스터와 사용자 원본 텍스처의 RGBA XOR 차분만 있다. 그린 방법은 translations/images-src/00050010-1004a000.json. C2-5: Mii 스튜디오 레이아웃(content/arclayout/layout.sgarc.cmp, 4바이트 크기+zlib 안의 SA01) 속 글자 그림. (1) 닌텐도 3DS와 Mii 보내기・받기 안내의 3DS 화면 그림 GuideDrcBtm_<언어>_0N(아래 화면 320x240)·GuideTv_<언어>_0N(위+아래 422x584) — 13개 언어 사본(JPN_JP, USA_EN/FR/SP/PO, EUR_EN/FR/GE/IT/SP/PO/DU/RU)을 번호마다 한국어 마스터 하나로 통일. 한국판 3DS(11.16)의 실제 화면으로 만듦(안내문 translations/apps/miistudio.ko.json도 실제 단추 이름 보내기/받기·모집 중인 상대를 찾기에 맞춤). 예시 Mii 이름 'まい'→'유나'. (2) TV 쪽 GamePad 화면 그림 Gui*GuideTv(일본어 1벌만, 세 지역 공통) 5장 — miistudio.ko.json의 버튼·제목 문구로 다시 씀. 마스터 PNG는 비공개, 만든 스크립트는 3DS 화면 (비공개 스크립트), Gui*는 (비공개 스크립트) 아래 ops가 비어 있으므로 masters.py export로는 다시 만들 수 없고 masters.json specs의 마스터를 쓴다.",
+ "images": [
+  {
+   "id": "GuiAccountGuideTv",
+   "master": "mii-studio/GuiAccountGuideTv.png",
+   "master_sha1": "eb7bcc365c92c62c361457b8083537e028eeb9b9",
+   "size": [
+    1280,
+    720
+   ],
+   "file": "content/arclayout/layout.sgarc.cmp",
+   "targets": [
+    [
+     "layout/Parts/Common/AccountGuideTv/AccountGuideTv.arc",
+     "timg/GuiAccountGuideTv^o.bflim"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "{T}",
+     "file": "content/arclayout/layout.sgarc.cmp",
+     "source": [
+      "layout/Parts/Common/AccountGuideTv/AccountGuideTv.arc",
+      "timg/GuiAccountGuideTv^o.bflim"
+     ],
+     "diffs": {
+      "f5b457a663e5d2728923dc0676422dc3c1c435cd": "diff/mii-studio/GuiAccountGuideTv.f5b457a6.xor.z"
+     }
+    }
+   ],
+   "how": "어떻게 Mii를 만드시겠습니까? / 파츠를 골라 만들기 / 사진으로 만들기 / 닌텐도 3DS와 통신 / QR 코드 읽기 / 뒤로"
+  },
+  {
+   "id": "GuiFirstMakeMiiGuideTv",
+   "master": "mii-studio/GuiFirstMakeMiiGuideTv.png",
+   "master_sha1": "4ce146c5d3e4ca0c6465c0dba52ff19fbe00a9c2",
+   "size": [
+    650,
+    366
+   ],
+   "file": "content/arclayout/layout.sgarc.cmp",
+   "targets": [
+    [
+     "layout/Parts/Common/FirstMakeMiiGuideTv/FirstMakeMiiGuideTv.arc",
+     "timg/GuiFirstMakeMiiGuideTv^o.bflim"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "{T}",
+     "file": "content/arclayout/layout.sgarc.cmp",
+     "source": [
+      "layout/Parts/Common/FirstMakeMiiGuideTv/FirstMakeMiiGuideTv.arc",
+      "timg/GuiFirstMakeMiiGuideTv^o.bflim"
+     ],
+     "diffs": {
+      "e228882ad4eefff2c30a6f5f64f2d2656a556db6": "diff/mii-studio/GuiFirstMakeMiiGuideTv.e228882a.xor.z"
+     }
+    }
+   ],
+   "how": "어떻게 Mii를 만드시겠습니까? / 파츠를 골라 만들기 / 사진으로 만들기 / 뒤로"
+  },
+  {
+   "id": "GuiMakeMiiGuideTv",
+   "master": "mii-studio/GuiMakeMiiGuideTv.png",
+   "master_sha1": "c24f92aae2df7e32756c69b50459350443517414",
+   "size": [
+    650,
+    366
+   ],
+   "file": "content/arclayout/layout.sgarc.cmp",
+   "targets": [
+    [
+     "layout/Parts/Common/MakeMiiGuideTv/MakeMiiGuideTv.arc",
+     "timg/GuiMakeMiiGuideTv^o.bflim"
+    ],
+    [
+     "layout/Parts/Common/SendGiveGuideTv/SendGiveGuideTv.arc",
+     "timg/GuiMakeMiiGuideTv^o.bflim"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "{T}",
+     "file": "content/arclayout/layout.sgarc.cmp",
+     "source": [
+      "layout/Parts/Common/MakeMiiGuideTv/MakeMiiGuideTv.arc",
+      "timg/GuiMakeMiiGuideTv^o.bflim"
+     ],
+     "diffs": {
+      "e3e08ff0377fbe66ddcb767ea2c1ed9e95f67949": "diff/mii-studio/GuiMakeMiiGuideTv.e3e08ff0.xor.z"
+     }
+    }
+   ],
+   "how": "Mii 만들기 / 어떻게 만드시겠습니까? / 파츠를 골라 만들기 / 사진으로 만들기 / 뒤로"
+  },
+  {
+   "id": "GuiQrJpgGuideTv",
+   "master": "mii-studio/GuiQrJpgGuideTv.png",
+   "master_sha1": "d0707f56ff3a7b8969aed7cf3c2de94ea75f7d89",
+   "size": [
+    650,
+    366
+   ],
+   "file": "content/arclayout/layout.sgarc.cmp",
+   "targets": [
+    [
+     "layout/Parts/Common/QrJpgGuideTv/QrJpgGuideTv.arc",
+     "timg/GuiQrJpgGuideTv^o.bflim"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "{T}",
+     "file": "content/arclayout/layout.sgarc.cmp",
+     "source": [
+      "layout/Parts/Common/QrJpgGuideTv/QrJpgGuideTv.arc",
+      "timg/GuiQrJpgGuideTv^o.bflim"
+     ],
+     "diffs": {
+      "ae75973e16effaf247971c99d664e81309de3295": "diff/mii-studio/GuiQrJpgGuideTv.ae75973e.xor.z"
+     }
+    }
+   ],
+   "how": "QR 코드・이미지 / 무엇을 하시겠습니까? / QR 코드 읽기 / QR 코드 만들기 / Mii를 이미지로 / 뒤로"
+  },
+  {
+   "id": "GuiTopGuideTv",
+   "master": "mii-studio/GuiTopGuideTv.png",
+   "master_sha1": "3eae59ba6eaa6d5090e4f1f124c638f1dbbe8f8b",
+   "size": [
+    650,
+    366
+   ],
+   "file": "content/arclayout/layout.sgarc.cmp",
+   "targets": [
+    [
+     "layout/Parts/Common/TopGuideTv/TopGuideTv.arc",
+     "timg/GuiTopGuideTv^o.bflim"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "{T}",
+     "file": "content/arclayout/layout.sgarc.cmp",
+     "source": [
+      "layout/Parts/Common/TopGuideTv/TopGuideTv.arc",
+      "timg/GuiTopGuideTv^o.bflim"
+     ],
+     "diffs": {
+      "8dd32488abbb9a77393a61ebe074fd8d88d3e54c": "diff/mii-studio/GuiTopGuideTv.8dd32488.xor.z"
+     }
+    }
+   ],
+   "how": "Mii 만들기 / Mii 선택 / 닌텐도 3DS와 통신 / QR 코드・이미지 / 종료"
+  },
+  {
+   "id": "GuideDrcBtm_01",
+   "master": "mii-studio/GuideDrcBtm_01.png",
+   "master_sha1": "a8a4a5935e5e52faab2e8907c45b5744c17a7ab1",
+   "size": [
+    320,
+    240
+   ],
+   "file": "content/arclayout/layout.sgarc.cmp",
+   "targets": [
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_EUR_DU/SendGiveDrcGuide_EUR_DU.arc",
+     "timg/GuideDrcBtm_EUR_DU_01^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_EUR_EN/SendGiveDrcGuide_EUR_EN.arc",
+     "timg/GuideDrcBtm_EUR_EN_01^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_EUR_FR/SendGiveDrcGuide_EUR_FR.arc",
+     "timg/GuideDrcBtm_EUR_FR_01^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_EUR_GE/SendGiveDrcGuide_EUR_GE.arc",
+     "timg/GuideDrcBtm_EUR_GE_01^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_EUR_IT/SendGiveDrcGuide_EUR_IT.arc",
+     "timg/GuideDrcBtm_EUR_IT_01^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_EUR_PO/SendGiveDrcGuide_EUR_PO.arc",
+     "timg/GuideDrcBtm_EUR_PO_01^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_EUR_RU/SendGiveDrcGuide_EUR_RU.arc",
+     "timg/GuideDrcBtm_EUR_RU_01^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_EUR_SP/SendGiveDrcGuide_EUR_SP.arc",
+     "timg/GuideDrcBtm_EUR_SP_01^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_JPN_JP/SendGiveDrcGuide_JPN_JP.arc",
+     "timg/GuideDrcBtm_JPN_JP_01^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_USA_EN/SendGiveDrcGuide_USA_EN.arc",
+     "timg/GuideDrcBtm_USA_EN_01^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_USA_FR/SendGiveDrcGuide_USA_FR.arc",
+     "timg/GuideDrcBtm_USA_FR_01^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_USA_PO/SendGiveDrcGuide_USA_PO.arc",
+     "timg/GuideDrcBtm_USA_PO_01^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_USA_SP/SendGiveDrcGuide_USA_SP.arc",
+     "timg/GuideDrcBtm_USA_SP_01^o.bflim"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "{T}",
+     "file": "content/arclayout/layout.sgarc.cmp",
+     "source": [
+      "layout/Parts/SendGive/SendGiveDrcGuide_JPN_JP/SendGiveDrcGuide_JPN_JP.arc",
+      "timg/GuideDrcBtm_JPN_JP_01^q.bflim"
+     ],
+     "diffs": {
+      "1abfe022da1366ec1d1489003422d4953b374eec": "diff/mii-studio/GuideDrcBtm_01.1abfe022.xor.z"
+     }
+    }
+   ],
+   "how": "3DS 아래 화면: 한국판 3DS HOME 메뉴 실제 화면(Miiverse 아이콘 있음): 'Mii 스튜디오 / Nintendo', 설명서, 시작"
+  },
+  {
+   "id": "GuideDrcBtm_02",
+   "master": "mii-studio/GuideDrcBtm_02.png",
+   "master_sha1": "0df97ea2350fa79d2984bf9da2c7b093e61a0041",
+   "size": [
+    320,
+    240
+   ],
+   "file": "content/arclayout/layout.sgarc.cmp",
+   "targets": [
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_EUR_DU/SendGiveDrcGuide_EUR_DU.arc",
+     "timg/GuideDrcBtm_EUR_DU_02^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_EUR_EN/SendGiveDrcGuide_EUR_EN.arc",
+     "timg/GuideDrcBtm_EUR_EN_02^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_EUR_FR/SendGiveDrcGuide_EUR_FR.arc",
+     "timg/GuideDrcBtm_EUR_FR_02^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_EUR_GE/SendGiveDrcGuide_EUR_GE.arc",
+     "timg/GuideDrcBtm_EUR_GE_02^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_EUR_IT/SendGiveDrcGuide_EUR_IT.arc",
+     "timg/GuideDrcBtm_EUR_IT_02^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_EUR_PO/SendGiveDrcGuide_EUR_PO.arc",
+     "timg/GuideDrcBtm_EUR_PO_02^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_EUR_RU/SendGiveDrcGuide_EUR_RU.arc",
+     "timg/GuideDrcBtm_EUR_RU_02^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_EUR_SP/SendGiveDrcGuide_EUR_SP.arc",
+     "timg/GuideDrcBtm_EUR_SP_02^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_JPN_JP/SendGiveDrcGuide_JPN_JP.arc",
+     "timg/GuideDrcBtm_JPN_JP_02^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_USA_EN/SendGiveDrcGuide_USA_EN.arc",
+     "timg/GuideDrcBtm_USA_EN_02^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_USA_FR/SendGiveDrcGuide_USA_FR.arc",
+     "timg/GuideDrcBtm_USA_FR_02^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_USA_PO/SendGiveDrcGuide_USA_PO.arc",
+     "timg/GuideDrcBtm_USA_PO_02^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_USA_SP/SendGiveDrcGuide_USA_SP.arc",
+     "timg/GuideDrcBtm_USA_SP_02^o.bflim"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "{T}",
+     "file": "content/arclayout/layout.sgarc.cmp",
+     "source": [
+      "layout/Parts/SendGive/SendGiveDrcGuide_JPN_JP/SendGiveDrcGuide_JPN_JP.arc",
+      "timg/GuideDrcBtm_JPN_JP_02^q.bflim"
+     ],
+     "diffs": {
+      "8eb78819b722730cf7950eb2739ed7c901941618": "diff/mii-studio/GuideDrcBtm_02.8eb78819.xor.z"
+     }
+    }
+   ],
+   "how": "3DS 아래 화면: 한국판 Mii 스튜디오 실제 첫 화면: 선택하기 / 새로 만들기 / 보내기/받기 / QR Code/이미지 파일, '⌂을 누르면 HOME 메뉴로 돌아갑니다'"
+  },
+  {
+   "id": "GuideDrcBtm_03",
+   "master": "mii-studio/GuideDrcBtm_03.png",
+   "master_sha1": "6a96776af15fea049dd46ff3191ce6e469734ed3",
+   "size": [
+    320,
+    240
+   ],
+   "file": "content/arclayout/layout.sgarc.cmp",
+   "targets": [
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_EUR_DU/SendGiveDrcGuide_EUR_DU.arc",
+     "timg/GuideDrcBtm_EUR_DU_03^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_EUR_EN/SendGiveDrcGuide_EUR_EN.arc",
+     "timg/GuideDrcBtm_EUR_EN_03^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_EUR_FR/SendGiveDrcGuide_EUR_FR.arc",
+     "timg/GuideDrcBtm_EUR_FR_03^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_EUR_GE/SendGiveDrcGuide_EUR_GE.arc",
+     "timg/GuideDrcBtm_EUR_GE_03^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_EUR_IT/SendGiveDrcGuide_EUR_IT.arc",
+     "timg/GuideDrcBtm_EUR_IT_03^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_EUR_PO/SendGiveDrcGuide_EUR_PO.arc",
+     "timg/GuideDrcBtm_EUR_PO_03^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_EUR_RU/SendGiveDrcGuide_EUR_RU.arc",
+     "timg/GuideDrcBtm_EUR_RU_03^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_EUR_SP/SendGiveDrcGuide_EUR_SP.arc",
+     "timg/GuideDrcBtm_EUR_SP_03^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_JPN_JP/SendGiveDrcGuide_JPN_JP.arc",
+     "timg/GuideDrcBtm_JPN_JP_03^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_USA_EN/SendGiveDrcGuide_USA_EN.arc",
+     "timg/GuideDrcBtm_USA_EN_03^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_USA_FR/SendGiveDrcGuide_USA_FR.arc",
+     "timg/GuideDrcBtm_USA_FR_03^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_USA_PO/SendGiveDrcGuide_USA_PO.arc",
+     "timg/GuideDrcBtm_USA_PO_03^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_USA_SP/SendGiveDrcGuide_USA_SP.arc",
+     "timg/GuideDrcBtm_USA_SP_03^o.bflim"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "{T}",
+     "file": "content/arclayout/layout.sgarc.cmp",
+     "source": [
+      "layout/Parts/SendGive/SendGiveDrcGuide_JPN_JP/SendGiveDrcGuide_JPN_JP.arc",
+      "timg/GuideDrcBtm_JPN_JP_03^o.bflim"
+     ],
+     "diffs": {
+      "35aca93aae0757ea4eb6f9653367470500a092cc": "diff/mii-studio/GuideDrcBtm_03.35aca93a.xor.z"
+     }
+    }
+   ],
+   "how": "3DS 아래 화면: 한국판 실제 화면: 통신할 대상을 선택해 주세요. / Mii 스튜디오 / Mii 채널 (Wii) / 뒤로 (한국판에는 이 두 항목뿐)"
+  },
+  {
+   "id": "GuideDrcBtm_04",
+   "master": "mii-studio/GuideDrcBtm_04.png",
+   "master_sha1": "56474470c249e5c33eb599ae6efd81901e6f01af",
+   "size": [
+    320,
+    240
+   ],
+   "file": "content/arclayout/layout.sgarc.cmp",
+   "targets": [
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_EUR_DU/SendGiveDrcGuide_EUR_DU.arc",
+     "timg/GuideDrcBtm_EUR_DU_04^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_EUR_EN/SendGiveDrcGuide_EUR_EN.arc",
+     "timg/GuideDrcBtm_EUR_EN_04^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_EUR_FR/SendGiveDrcGuide_EUR_FR.arc",
+     "timg/GuideDrcBtm_EUR_FR_04^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_EUR_GE/SendGiveDrcGuide_EUR_GE.arc",
+     "timg/GuideDrcBtm_EUR_GE_04^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_EUR_IT/SendGiveDrcGuide_EUR_IT.arc",
+     "timg/GuideDrcBtm_EUR_IT_04^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_EUR_PO/SendGiveDrcGuide_EUR_PO.arc",
+     "timg/GuideDrcBtm_EUR_PO_04^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_EUR_RU/SendGiveDrcGuide_EUR_RU.arc",
+     "timg/GuideDrcBtm_EUR_RU_04^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_EUR_SP/SendGiveDrcGuide_EUR_SP.arc",
+     "timg/GuideDrcBtm_EUR_SP_04^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_JPN_JP/SendGiveDrcGuide_JPN_JP.arc",
+     "timg/GuideDrcBtm_JPN_JP_04^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_USA_EN/SendGiveDrcGuide_USA_EN.arc",
+     "timg/GuideDrcBtm_USA_EN_04^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_USA_FR/SendGiveDrcGuide_USA_FR.arc",
+     "timg/GuideDrcBtm_USA_FR_04^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_USA_PO/SendGiveDrcGuide_USA_PO.arc",
+     "timg/GuideDrcBtm_USA_PO_04^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_USA_SP/SendGiveDrcGuide_USA_SP.arc",
+     "timg/GuideDrcBtm_USA_SP_04^o.bflim"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "{T}",
+     "file": "content/arclayout/layout.sgarc.cmp",
+     "source": [
+      "layout/Parts/SendGive/SendGiveDrcGuide_JPN_JP/SendGiveDrcGuide_JPN_JP.arc",
+      "timg/GuideDrcBtm_JPN_JP_04^o.bflim"
+     ],
+     "diffs": {
+      "65f9d2bd95e1260202e4d66be7cc8ad6dc1a03e1": "diff/mii-studio/GuideDrcBtm_04.65f9d2bd.xor.z"
+     }
+    }
+   ],
+   "how": "3DS 아래 화면: 한국판 실제 화면: 통신 방법을 선택해 주세요. / 상대를 모집하기 / 모집 중인 상대를 찾기 / 뒤로"
+  },
+  {
+   "id": "GuideDrcBtm_05",
+   "master": "mii-studio/GuideDrcBtm_05.png",
+   "master_sha1": "6c5e0edb9015c2ae72508bca253c78a4a7db7e91",
+   "size": [
+    320,
+    240
+   ],
+   "file": "content/arclayout/layout.sgarc.cmp",
+   "targets": [
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_EUR_DU/SendGiveDrcGuide_EUR_DU.arc",
+     "timg/GuideDrcBtm_EUR_DU_05^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_EUR_EN/SendGiveDrcGuide_EUR_EN.arc",
+     "timg/GuideDrcBtm_EUR_EN_05^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_EUR_FR/SendGiveDrcGuide_EUR_FR.arc",
+     "timg/GuideDrcBtm_EUR_FR_05^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_EUR_GE/SendGiveDrcGuide_EUR_GE.arc",
+     "timg/GuideDrcBtm_EUR_GE_05^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_EUR_IT/SendGiveDrcGuide_EUR_IT.arc",
+     "timg/GuideDrcBtm_EUR_IT_05^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_EUR_PO/SendGiveDrcGuide_EUR_PO.arc",
+     "timg/GuideDrcBtm_EUR_PO_05^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_EUR_RU/SendGiveDrcGuide_EUR_RU.arc",
+     "timg/GuideDrcBtm_EUR_RU_05^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_EUR_SP/SendGiveDrcGuide_EUR_SP.arc",
+     "timg/GuideDrcBtm_EUR_SP_05^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_JPN_JP/SendGiveDrcGuide_JPN_JP.arc",
+     "timg/GuideDrcBtm_JPN_JP_05^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_USA_EN/SendGiveDrcGuide_USA_EN.arc",
+     "timg/GuideDrcBtm_USA_EN_05^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_USA_FR/SendGiveDrcGuide_USA_FR.arc",
+     "timg/GuideDrcBtm_USA_FR_05^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_USA_PO/SendGiveDrcGuide_USA_PO.arc",
+     "timg/GuideDrcBtm_USA_PO_05^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_USA_SP/SendGiveDrcGuide_USA_SP.arc",
+     "timg/GuideDrcBtm_USA_SP_05^o.bflim"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "{T}",
+     "file": "content/arclayout/layout.sgarc.cmp",
+     "source": [
+      "layout/Parts/SendGive/SendGiveDrcGuide_JPN_JP/SendGiveDrcGuide_JPN_JP.arc",
+      "timg/GuideDrcBtm_JPN_JP_05^o.bflim"
+     ],
+     "diffs": {
+      "6550fe1db861a0d3c477d616201b2a5ea6d13d44": "diff/mii-studio/GuideDrcBtm_05.6550fe1d.xor.z"
+     }
+    }
+   ],
+   "how": "3DS 아래 화면: 한국판 실제 화면: 상대를 찾고 있습니다. / 그만두기"
+  },
+  {
+   "id": "GuideDrcBtm_06",
+   "master": "mii-studio/GuideDrcBtm_06.png",
+   "master_sha1": "3083aa2904dbf5b1ccfcf029b176318423c2279c",
+   "size": [
+    320,
+    240
+   ],
+   "file": "content/arclayout/layout.sgarc.cmp",
+   "targets": [
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_EUR_DU/SendGiveDrcGuide_EUR_DU.arc",
+     "timg/GuideDrcBtm_EUR_DU_06^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_EUR_EN/SendGiveDrcGuide_EUR_EN.arc",
+     "timg/GuideDrcBtm_EUR_EN_06^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_EUR_FR/SendGiveDrcGuide_EUR_FR.arc",
+     "timg/GuideDrcBtm_EUR_FR_06^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_EUR_GE/SendGiveDrcGuide_EUR_GE.arc",
+     "timg/GuideDrcBtm_EUR_GE_06^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_EUR_IT/SendGiveDrcGuide_EUR_IT.arc",
+     "timg/GuideDrcBtm_EUR_IT_06^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_EUR_PO/SendGiveDrcGuide_EUR_PO.arc",
+     "timg/GuideDrcBtm_EUR_PO_06^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_EUR_RU/SendGiveDrcGuide_EUR_RU.arc",
+     "timg/GuideDrcBtm_EUR_RU_06^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_EUR_SP/SendGiveDrcGuide_EUR_SP.arc",
+     "timg/GuideDrcBtm_EUR_SP_06^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_JPN_JP/SendGiveDrcGuide_JPN_JP.arc",
+     "timg/GuideDrcBtm_JPN_JP_06^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_USA_EN/SendGiveDrcGuide_USA_EN.arc",
+     "timg/GuideDrcBtm_USA_EN_06^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_USA_FR/SendGiveDrcGuide_USA_FR.arc",
+     "timg/GuideDrcBtm_USA_FR_06^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_USA_PO/SendGiveDrcGuide_USA_PO.arc",
+     "timg/GuideDrcBtm_USA_PO_06^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuide_USA_SP/SendGiveDrcGuide_USA_SP.arc",
+     "timg/GuideDrcBtm_USA_SP_06^o.bflim"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "{T}",
+     "file": "content/arclayout/layout.sgarc.cmp",
+     "source": [
+      "layout/Parts/SendGive/SendGiveDrcGuide_JPN_JP/SendGiveDrcGuide_JPN_JP.arc",
+      "timg/GuideDrcBtm_JPN_JP_06^o.bflim"
+     ],
+     "diffs": {
+      "3fe609d39162a0da541b3e0eaa34ed7ad1001a3d": "diff/mii-studio/GuideDrcBtm_06.3fe609d3.xor.z"
+     }
+    }
+   ],
+   "how": "3DS 아래 화면: 한국판 문구·글꼴: 상대를 발견했습니다. 접속할 상대를 선택해 주세요. / 그만두기. 'Wii U' 단추와 빈 칸은 원본 그림"
+  },
+  {
+   "id": "GuideDrcBtm_07",
+   "master": "mii-studio/GuideDrcBtm_07.png",
+   "master_sha1": "98e806e43527e26aa5f4726767fa9746d8e9a6c7",
+   "size": [
+    320,
+    240
+   ],
+   "file": "content/arclayout/layout.sgarc.cmp",
+   "targets": [
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuideLast_EUR_DU/SendGiveDrcGuideLast_EUR_DU.arc",
+     "timg/GuideDrcBtm_EUR_DU_07^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuideLast_EUR_EN/SendGiveDrcGuideLast_EUR_EN.arc",
+     "timg/GuideDrcBtm_EUR_EN_07^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuideLast_EUR_FR/SendGiveDrcGuideLast_EUR_FR.arc",
+     "timg/GuideDrcBtm_EUR_FR_07^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuideLast_EUR_GE/SendGiveDrcGuideLast_EUR_GE.arc",
+     "timg/GuideDrcBtm_EUR_GE_07^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuideLast_EUR_IT/SendGiveDrcGuideLast_EUR_IT.arc",
+     "timg/GuideDrcBtm_EUR_IT_07^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuideLast_EUR_PO/SendGiveDrcGuideLast_EUR_PO.arc",
+     "timg/GuideDrcBtm_EUR_PO_07^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuideLast_EUR_RU/SendGiveDrcGuideLast_EUR_RU.arc",
+     "timg/GuideDrcBtm_EUR_RU_07^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuideLast_EUR_SP/SendGiveDrcGuideLast_EUR_SP.arc",
+     "timg/GuideDrcBtm_EUR_SP_07^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuideLast_JPN_JP/SendGiveDrcGuideLast_JPN_JP.arc",
+     "timg/GuideDrcBtm_JPN_JP_07^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuideLast_USA_EN/SendGiveDrcGuideLast_USA_EN.arc",
+     "timg/GuideDrcBtm_USA_EN_07^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuideLast_USA_FR/SendGiveDrcGuideLast_USA_FR.arc",
+     "timg/GuideDrcBtm_USA_FR_07^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuideLast_USA_PO/SendGiveDrcGuideLast_USA_PO.arc",
+     "timg/GuideDrcBtm_USA_PO_07^o.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveDrcGuideLast_USA_SP/SendGiveDrcGuideLast_USA_SP.arc",
+     "timg/GuideDrcBtm_USA_SP_07^o.bflim"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "{T}",
+     "file": "content/arclayout/layout.sgarc.cmp",
+     "source": [
+      "layout/Parts/SendGive/SendGiveDrcGuideLast_JPN_JP/SendGiveDrcGuideLast_JPN_JP.arc",
+      "timg/GuideDrcBtm_JPN_JP_07^o.bflim"
+     ],
+     "diffs": {
+      "0415651148a581d6ed9666e2a71662ee48f46dd1": "diff/mii-studio/GuideDrcBtm_07.04156511.xor.z"
+     }
+    }
+   ],
+   "how": "3DS 아래 화면: 보낼 Mii 선택: 그만두기 / 보내기 단추와 이름표 '유나'는 한국판 화면, 예시 Mii 얼굴은 원본 그림"
+  },
+  {
+   "id": "GuideTv_01",
+   "master": "mii-studio/GuideTv_01.png",
+   "master_sha1": "49d4b52daf382a96e50eecce3208e8e39d954fdd",
+   "size": [
+    422,
+    584
+   ],
+   "file": "content/arclayout/layout.sgarc.cmp",
+   "targets": [
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_EUR_DU/SendGiveTvGuide_EUR_DU.arc",
+     "timg/GuideTv_EUR_DU_01^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_EUR_EN/SendGiveTvGuide_EUR_EN.arc",
+     "timg/GuideTv_EUR_EN_01^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_EUR_FR/SendGiveTvGuide_EUR_FR.arc",
+     "timg/GuideTv_EUR_FR_01^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_EUR_GE/SendGiveTvGuide_EUR_GE.arc",
+     "timg/GuideTv_EUR_GE_01^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_EUR_IT/SendGiveTvGuide_EUR_IT.arc",
+     "timg/GuideTv_EUR_IT_01^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_EUR_PO/SendGiveTvGuide_EUR_PO.arc",
+     "timg/GuideTv_EUR_PO_01^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_EUR_RU/SendGiveTvGuide_EUR_RU.arc",
+     "timg/GuideTv_EUR_RU_01^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_EUR_SP/SendGiveTvGuide_EUR_SP.arc",
+     "timg/GuideTv_EUR_SP_01^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_JPN_JP/SendGiveTvGuide_JPN_JP.arc",
+     "timg/GuideTv_JPN_JP_01^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_USA_EN/SendGiveTvGuide_USA_EN.arc",
+     "timg/GuideTv_USA_EN_01^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_USA_FR/SendGiveTvGuide_USA_FR.arc",
+     "timg/GuideTv_USA_FR_01^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_USA_PO/SendGiveTvGuide_USA_PO.arc",
+     "timg/GuideTv_USA_PO_01^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_USA_SP/SendGiveTvGuide_USA_SP.arc",
+     "timg/GuideTv_USA_SP_01^q.bflim"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "{T}",
+     "file": "content/arclayout/layout.sgarc.cmp",
+     "source": [
+      "layout/Parts/SendGive/SendGiveTvGuide_JPN_JP/SendGiveTvGuide_JPN_JP.arc",
+      "timg/GuideTv_JPN_JP_01^q.bflim"
+     ],
+     "diffs": {
+      "e367cb94abbb86c7453ee29427516a621ac0d309": "diff/mii-studio/GuideTv_01.e367cb94.xor.z"
+     }
+    }
+   ],
+   "how": "3DS 위+아래 화면(아래 화면은 같은 번호 GuideDrcBtm 마스터를 축소해 넣음): 한국판 3DS HOME 메뉴 실제 화면(Miiverse 아이콘 있음): 'Mii 스튜디오 / Nintendo', 설명서, 시작 — 위 화면: 한국판 HOME 메뉴의 Mii 스튜디오 배너(배터리 그림만 원본)"
+  },
+  {
+   "id": "GuideTv_02",
+   "master": "mii-studio/GuideTv_02.png",
+   "master_sha1": "946ef84f84fe71af8ebdb017f1a522bc79aa9bf1",
+   "size": [
+    422,
+    584
+   ],
+   "file": "content/arclayout/layout.sgarc.cmp",
+   "targets": [
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_EUR_DU/SendGiveTvGuide_EUR_DU.arc",
+     "timg/GuideTv_EUR_DU_02^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_EUR_EN/SendGiveTvGuide_EUR_EN.arc",
+     "timg/GuideTv_EUR_EN_02^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_EUR_FR/SendGiveTvGuide_EUR_FR.arc",
+     "timg/GuideTv_EUR_FR_02^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_EUR_GE/SendGiveTvGuide_EUR_GE.arc",
+     "timg/GuideTv_EUR_GE_02^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_EUR_IT/SendGiveTvGuide_EUR_IT.arc",
+     "timg/GuideTv_EUR_IT_02^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_EUR_PO/SendGiveTvGuide_EUR_PO.arc",
+     "timg/GuideTv_EUR_PO_02^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_EUR_RU/SendGiveTvGuide_EUR_RU.arc",
+     "timg/GuideTv_EUR_RU_02^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_EUR_SP/SendGiveTvGuide_EUR_SP.arc",
+     "timg/GuideTv_EUR_SP_02^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_JPN_JP/SendGiveTvGuide_JPN_JP.arc",
+     "timg/GuideTv_JPN_JP_02^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_USA_EN/SendGiveTvGuide_USA_EN.arc",
+     "timg/GuideTv_USA_EN_02^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_USA_FR/SendGiveTvGuide_USA_FR.arc",
+     "timg/GuideTv_USA_FR_02^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_USA_PO/SendGiveTvGuide_USA_PO.arc",
+     "timg/GuideTv_USA_PO_02^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_USA_SP/SendGiveTvGuide_USA_SP.arc",
+     "timg/GuideTv_USA_SP_02^q.bflim"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "{T}",
+     "file": "content/arclayout/layout.sgarc.cmp",
+     "source": [
+      "layout/Parts/SendGive/SendGiveTvGuide_JPN_JP/SendGiveTvGuide_JPN_JP.arc",
+      "timg/GuideTv_JPN_JP_02^q.bflim"
+     ],
+     "diffs": {
+      "5ded4352395e4c0b30056cfea9d645f3bdb6d1da": "diff/mii-studio/GuideTv_02.5ded4352.xor.z"
+     }
+    }
+   ],
+   "how": "3DS 위+아래 화면(아래 화면은 같은 번호 GuideDrcBtm 마스터를 축소해 넣음): 한국판 Mii 스튜디오 실제 첫 화면: 선택하기 / 새로 만들기 / 보내기/받기 / QR Code/이미지 파일, '⌂을 누르면 HOME 메뉴로 돌아갑니다' — 위 화면: 한국판 화면의 '줌 인', 예시 Mii는 원본 그림"
+  },
+  {
+   "id": "GuideTv_03",
+   "master": "mii-studio/GuideTv_03.png",
+   "master_sha1": "9f23a5b2bf3891e64bab1c02f6f5d01b400d6165",
+   "size": [
+    422,
+    584
+   ],
+   "file": "content/arclayout/layout.sgarc.cmp",
+   "targets": [
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_EUR_DU/SendGiveTvGuide_EUR_DU.arc",
+     "timg/GuideTv_EUR_DU_03^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_EUR_EN/SendGiveTvGuide_EUR_EN.arc",
+     "timg/GuideTv_EUR_EN_03^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_EUR_FR/SendGiveTvGuide_EUR_FR.arc",
+     "timg/GuideTv_EUR_FR_03^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_EUR_GE/SendGiveTvGuide_EUR_GE.arc",
+     "timg/GuideTv_EUR_GE_03^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_EUR_IT/SendGiveTvGuide_EUR_IT.arc",
+     "timg/GuideTv_EUR_IT_03^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_EUR_PO/SendGiveTvGuide_EUR_PO.arc",
+     "timg/GuideTv_EUR_PO_03^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_EUR_RU/SendGiveTvGuide_EUR_RU.arc",
+     "timg/GuideTv_EUR_RU_03^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_EUR_SP/SendGiveTvGuide_EUR_SP.arc",
+     "timg/GuideTv_EUR_SP_03^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_JPN_JP/SendGiveTvGuide_JPN_JP.arc",
+     "timg/GuideTv_JPN_JP_03^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_USA_EN/SendGiveTvGuide_USA_EN.arc",
+     "timg/GuideTv_USA_EN_03^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_USA_FR/SendGiveTvGuide_USA_FR.arc",
+     "timg/GuideTv_USA_FR_03^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_USA_PO/SendGiveTvGuide_USA_PO.arc",
+     "timg/GuideTv_USA_PO_03^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_USA_SP/SendGiveTvGuide_USA_SP.arc",
+     "timg/GuideTv_USA_SP_03^q.bflim"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "{T}",
+     "file": "content/arclayout/layout.sgarc.cmp",
+     "source": [
+      "layout/Parts/SendGive/SendGiveTvGuide_JPN_JP/SendGiveTvGuide_JPN_JP.arc",
+      "timg/GuideTv_JPN_JP_03^q.bflim"
+     ],
+     "diffs": {
+      "1d49059dc23191797246c275f4fc002c99af4a3c": "diff/mii-studio/GuideTv_03.1d49059d.xor.z"
+     }
+    }
+   ],
+   "how": "3DS 위+아래 화면(아래 화면은 같은 번호 GuideDrcBtm 마스터를 축소해 넣음): 한국판 실제 화면: 통신할 대상을 선택해 주세요. / Mii 스튜디오 / Mii 채널 (Wii) / 뒤로 (한국판에는 이 두 항목뿐)"
+  },
+  {
+   "id": "GuideTv_04",
+   "master": "mii-studio/GuideTv_04.png",
+   "master_sha1": "7256d2eb2dc5fcaf009b8a7629d82fcb0d4c8d34",
+   "size": [
+    422,
+    584
+   ],
+   "file": "content/arclayout/layout.sgarc.cmp",
+   "targets": [
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_EUR_DU/SendGiveTvGuide_EUR_DU.arc",
+     "timg/GuideTv_EUR_DU_04^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_EUR_EN/SendGiveTvGuide_EUR_EN.arc",
+     "timg/GuideTv_EUR_EN_04^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_EUR_FR/SendGiveTvGuide_EUR_FR.arc",
+     "timg/GuideTv_EUR_FR_04^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_EUR_GE/SendGiveTvGuide_EUR_GE.arc",
+     "timg/GuideTv_EUR_GE_04^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_EUR_IT/SendGiveTvGuide_EUR_IT.arc",
+     "timg/GuideTv_EUR_IT_04^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_EUR_PO/SendGiveTvGuide_EUR_PO.arc",
+     "timg/GuideTv_EUR_PO_04^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_EUR_RU/SendGiveTvGuide_EUR_RU.arc",
+     "timg/GuideTv_EUR_RU_04^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_EUR_SP/SendGiveTvGuide_EUR_SP.arc",
+     "timg/GuideTv_EUR_SP_04^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_JPN_JP/SendGiveTvGuide_JPN_JP.arc",
+     "timg/GuideTv_JPN_JP_04^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_USA_EN/SendGiveTvGuide_USA_EN.arc",
+     "timg/GuideTv_USA_EN_04^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_USA_FR/SendGiveTvGuide_USA_FR.arc",
+     "timg/GuideTv_USA_FR_04^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_USA_PO/SendGiveTvGuide_USA_PO.arc",
+     "timg/GuideTv_USA_PO_04^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_USA_SP/SendGiveTvGuide_USA_SP.arc",
+     "timg/GuideTv_USA_SP_04^q.bflim"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "{T}",
+     "file": "content/arclayout/layout.sgarc.cmp",
+     "source": [
+      "layout/Parts/SendGive/SendGiveTvGuide_JPN_JP/SendGiveTvGuide_JPN_JP.arc",
+      "timg/GuideTv_JPN_JP_04^q.bflim"
+     ],
+     "diffs": {
+      "49cf4df73ecc4ed16dc05beba3dd1b6d4785afc9": "diff/mii-studio/GuideTv_04.49cf4df7.xor.z"
+     }
+    }
+   ],
+   "how": "3DS 위+아래 화면(아래 화면은 같은 번호 GuideDrcBtm 마스터를 축소해 넣음): 한국판 실제 화면: 통신 방법을 선택해 주세요. / 상대를 모집하기 / 모집 중인 상대를 찾기 / 뒤로"
+  },
+  {
+   "id": "GuideTv_05",
+   "master": "mii-studio/GuideTv_05.png",
+   "master_sha1": "2e59accc1c99430fa0f83e54ab202f8268387112",
+   "size": [
+    422,
+    584
+   ],
+   "file": "content/arclayout/layout.sgarc.cmp",
+   "targets": [
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_EUR_DU/SendGiveTvGuide_EUR_DU.arc",
+     "timg/GuideTv_EUR_DU_05^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_EUR_EN/SendGiveTvGuide_EUR_EN.arc",
+     "timg/GuideTv_EUR_EN_05^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_EUR_FR/SendGiveTvGuide_EUR_FR.arc",
+     "timg/GuideTv_EUR_FR_05^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_EUR_GE/SendGiveTvGuide_EUR_GE.arc",
+     "timg/GuideTv_EUR_GE_05^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_EUR_IT/SendGiveTvGuide_EUR_IT.arc",
+     "timg/GuideTv_EUR_IT_05^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_EUR_PO/SendGiveTvGuide_EUR_PO.arc",
+     "timg/GuideTv_EUR_PO_05^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_EUR_RU/SendGiveTvGuide_EUR_RU.arc",
+     "timg/GuideTv_EUR_RU_05^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_EUR_SP/SendGiveTvGuide_EUR_SP.arc",
+     "timg/GuideTv_EUR_SP_05^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_JPN_JP/SendGiveTvGuide_JPN_JP.arc",
+     "timg/GuideTv_JPN_JP_05^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_USA_EN/SendGiveTvGuide_USA_EN.arc",
+     "timg/GuideTv_USA_EN_05^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_USA_FR/SendGiveTvGuide_USA_FR.arc",
+     "timg/GuideTv_USA_FR_05^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_USA_PO/SendGiveTvGuide_USA_PO.arc",
+     "timg/GuideTv_USA_PO_05^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_USA_SP/SendGiveTvGuide_USA_SP.arc",
+     "timg/GuideTv_USA_SP_05^q.bflim"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "{T}",
+     "file": "content/arclayout/layout.sgarc.cmp",
+     "source": [
+      "layout/Parts/SendGive/SendGiveTvGuide_JPN_JP/SendGiveTvGuide_JPN_JP.arc",
+      "timg/GuideTv_JPN_JP_05^q.bflim"
+     ],
+     "diffs": {
+      "c56bd1b3f640cacab794d2f462745a59de19211f": "diff/mii-studio/GuideTv_05.c56bd1b3.xor.z"
+     }
+    }
+   ],
+   "how": "3DS 위+아래 화면(아래 화면은 같은 번호 GuideDrcBtm 마스터를 축소해 넣음): 한국판 실제 화면: 상대를 찾고 있습니다. / 그만두기"
+  },
+  {
+   "id": "GuideTv_06",
+   "master": "mii-studio/GuideTv_06.png",
+   "master_sha1": "a80514e2ce96176b83d3e21417ce382e4f47aeff",
+   "size": [
+    422,
+    584
+   ],
+   "file": "content/arclayout/layout.sgarc.cmp",
+   "targets": [
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_EUR_DU/SendGiveTvGuide_EUR_DU.arc",
+     "timg/GuideTv_EUR_DU_06^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_EUR_EN/SendGiveTvGuide_EUR_EN.arc",
+     "timg/GuideTv_EUR_EN_06^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_EUR_FR/SendGiveTvGuide_EUR_FR.arc",
+     "timg/GuideTv_EUR_FR_06^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_EUR_GE/SendGiveTvGuide_EUR_GE.arc",
+     "timg/GuideTv_EUR_GE_06^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_EUR_IT/SendGiveTvGuide_EUR_IT.arc",
+     "timg/GuideTv_EUR_IT_06^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_EUR_PO/SendGiveTvGuide_EUR_PO.arc",
+     "timg/GuideTv_EUR_PO_06^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_EUR_RU/SendGiveTvGuide_EUR_RU.arc",
+     "timg/GuideTv_EUR_RU_06^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_EUR_SP/SendGiveTvGuide_EUR_SP.arc",
+     "timg/GuideTv_EUR_SP_06^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_JPN_JP/SendGiveTvGuide_JPN_JP.arc",
+     "timg/GuideTv_JPN_JP_06^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_USA_EN/SendGiveTvGuide_USA_EN.arc",
+     "timg/GuideTv_USA_EN_06^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_USA_FR/SendGiveTvGuide_USA_FR.arc",
+     "timg/GuideTv_USA_FR_06^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_USA_PO/SendGiveTvGuide_USA_PO.arc",
+     "timg/GuideTv_USA_PO_06^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuide_USA_SP/SendGiveTvGuide_USA_SP.arc",
+     "timg/GuideTv_USA_SP_06^q.bflim"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "{T}",
+     "file": "content/arclayout/layout.sgarc.cmp",
+     "source": [
+      "layout/Parts/SendGive/SendGiveTvGuide_JPN_JP/SendGiveTvGuide_JPN_JP.arc",
+      "timg/GuideTv_JPN_JP_06^q.bflim"
+     ],
+     "diffs": {
+      "06e843e4f5524a1f9b28e5cb622f3f613dffd35a": "diff/mii-studio/GuideTv_06.06e843e4.xor.z"
+     }
+    }
+   ],
+   "how": "3DS 위+아래 화면(아래 화면은 같은 번호 GuideDrcBtm 마스터를 축소해 넣음): 한국판 문구·글꼴: 상대를 발견했습니다. 접속할 상대를 선택해 주세요. / 그만두기. 'Wii U' 단추와 빈 칸은 원본 그림"
+  },
+  {
+   "id": "GuideTv_07",
+   "master": "mii-studio/GuideTv_07.png",
+   "master_sha1": "d285b74a80e079a46270c6d63c0ef324d70e2dd4",
+   "size": [
+    422,
+    584
+   ],
+   "file": "content/arclayout/layout.sgarc.cmp",
+   "targets": [
+    [
+     "layout/Parts/SendGive/SendGiveTvGuideLast_EUR_DU/SendGiveTvGuideLast_EUR_DU.arc",
+     "timg/GuideTv_EUR_DU_07^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuideLast_EUR_EN/SendGiveTvGuideLast_EUR_EN.arc",
+     "timg/GuideTv_EUR_EN_07^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuideLast_EUR_FR/SendGiveTvGuideLast_EUR_FR.arc",
+     "timg/GuideTv_EUR_FR_07^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuideLast_EUR_GE/SendGiveTvGuideLast_EUR_GE.arc",
+     "timg/GuideTv_EUR_GE_07^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuideLast_EUR_IT/SendGiveTvGuideLast_EUR_IT.arc",
+     "timg/GuideTv_EUR_IT_07^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuideLast_EUR_PO/SendGiveTvGuideLast_EUR_PO.arc",
+     "timg/GuideTv_EUR_PO_07^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuideLast_EUR_RU/SendGiveTvGuideLast_EUR_RU.arc",
+     "timg/GuideTv_EUR_RU_07^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuideLast_EUR_SP/SendGiveTvGuideLast_EUR_SP.arc",
+     "timg/GuideTv_EUR_SP_07^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuideLast_JPN_JP/SendGiveTvGuideLast_JPN_JP.arc",
+     "timg/GuideTv_JPN_JP_07^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuideLast_USA_EN/SendGiveTvGuideLast_USA_EN.arc",
+     "timg/GuideTv_USA_EN_07^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuideLast_USA_FR/SendGiveTvGuideLast_USA_FR.arc",
+     "timg/GuideTv_USA_FR_07^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuideLast_USA_PO/SendGiveTvGuideLast_USA_PO.arc",
+     "timg/GuideTv_USA_PO_07^q.bflim"
+    ],
+    [
+     "layout/Parts/SendGive/SendGiveTvGuideLast_USA_SP/SendGiveTvGuideLast_USA_SP.arc",
+     "timg/GuideTv_USA_SP_07^q.bflim"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "{T}",
+     "file": "content/arclayout/layout.sgarc.cmp",
+     "source": [
+      "layout/Parts/SendGive/SendGiveTvGuideLast_JPN_JP/SendGiveTvGuideLast_JPN_JP.arc",
+      "timg/GuideTv_JPN_JP_07^q.bflim"
+     ],
+     "diffs": {
+      "df97807f2f5b0d712dea4761b0ad9b3e7b579c4a": "diff/mii-studio/GuideTv_07.df97807f.xor.z"
+     }
+    }
+   ],
+   "how": "3DS 위+아래 화면(아래 화면은 같은 번호 GuideDrcBtm 마스터를 축소해 넣음): 보낼 Mii 선택: 그만두기 / 보내기 단추와 이름표 '유나'는 한국판 화면, 예시 Mii 얼굴은 원본 그림"
+  }
+ ]
+}

@@ -1,0 +1,579 @@
+{
+ "note": "tools/masters.py diff가 만든다 — 손으로 고치지 말 것. 전자 설명서(.bfma) 안 화면 그림(JPEG)의 한국어 마스터와 사용자 원본 JPEG(sha1)의 RGB XOR 차분. tools/manual.py release가 복원해 원본과 같은 양자화표로 다시 인코드한다. 그린 방법은 translations/images-src/manual-jpeg.json.",
+ "images": [
+  {
+   "manual": "miistudio",
+   "file": "caps_HBM.jpg",
+   "master": "manual/miistudio/caps_HBM.png",
+   "master_sha1": "9acd6fe5e6eae6945d894ac6a0bc8ebb3863164e",
+   "size": [
+    258,
+    145
+   ],
+   "diffs": {
+    "66abb5c23e877a3ad0980481ee8785ea4c4b74b4": "diff/manual/miistudio/caps_HBM.66abb5c2.xor.z",
+    "90f89e5d4243ac1bf4f13428b361fc66fc469fbe": "diff/manual/miistudio/caps_HBM.90f89e5d.xor.z",
+    "56121ec93ab83272c151ea0b6dde8c53c4b90e43": "diff/manual/miistudio/caps_HBM.56121ec9.xor.z"
+   },
+   "how": "compose: Wii 리모컨 등, 설정 변경, 설정 변경, 화면 OFF, 등록, 뒤로"
+  },
+  {
+   "manual": "browser",
+   "file": "caps_HBM.jpg",
+   "master": "manual/browser/caps_HBM.png",
+   "master_sha1": "9acd6fe5e6eae6945d894ac6a0bc8ebb3863164e",
+   "size": [
+    258,
+    145
+   ],
+   "diffs": {
+    "66abb5c23e877a3ad0980481ee8785ea4c4b74b4": "diff/manual/browser/caps_HBM.66abb5c2.xor.z",
+    "dd4986923ad9d8ce6fa59e4feaac3009351d2c0b": "diff/manual/browser/caps_HBM.dd498692.xor.z",
+    "bddba7ca94e2ee8034dd91f7a0c666f0a0f27ce7": "diff/manual/browser/caps_HBM.bddba7ca.xor.z"
+   },
+   "how": "compose: Wii 리모컨 등, 설정 변경, 설정 변경, 화면 OFF, 등록, 뒤로"
+  },
+  {
+   "manual": "wup",
+   "file": "caps_INF-001_s.jpg",
+   "master": "manual/wup/caps_INF-001_s.png",
+   "master_sha1": "7c2aef8e4bcb682111053d3d526eeefabe3e5bdd",
+   "size": [
+    240,
+    135
+   ],
+   "diffs": {
+    "6c4a7341990a359de34b64cf300abf7c4d3794f5": "diff/manual/wup/caps_INF-001_s.6c4a7341.xor.z",
+    "9fe270f9f897247362462eb6b8c72878ef1aa187": "diff/manual/wup/caps_INF-001_s.9fe270f9.xor.z",
+    "0ab9bb98ae2b8f21976a56724ba2a14b5a99a7c0": "diff/manual/wup/caps_INF-001_s.0ab9bb98.xor.z"
+   },
+   "how": "compose: 알림 목록, 미확인 건수, 게임 소프트웨어 1의 알림, 본체 업데이트 안내, 게임 소프트웨어 2의 알림"
+  },
+  {
+   "manual": "wup",
+   "file": "caps_PCL-002_s.jpg",
+   "master": "manual/wup/caps_PCL-002_s.png",
+   "master_sha1": "06b0860865b2ec342a1fabeff66055b794617b46",
+   "size": [
+    240,
+    135
+   ],
+   "diffs": {
+    "4e9f9e40537c4fbd927b0e83f32c35db6f03b6e0": "diff/manual/wup/caps_PCL-002_s.4e9f9e40.xor.z",
+    "5092d7a663b18f700acdfbeff62363b0c85cb009": "diff/manual/wup/caps_PCL-002_s.5092d7a6.xor.z",
+    "0434adbd0a32e9c6b91c69c210e10ee1a0a83df7": "diff/manual/wup/caps_PCL-002_s.0434adbd.xor.z"
+   },
+   "how": "compose: 청소년 보호 기능, 기억나지 않음, 청소년 보호 기능이 설정되어 있습니다., 설정을 변경하려면 ｢다음｣을 터치하고, 비밀번호를 입력해 주십시오., ※비밀번호를 잊어버린 경우에는 ｢기억나지 않음｣을 터치해 주십시오., 뒤로, 다음"
+  },
+  {
+   "manual": "wup",
+   "file": "caps_SYN-001_s.jpg",
+   "master": "manual/wup/caps_SYN-001_s.png",
+   "master_sha1": "b5254ca8063424134fe153fee28bee75da7cee5e",
+   "size": [
+    240,
+    135
+   ],
+   "diffs": {
+    "5f454e5305083c8570ac08d9c98442e5720b9502": "diff/manual/wup/caps_SYN-001_s.5f454e53.xor.z",
+    "7dd1f1fcd9dd9685c4bf798f7fa02f4a17f35e6c": "diff/manual/wup/caps_SYN-001_s.7dd1f1fc.xor.z",
+    "1815776f5e2b73a4a8fb47140ed056c8637baa14": "diff/manual/wup/caps_SYN-001_s.1815776f.xor.z"
+   },
+   "how": "compose: 등록할 컨트롤러의 SYNC 버튼을 눌러 주십시오., Wii U GamePad를 등록할 경우에는, 다시 Wii U 본체의 SYNC 버튼을 눌러 주십시오., 뒤로"
+  },
+  {
+   "manual": "wup",
+   "file": "caps_SYN-002_s.jpg",
+   "master": "manual/wup/caps_SYN-002_s.png",
+   "master_sha1": "92557f237d74d07575360d436af34518bb97d518",
+   "size": [
+    240,
+    135
+   ],
+   "diffs": {
+    "19d06ae08ca7c1b4638f996f0284f92a8a97c0e2": "diff/manual/wup/caps_SYN-002_s.19d06ae0.xor.z",
+    "30ba13072d493c85d499d523b59192d7e5c13967": "diff/manual/wup/caps_SYN-002_s.30ba1307.xor.z",
+    "b32cf18b277a1a4b11a4106311f0a81e8df8482f": "diff/manual/wup/caps_SYN-002_s.b32cf18b.xor.z"
+   },
+   "how": "compose: Wii U GamePad의 SYNC 버튼을 누르고, 아래의 4개 마크를 입력해 주십시오., 원래 화면으로 돌아가려면 Wii U 본체의 SYNC 버튼을 눌러 주십시오., 뒤로"
+  },
+  {
+   "manual": "wup",
+   "file": "caps_FRD-002_s.jpg",
+   "master": "manual/wup/caps_FRD-002_s.png",
+   "master_sha1": "a981fb980a345fe7b44c2fe00cddbdbd3faa7dca",
+   "size": [
+    240,
+    135
+   ],
+   "diffs": {
+    "6f9d1056a05996a6a665f205bf29440c4fbdea76": "diff/manual/wup/caps_FRD-002_s.6f9d1056.xor.z",
+    "930b8fb7583ca9379402db28cefc32c3edc17793": "diff/manual/wup/caps_FRD-002_s.930b8fb7.xor.z",
+    "da3829269dc60efd580131b24cfd03cdd99e77b6": "diff/manual/wup/caps_FRD-002_s.da382926.xor.z"
+   },
+   "how": "compose: 함께 플레이한 유저, 아키라, 클라라, 로라, 게임 소프트웨어 2, 게임 소프트웨어 1, 게임 소프트웨어 2"
+  },
+  {
+   "manual": "wup",
+   "file": "caps_HBM-002_s.jpg",
+   "master": "manual/wup/caps_HBM-002_s.png",
+   "master_sha1": "2d7b6c49bf0cb1a994bb4fd6beead2ea1d5597ac",
+   "size": [
+    240,
+    135
+   ],
+   "diffs": {
+    "8b6ed6a0d964f2d97ef1efda13c9e3abc685cb2d": "diff/manual/wup/caps_HBM-002_s.8b6ed6a0.xor.z",
+    "66370094de6f7919545225c1b4bd07fc350a3323": "diff/manual/wup/caps_HBM-002_s.66370094.xor.z",
+    "686e0a6bd6f8ec94f5efa74284a54c287713198c": "diff/manual/wup/caps_HBM-002_s.686e0a6b.xor.z"
+   },
+   "how": "compose: Wii 리모컨 등, 설정 변경, 설정 변경, 화면 OFF, 등록, 뒤로"
+  },
+  {
+   "manual": "wup",
+   "file": "caps_SET-004_s.jpg",
+   "master": "manual/wup/caps_SET-004_s.png",
+   "master_sha1": "82e0b740affa9f07dbd18d2f0ab1b845f77c5336",
+   "size": [
+    240,
+    135
+   ],
+   "diffs": {
+    "46e95a1aaa99f4080d0a14a669cbb339cadcc6e9": "diff/manual/wup/caps_SET-004_s.46e95a1a.xor.z",
+    "cf56150bbc554a833bf18e0f916fad8b8543d97e": "diff/manual/wup/caps_SET-004_s.cf56150b.xor.z",
+    "20b902f386628989572e3d0600ec68615d9ba7cc": "diff/manual/wup/caps_SET-004_s.20b902f3.xor.z"
+   },
+   "how": "compose: TV와의 연결 방법 설정, TV 해상도 설정, 화면 비율 변경, TV 사운드 재생 방식 선택, 화면 크기 조정, TV, 종료"
+  },
+  {
+   "manual": "wup",
+   "file": "caps_USR-006_NA_s.jpg",
+   "master": "manual/wup/caps_USR-006_NA_s.png",
+   "master_sha1": "27185ef3fbf3111b91892e9de500b46e6f0f6460",
+   "size": [
+    240,
+    135
+   ],
+   "diffs": {
+    "693db99896192bac4025e75dce7336da635357d0": "diff/manual/wup/caps_USR-006_NA_s.693db998.xor.z",
+    "db70d04c2e8bdddec88e70993f5aa218bfc605f2": "diff/manual/wup/caps_USR-006_NA_s.db70d04c.xor.z",
+    "bbb1dc36fcafc20c0a4390f78d77c68b4f97a6cb": "diff/manual/wup/caps_USR-006_NA_s.bbb1dc36.xor.z"
+   },
+   "how": "compose: 유저 설정, 닉네임, 마이, 닌텐도 네트워크 ID, 닌텐도 네트워크 ID 설정, 개인 정보와 메일 등 설정 변경, Mii 변경, 비밀번호 변경"
+  },
+  {
+   "manual": "wup",
+   "file": "caps_HBM-001_l.jpg",
+   "master": "manual/wup/caps_HBM-001_l.png",
+   "master_sha1": "38fbec4ed37aa3c4c834d308d2953e945be4ebe0",
+   "size": [
+    400,
+    225
+   ],
+   "diffs": {
+    "bb919653edbf1b9de368955ebed756697525ef1b": "diff/manual/wup/caps_HBM-001_l.bb919653.xor.z",
+    "c2cfc9587665c159d175c35a58486d779a23e5e1": "diff/manual/wup/caps_HBM-001_l.c2cfc958.xor.z",
+    "4e9a112e9f4a089d2999db4df907f66854b46574": "diff/manual/wup/caps_HBM-001_l.4e9a112e.xor.z"
+   },
+   "how": "compose: 컨트롤러, 설정, (토), 중단 중인 소프트웨어가 없습니다., Wii U 메뉴로, Wii U 본체 설명서, 친구 목록, 닌텐도, e숍, 인터넷, 브라우저, 알림 목록, 다운로드, 관리"
+  },
+  {
+   "manual": "wup",
+   "file": "caps_PLY-001_t.jpg",
+   "master": "manual/wup/caps_PLY-001_t.png",
+   "master_sha1": "93a6bcc88fbd719761eb45fcf50112dc690106cb",
+   "size": [
+    400,
+    225
+   ],
+   "diffs": {
+    "d4206394144b0ea41773718cb235ce29287a20c2": "diff/manual/wup/caps_PLY-001_t.d4206394.xor.z",
+    "6974cd162830299fc8d5c8e381f55af45746be38": "diff/manual/wup/caps_PLY-001_t.6974cd16.xor.z",
+    "1797491e266cae614cccf0ef5931211ee6bd6eeb": "diff/manual/wup/caps_PLY-001_t.1797491e.xor.z"
+   },
+   "how": "compose: 마이의 기록, 2012년 8월, 플레이한 소프트웨어, 9개, 플레이 시간, 일(토), 플레이한 소프트웨어, 1개, 플레이 시간"
+  },
+  {
+   "manual": "wup",
+   "file": "caps_QSG-001_l.jpg",
+   "master": "manual/wup/caps_QSG-001_l.png",
+   "master_sha1": "5fd06218a61b05fb9d03b6ab5a4a82613e25c90e",
+   "size": [
+    400,
+    225
+   ],
+   "diffs": {
+    "636e2130dd958f7f2d0c4167cd9bad387a9e7f2f": "diff/manual/wup/caps_QSG-001_l.636e2130.xor.z",
+    "454939f0907724cd32073ed98f7e66e4c2f32cb3": "diff/manual/wup/caps_QSG-001_l.454939f0.xor.z",
+    "a3470bec0f815025f51cd3200e0ffea751604c85": "diff/manual/wup/caps_QSG-001_l.a3470bec.xor.z"
+   },
+   "how": "compose: 퀵 스타트, 설정, Wii U 메뉴로"
+  },
+  {
+   "manual": "wup",
+   "file": "caps_FLD-002_s.jpg",
+   "master": "manual/wup/caps_FLD-002_s.png",
+   "master_sha1": "64746da3f364e47f8aad062ecab3b089f845142f",
+   "size": [
+    240,
+    135
+   ],
+   "diffs": {
+    "59eb67c82840626e2329244071690f5008d0ef95": "diff/manual/wup/caps_FLD-002_s.59eb67c8.xor.z",
+    "d7aa147b1d1c48a107dfaf0594055fdaa050794a": "diff/manual/wup/caps_FLD-002_s.d7aa147b.xor.z",
+    "78f0ae7e0c4e6e9bd513c9f86019f702bdabe4b1": "diff/manual/wup/caps_FLD-002_s.78f0ae7e.xor.z"
+   },
+   "how": "compose: 폴더 이름을 입력해 주십시오."
+  },
+  {
+   "manual": "wup",
+   "file": "caps_USR-003_s.jpg",
+   "master": "manual/wup/caps_USR-003_s.png",
+   "master_sha1": "f8ac196a7380c4caf3669db9bb8df9156ce320f4",
+   "size": [
+    240,
+    135
+   ],
+   "diffs": {
+    "5597deb513cc24aa4360dbe4bb2b4efc69d5984b": "diff/manual/wup/caps_USR-003_s.5597deb5.xor.z",
+    "d2cd6d9cde009126dd13b32cecd045f08549ffa7": "diff/manual/wup/caps_USR-003_s.d2cd6d9c.xor.z",
+    "f2d36908e915b3804fcfa6dcf7fbd3352be72b27": "diff/manual/wup/caps_USR-003_s.f2d36908.xor.z"
+   },
+   "how": "compose: 유저 설정, 닉네임, 마이, 닌텐도 네트워크 ID, 등록되어 있지 않습니다, 유저 전환, 닌텐도 네트워크 ID, 등록, Mii 변경"
+  },
+  {
+   "manual": "wup",
+   "file": "caps_USR-005_s.jpg",
+   "master": "manual/wup/caps_USR-005_s.png",
+   "master_sha1": "e24695aaa4be191a34af24426cc6298748c2c761",
+   "size": [
+    240,
+    135
+   ],
+   "diffs": {
+    "cd9188c2858af3aabe5822c5d49fa9377fcd15cb": "diff/manual/wup/caps_USR-005_s.cd9188c2.xor.z",
+    "1912688ae68bfcf99b3d72dca626ae3dbd8a4897": "diff/manual/wup/caps_USR-005_s.1912688a.xor.z",
+    "bab30eaa6f67d56a352cedff06c05ff994b5de37": "diff/manual/wup/caps_USR-005_s.bab30eaa.xor.z"
+   },
+   "how": "compose: 유저, 추가, 이 유저로 시작, 닉네임, 마이, 닌텐도 네트워크 ID"
+  },
+  {
+   "manual": "wup",
+   "file": "caps_Wii-002_s.jpg",
+   "master": "manual/wup/caps_Wii-002_s.png",
+   "master_sha1": "8cdbf0fa497a75301e7281d7b5b44f52dc46ee37",
+   "size": [
+    240,
+    135
+   ],
+   "diffs": {
+    "7dce28192effce03e788d085c20cccd1afc3db7a": "diff/manual/wup/caps_Wii-002_s.7dce2819.xor.z",
+    "dd693c9985ccbc434c7034fcbc2a0947788ad8c9": "diff/manual/wup/caps_Wii-002_s.dd693c99.xor.z",
+    "c3ca8b2465244f6ffcaa4b26442e94d1a31e6af2": "diff/manual/wup/caps_Wii-002_s.c3ca8b24.xor.z"
+   },
+   "how": "compose: 9월 26일(수)"
+  },
+  {
+   "manual": "miistudio",
+   "file": "S_cap_03.jpg",
+   "master": "manual/miistudio/S_cap_03.png",
+   "master_sha1": "fbcc1c8ae9aeb71dcf0bd1f890f763a6aa716493",
+   "size": [
+    450,
+    253
+   ],
+   "diffs": {
+    "05b2072c0e4061f008582aa742704a24e68679e9": "diff/manual/miistudio/S_cap_03.05b2072c.xor.z",
+    "9c98e7b6a38109154f9503888c1f9a70a7f5ff0a": "diff/manual/miistudio/S_cap_03.9c98e7b6.xor.z",
+    "fab3eb678f30a5fb4a72fd19873fccfd56cf2d97": "diff/manual/miistudio/S_cap_03.fab3eb67.xor.z"
+   },
+   "how": "compose: Mii, 만들기, Mii, 선택, Mii 보내기・받기, QR 코드・이미지, 종료"
+  },
+  {
+   "manual": "miistudio",
+   "file": "S_cap_05.jpg",
+   "master": "manual/miistudio/S_cap_05.png",
+   "master_sha1": "5cd15c0a869458945660a36fdd665d1816ac414a",
+   "size": [
+    450,
+    253
+   ],
+   "diffs": {
+    "687ace1e4f2056f4c9700002f00d55d1267b20d7": "diff/manual/miistudio/S_cap_05.687ace1e.xor.z",
+    "14627ce56eeff32e0efce97f2861fd2da85421dc": "diff/manual/miistudio/S_cap_05.14627ce5.xor.z",
+    "c2f5bbac48853e4325a526fd0529a65368cb2927": "diff/manual/miistudio/S_cap_05.c2f5bbac.xor.z"
+   },
+   "how": "compose: 닉네임, 성별, 마이, 여자, 작성자, 생일, 즐겨찾기, 공개, 복사, 함, 허가 안 함, 좋아하는 색, 뒤로, 저장"
+  },
+  {
+   "manual": "miistudio",
+   "file": "S_cap_03-1.jpg",
+   "master": "manual/miistudio/S_cap_03-1.png",
+   "master_sha1": "2dd51a5747d11023250a666f8ae1db5315a3ad3b",
+   "size": [
+    120,
+    120
+   ],
+   "diffs": {
+    "a2e925c81106fb07b6d184e52206a2fbc85d8731": "diff/manual/miistudio/S_cap_03-1.a2e925c8.xor.z",
+    "8ce356d57b284e49eb4137adf46102c6cea83841": "diff/manual/miistudio/S_cap_03-1.8ce356d5.xor.z",
+    "dfa53a66cf6fa3a5186220f0654ab7a72bceb7fb": "diff/manual/miistudio/S_cap_03-1.dfa53a66.xor.z"
+   },
+   "how": "compose: Mii, 만들기"
+  },
+  {
+   "manual": "miistudio",
+   "file": "S_cap_03-2.jpg",
+   "master": "manual/miistudio/S_cap_03-2.png",
+   "master_sha1": "ce88aae61855c3de341bdc5a1f589998dcfd2600",
+   "size": [
+    120,
+    120
+   ],
+   "diffs": {
+    "1c135cd7adf65a4677ddf3226a100728105c97a3": "diff/manual/miistudio/S_cap_03-2.1c135cd7.xor.z",
+    "739cceb6265febac15eb10743fd6a3886a3cb716": "diff/manual/miistudio/S_cap_03-2.739cceb6.xor.z",
+    "bf0d82e1b8705c0aec450a9284d5ad0ea67f2e6c": "diff/manual/miistudio/S_cap_03-2.bf0d82e1.xor.z"
+   },
+   "how": "compose: Mii, 선택"
+  },
+  {
+   "manual": "miistudio",
+   "file": "S_cap_03-4.jpg",
+   "master": "manual/miistudio/S_cap_03-4.png",
+   "master_sha1": "1435f6c2155b5886ae4b1665ea51ad1214ecdbf2",
+   "size": [
+    288,
+    50
+   ],
+   "diffs": {
+    "0cf768f3c093984a499cb97c88b300447e4d4524": "diff/manual/miistudio/S_cap_03-4.0cf768f3.xor.z",
+    "3e11ecf4d0311c4c989a8cb6ec16a9717e0c83f1": "diff/manual/miistudio/S_cap_03-4.3e11ecf4.xor.z",
+    "b09f584fd6694593e29c0279699a0dba848bd72e": "diff/manual/miistudio/S_cap_03-4.b09f584f.xor.z"
+   },
+   "how": "compose: QR 코드・이미지"
+  },
+  {
+   "manual": "miistudio",
+   "file": "S_cap_05-1.jpg",
+   "master": "manual/miistudio/S_cap_05-1.png",
+   "master_sha1": "822a8866709958d44ab769ee3bb9cf9dd26b258d",
+   "size": [
+    120,
+    81
+   ],
+   "diffs": {
+    "e5a26e1c569a07b6c2f8b2fc47b2e5d453dc9465": "diff/manual/miistudio/S_cap_05-1.e5a26e1c.xor.z",
+    "f63117779b8fb07260da9323382d6cafae898eeb": "diff/manual/miistudio/S_cap_05-1.f6311777.xor.z",
+    "965148170a485343faac5c38ab04825fd2a2fe10": "diff/manual/miistudio/S_cap_05-1.96514817.xor.z"
+   },
+   "how": "compose: 즐겨찾기"
+  },
+  {
+   "manual": "miistudio",
+   "file": "S_cap_03-3.jpg",
+   "master": "manual/miistudio/S_cap_03-3.png",
+   "master_sha1": "59cec04074babc7db6c9e0d5d5b27f624c207b70",
+   "size": [
+    288,
+    50
+   ],
+   "diffs": {
+    "39d4e7ddf46c723800b44157e07b07072b3ac647": "diff/manual/miistudio/S_cap_03-3.39d4e7dd.xor.z",
+    "3e9367cdea55819c6443bf8e1e5376a54d78ddcc": "diff/manual/miistudio/S_cap_03-3.3e9367cd.xor.z",
+    "3cdd02ada737a828993981ac5147d97a58a8b8d1": "diff/manual/miistudio/S_cap_03-3.3cdd02ad.xor.z"
+   },
+   "how": "compose: Mii 보내기・받기"
+  },
+  {
+   "manual": "chat",
+   "file": "do_Page04_01.jpg",
+   "master": "manual/chat/do_Page04_01.png",
+   "master_sha1": "e057875a1de0ad7ff728ea44eebe9314a582b766",
+   "size": [
+    400,
+    225
+   ],
+   "diffs": {
+    "68a0947160b0cedc497317ba6573e8433d872128": "diff/manual/chat/do_Page04_01.68a09471.xor.z",
+    "7fb42cfc9c76804f3b2cd308ca7850b0c59766ca": "diff/manual/chat/do_Page04_01.7fb42cfc.xor.z"
+   },
+   "how": "compose: 우라라"
+  },
+  {
+   "manual": "chat",
+   "file": "do_Page05_01.jpg",
+   "master": "manual/chat/do_Page05_01.png",
+   "master_sha1": "e03aab92e68be719fd1ba04df393ed492d2811c9",
+   "size": [
+    300,
+    169
+   ],
+   "diffs": {
+    "4fae5c59af4f66aa9e7effc8c586a719dd3db41e": "diff/manual/chat/do_Page05_01.4fae5c59.xor.z",
+    "4e73ce085d60ed7c8f7e4aa7293c7f17bf2aab04": "diff/manual/chat/do_Page05_01.4e73ce08.xor.z"
+   },
+   "how": "compose: 우라라, 쇼마, 발신, 프로필, 온라인, 통화한 횟수 3회"
+  },
+  {
+   "manual": "chat",
+   "file": "do_Page05_02.jpg",
+   "master": "manual/chat/do_Page05_02.png",
+   "master_sha1": "d2a8c959ad0bb4faa01529efae6fca48ea466613",
+   "size": [
+    200,
+    112
+   ],
+   "diffs": {
+    "f002c89296a496314568109f92b75aa5387a34cf": "diff/manual/chat/do_Page05_02.f002c892.xor.z",
+    "b4190c3bd3c4f2a08e8ff0c3b7b6ba3e651f1a85": "diff/manual/chat/do_Page05_02.b4190c3b.xor.z",
+    "3ad6fe331fd8b59a14ade43e133f95cec94980fd": "diff/manual/chat/do_Page05_02.3ad6fe33.xor.z"
+   },
+   "how": "compose: TV 표시"
+  },
+  {
+   "manual": "chat",
+   "file": "do_Page06_01.jpg",
+   "master": "manual/chat/do_Page06_01.png",
+   "master_sha1": "846b690ac3588d64bbc350ecf9dbd5cbb1eb9f1b",
+   "size": [
+    300,
+    169
+   ],
+   "diffs": {
+    "1dc3eb62d2ebb805d8ca9bb5765920f778a53c96": "diff/manual/chat/do_Page06_01.1dc3eb62.xor.z",
+    "742bbddaf99cbb8c5a346f96f0ea682ad498e965": "diff/manual/chat/do_Page06_01.742bbdda.xor.z",
+    "97bae596e935d6f731085cb5aa32156a3a2285d4": "diff/manual/chat/do_Page06_01.97bae596.xor.z"
+   },
+   "how": "compose: 마사루 님의 착신입니다!, 마사루, 우라라, 취소, 곤란하십니까?, 응답"
+  },
+  {
+   "manual": "browser",
+   "file": "P10_05_DRC.jpg",
+   "master": "manual/browser/P10_05_DRC.png",
+   "master_sha1": "9d8d24a0af6b21c9f9bc5737846ab84c6f378a34",
+   "size": [
+    250,
+    141
+   ],
+   "diffs": {
+    "c3db10e04872f7cd577c7cc5cefb9f76d764f3a4": "diff/manual/browser/P10_05_DRC.c3db10e0.xor.z",
+    "5e7993179635b5da9ff041f551db0be2333706d2": "diff/manual/browser/P10_05_DRC.5e799317.xor.z",
+    "e6815003df4a6175cb3d10f4bf7c3ad5891b59fb": "diff/manual/browser/P10_05_DRC.e6815003.xor.z"
+   },
+   "how": "compose: 페이지 용량이 너무 커서, 표시를 중지했습니다., 다시 한번 불러오시겠습니까?, 그만두기, 불러오기"
+  },
+  {
+   "manual": "browser",
+   "file": "P10_a_01_DRC.jpg",
+   "master": "manual/browser/P10_a_01_DRC.png",
+   "master_sha1": "2e028b6248c7cf0028ce9f659f81eeeb25f94253",
+   "size": [
+    400,
+    225
+   ],
+   "diffs": {
+    "c07a019737071d59ba4493e69f5d37689c3aad15": "diff/manual/browser/P10_a_01_DRC.c07a0197.xor.z",
+    "ba6b5163bedab388a684143ebecf4010007197a4": "diff/manual/browser/P10_a_01_DRC.ba6b5163.xor.z",
+    "704711090242aaf50ac4ea6410d697873c26ac36": "diff/manual/browser/P10_a_01_DRC.70471109.xor.z"
+   },
+   "how": "compose: 이 유저 이름과 비밀번호를, 저장하시겠습니까?, 지금은 안 함, 저장, 이 사이트에서는 항상 저장 안 함"
+  },
+  {
+   "manual": "browser",
+   "file": "P17_01_DRC.jpg",
+   "master": "manual/browser/P17_01_DRC.png",
+   "master_sha1": "235e9aac9f53e3489b3a4c901296a364d84c8cfe",
+   "size": [
+    400,
+    225
+   ],
+   "diffs": {
+    "a8a62f368ca06f5271a9c16931f464fa8b4591fe": "diff/manual/browser/P17_01_DRC.a8a62f36.xor.z",
+    "4eb6c22d6d338496f212264fe72f32f12ec02c4f": "diff/manual/browser/P17_01_DRC.4eb6c22d.xor.z",
+    "a5a77c1a8ad3a8adbb9155dccb1ea95db8eedbf3": "diff/manual/browser/P17_01_DRC.a5a77c1a.xor.z"
+   },
+   "how": "compose: 시작 페이지, 마이의 북마크, 닌텐도 홈페이지, 뉴스, 날씨, 뒤로, 추가"
+  },
+  {
+   "manual": "wup",
+   "file": "caps_FRD-001_l.jpg",
+   "master": "manual/wup/caps_FRD-001_l.png",
+   "master_sha1": "73ce0d0bca1723dc285131bfbb0a5b26d420a17c",
+   "size": [
+    400,
+    225
+   ],
+   "diffs": {
+    "bfc68c10852400ca787cced2dcb4981ee47e3ad4": "diff/manual/wup/caps_FRD-001_l.bfc68c10.xor.z",
+    "5c9c8bdb8f19b08071ddeaf2c17563562c7f70cb": "diff/manual/wup/caps_FRD-001_l.5c9c8bdb.xor.z",
+    "1d20224af1fd1598f33c814eff11b4838e865e7c": "diff/manual/wup/caps_FRD-001_l.1d20224a.xor.z"
+   },
+   "how": "compose: 친구 목록, 온라인, 온라인, 마이, 아키라, 친구 요청이 도착했습니다., 1건, 온라인 친구: 1명, 임시 등록 중인 유저입니다., 함께 플레이한 유저, 친구 등록, 설정"
+  },
+  {
+   "manual": "wup",
+   "file": "caps_DLM-001_l.jpg",
+   "master": "manual/wup/caps_DLM-001_l.png",
+   "master_sha1": "8fc41ee96de3d005bf0989d979839aeed86f35c9",
+   "size": [
+    400,
+    225
+   ],
+   "diffs": {
+    "780094aee3dc8730c92c4f1418ce1bbb04d6836c": "diff/manual/wup/caps_DLM-001_l.780094ae.xor.z",
+    "d869428b2cbba6128e7466e9f249021b12e51ed9": "diff/manual/wup/caps_DLM-001_l.d869428b.xor.z",
+    "2e14325f1295ae8f30cb18088fc1f2ace8bcb8ec": "diff/manual/wup/caps_DLM-001_l.2e14325f.xor.z"
+   },
+   "how": "compose: 다운로드 관리, 인터넷 연결 중, 다운로드 관리 설정: 다운로드 ON, 여기서는 다운로드 중인 소프트웨어와 콘텐츠를 확인할 수 있습니다., USB 저장 장치를 빼지 마십시오., 게임 소프트웨어 1, 설치 완료, 추가 콘텐츠 A, [추가 콘텐츠], 다운로드 중, 남은 시간:, 1분 이내, 게임 소프트웨어 2, 어느새 통신, 이용 상황"
+  },
+  {
+   "manual": "wup",
+   "file": "caps_FRD-003_s.jpg",
+   "master": "manual/wup/caps_FRD-003_s.png",
+   "master_sha1": "51bcf2d070266356c66fdcd4153eb072fcb72b1e",
+   "size": [
+    240,
+    135
+   ],
+   "diffs": {
+    "15476e0c160a8b1e326bc2a0b3c5ed02a973a63f": "diff/manual/wup/caps_FRD-003_s.15476e0c.xor.z",
+    "7b789d7e07c135c0510d9694bf4147a7d3e1743f": "diff/manual/wup/caps_FRD-003_s.7b789d7e.xor.z",
+    "a475d10a4a16971b6a92db2e4dee77319449f73a": "diff/manual/wup/caps_FRD-003_s.a475d10a.xor.z"
+   },
+   "how": "compose: 친구 목록, 설정 변경, 차단 목록 보기, 닫기"
+  },
+  {
+   "manual": "wup",
+   "file": "caps_HBM-003_s.jpg",
+   "master": "manual/wup/caps_HBM-003_s.png",
+   "master_sha1": "a9fa999da6547cefa539b5fc604ff5e0f798cca3",
+   "size": [
+    240,
+    135
+   ],
+   "diffs": {
+    "ce456ac534b18accd4139b88f874adac7ed60b9a": "diff/manual/wup/caps_HBM-003_s.ce456ac5.xor.z",
+    "7eeb3b9d568228ebd5f2676bc83e6fd8d410c8ac": "diff/manual/wup/caps_HBM-003_s.7eeb3b9d.xor.z",
+    "4f73d49e234400238c75bcdd8b66fde35e0eebb2": "diff/manual/wup/caps_HBM-003_s.4f73d49e.xor.z"
+   },
+   "how": "compose: Wii U GamePad 설정, 화면 밝기, 에너지 절약 모드, 진동, 뒤로"
+  },
+  {
+   "manual": "wup",
+   "file": "caps_HBM-004_s.jpg",
+   "master": "manual/wup/caps_HBM-004_s.png",
+   "master_sha1": "c75fbd252160d4f198afdf1cd09be4cae4bbbaa4",
+   "size": [
+    240,
+    135
+   ],
+   "diffs": {
+    "8b7bf1faf76dff318ef25c61d71e9601ac8f0e44": "diff/manual/wup/caps_HBM-004_s.8b7bf1fa.xor.z",
+    "9076ce24a25038af7e4cc66f13d25d3f5695b8a9": "diff/manual/wup/caps_HBM-004_s.9076ce24.xor.z",
+    "e882dac914a9844fa0d353e84680de935d676ea3": "diff/manual/wup/caps_HBM-004_s.e882dac9.xor.z"
+   },
+   "how": "compose: Wii 리모컨 등 설정, 음량, 진동, 연결, 순서 변경, 뒤로"
+  }
+ ]
+}

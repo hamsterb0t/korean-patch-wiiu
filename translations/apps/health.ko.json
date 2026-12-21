@@ -1,0 +1,160 @@
+{
+ "app": "health",
+ "source": "v2 clean-room translation from Japanese (C2-4)",
+ "strings": {
+  "content/message/PC/{L}/recipe.msbt": {
+   "AppNameDrc_browser": {
+    "ko": "인터넷 브라우저"
+   },
+   "AppNameDrc_launcher": {
+    "ko": "Wii U 메뉴"
+   },
+   "AppNameDrc_recipe": {
+    "ko": "사용설명서"
+   },
+   "AppNameDrc_safe": {
+    "ko": "안전을 위한 주의사항"
+   },
+   "AppNameTv_browser": {
+    "ko": "인터넷 브라우저"
+   },
+   "AppNameTv_launcher": {
+    "ko": "Wii U 메뉴"
+   },
+   "AppNameTv_recipe": {
+    "ko": "사용설명서"
+   },
+   "AppNameTv_safe": {
+    "ko": "안전을 위한 주의사항"
+   },
+   "Dialog2BtnSelect_LBtnDialogL_T00": {
+    "ko": "아니요"
+   },
+   "Dialog2BtnSelect_LBtnDialogR_T00": {
+    "ko": "예"
+   },
+   "Dialog2BtnSelect_T00": {
+    "ko": "사용설명서의 언어를 변경합니다.\n변경하시겠습니까?"
+   },
+   "DialogCheck_T00": {
+    "ko": "변경했습니다"
+   },
+   "DialogOngoing_T00": {
+    "ko": "이 언어는 이미 선택되어 있습니다"
+   },
+   "DialogWait_T00": {
+    "ko": "준비하고 있습니다.\n잠시 기다려 주십시오..."
+   },
+   "LangPageBase00_LLangMessage_T00": {
+    "ko": "사용설명서의 언어를 변경할 수 있습니다"
+   },
+   "LangPageBase00_LLangMessage_T01": {
+    "ko": "현재 언어"
+   },
+   "LangWinNull_LBtnBack_T00": {
+    "ko": "목차로"
+   },
+   "LangWinNull_LLangTitleHeader_T00": {
+    "ko": "언어 설정"
+   },
+   "PageNumIndctrBalloon00_T00": {
+    "ko": "페이지"
+   },
+   "PageNumIndctrText00_T00": {
+    "ko": "페이지"
+   },
+   "PageWinNull_LBtnBack_T00": {
+    "ko": "목차로"
+   },
+   "PageWinNull_LHyperLinkBack_T00": {
+    "ko": "원래 페이지로"
+   },
+   "TOCWinNull_LAppTitleHeader_T00": {
+    "ko": "목차"
+   },
+   "TOCWinNull_LBtnClose_T00": {
+    "ko": "종료"
+   },
+   "TOCWinNull_LBtnLang_T00": {
+    "ko": "언어 설정"
+   }
+  },
+  "content/message/WiiU/{L}/recipe.msbt": {
+   "AppNameDrc_browser": {
+    "ko": "인터넷 브라우저"
+   },
+   "AppNameDrc_launcher": {
+    "ko": "Wii U 메뉴"
+   },
+   "AppNameDrc_recipe": {
+    "ko": "사용설명서"
+   },
+   "AppNameDrc_safe": {
+    "ko": "안전을 위한 주의사항"
+   },
+   "AppNameTv_browser": {
+    "ko": "인터넷 브라우저"
+   },
+   "AppNameTv_launcher": {
+    "ko": "Wii U 메뉴"
+   },
+   "AppNameTv_recipe": {
+    "ko": "사용설명서"
+   },
+   "AppNameTv_safe": {
+    "ko": "안전을 위한 주의사항"
+   },
+   "Dialog2BtnSelect_LBtnDialogL_T00": {
+    "ko": "아니요"
+   },
+   "Dialog2BtnSelect_LBtnDialogR_T00": {
+    "ko": "예"
+   },
+   "Dialog2BtnSelect_T00": {
+    "ko": "사용설명서의 언어를 변경합니다.\n변경하시겠습니까?"
+   },
+   "DialogCheck_T00": {
+    "ko": "변경했습니다"
+   },
+   "DialogOngoing_T00": {
+    "ko": "이 언어는 이미 선택되어 있습니다"
+   },
+   "DialogWait_T00": {
+    "ko": "준비하고 있습니다.\n잠시 기다려 주십시오..."
+   },
+   "LangPageBase00_LLangMessage_T00": {
+    "ko": "사용설명서의 언어를 변경할 수 있습니다"
+   },
+   "LangPageBase00_LLangMessage_T01": {
+    "ko": "현재 언어"
+   },
+   "LangWinNull_LBtnBack_T00": {
+    "ko": "목차로"
+   },
+   "LangWinNull_LLangTitleHeader_T00": {
+    "ko": "언어 설정"
+   },
+   "PageNumIndctrBalloon00_T00": {
+    "ko": "페이지"
+   },
+   "PageNumIndctrText00_T00": {
+    "ko": "페이지"
+   },
+   "PageWinNull_LBtnBack_T00": {
+    "ko": "목차로"
+   },
+   "PageWinNull_LHyperLinkBack_T00": {
+    "ko": "원래 페이지로"
+   },
+   "TOCWinNull_LAppTitleHeader_T00": {
+    "ko": "목차"
+   },
+   "TOCWinNull_LBtnClose_T00": {
+    "ko": "종료"
+   },
+   "TOCWinNull_LBtnLang_T00": {
+    "ko": "언어 설정"
+   }
+  }
+ }
+}

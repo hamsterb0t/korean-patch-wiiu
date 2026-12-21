@@ -1,0 +1,852 @@
+{
+ "title": "00050010-10049000",
+ "app": "유저 설정",
+ "regions": [
+  "JPN",
+  "USA",
+  "EUR"
+ ],
+ "region_dirs": {
+  "JPN": "Jp",
+  "USA": "Us",
+  "EUR": "Eu"
+ },
+ "langs": {
+  "JPN": [
+   "JpJa"
+  ],
+  "USA": [
+   "UsEn",
+   "UsFr",
+   "UsSp",
+   "UsPo"
+  ],
+  "EUR": [
+   "EuEn",
+   "EuFr",
+   "EuGe",
+   "EuIt",
+   "EuSp",
+   "EuPo",
+   "EuDu",
+   "EuRu"
+  ]
+ },
+ "note": "빌드용 레시피(tools/masters.py diff가 만든다 — 손으로 고치지 말 것). 그림은 마스터(완성 PNG, 비공개)를 원본과 같은 형식으로 인코드해 넣고, 리포에는 마스터와 사용자 원본 텍스처의 RGBA XOR 차분만 있다. 그린 방법은 translations/images-src/00050010-10049000.json. C2-3: 유저 추가·닌텐도 네트워크 ID 안내 그림. (1) content/<R>/Model/AccountTvCap_<R>.szs의 TV 안내용 GamePad 화면 캡처 13장(유저 추가 메뉴·생년월일·거주 중인 지역·유저 정보 확인/변경 메뉴, Miiverse·닌텐도 e숍·Wii U Chat·친구 목록 소개 화면): 유저 설정 화면은 Cemu에서 유저 추가 흐름을 끝까지 밟을 수 없어(본체 설정과 같은 확인 대화상자 멈춤) 원본 캡처 위에 CafeKr.ttf로 글자만 다시 썼다. 문구는 리포 번역(00050010-10049000/10040000.ko.json) 그대로이고, 번역 코퍼스에 없는 앱 화면(e숍·Miiverse) 글자·예시 이름(마이·아키라·우라라)·지역 이름(도쿄도·홋카이도)·'선택 안 함'은 새로 정한 표기다. 모서리 '종료'·'뒤로'는 본체 설정 Cemu 캡처의 글자. 한 장을 그 지역의 모든 언어 칸에 넣는다. (2) Common/Package/Acs2.pack의 AcsNavi.szs 안 3DS·Wii U 닌텐도 네트워크 ID 연결 안내 그림 3장(언어별 13벌 전부에 같은 한국어 그림): 3DS 본체 설정 화면은 한국판 3DS 실제 화면(Azahar)의 글자를 옮겨 썼다. 완성 그림 대신 원본 대비 XOR 차분만 둔다. 북미 전용 COPPA 그림(acsCoppa*)은 지역 전용이라 제외, 글자 없는 *B0/*B1·birthday_001B0(분홍 마스크)은 유지.",
+ "images": [
+  {
+   "id": "acstv-acsCreateLA_GuideToNA_001A0",
+   "master": "user-settings/acsCreateLA_GuideToNA_001A0.png",
+   "master_sha1": "77aca315bd60221d05cfbc8c28985bbf0bf5fc47",
+   "size": [
+    854,
+    480
+   ],
+   "file": "content/{R}/Model/AccountTvCap_{R}.szs",
+   "targets": [
+    [
+     "gsys.bfres",
+     "acsCreateLA_GuideToNA_001A0_{L}"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "00050010-10049000",
+     "file": "content/Jp/Model/AccountTvCap_Jp.szs",
+     "source": [
+      "gsys.bfres",
+      "acsCreateLA_GuideToNA_001A0_JpJa"
+     ],
+     "diffs": {
+      "edc93dabb39abfc52ff14c906334ea1d364f00df": "diff/user-settings/acsCreateLA_GuideToNA_001A0.edc93dab.xor.z"
+     }
+    }
+   ],
+   "how": "Miiverse 화면 소개: 모두의 활동 / 마이 메뉴 / 커뮤니티 / 메시지 / 알림 / 종료 / N분 전 / 그렇지! / 그렇지! 취소"
+  },
+  {
+   "id": "acstv-acsLinkingNavi_intro_002A0",
+   "master": "user-settings/acsCreateLA_GuideToNA_001A0.png",
+   "master_sha1": "77aca315bd60221d05cfbc8c28985bbf0bf5fc47",
+   "size": [
+    854,
+    480
+   ],
+   "file": "content/{R}/Model/AccountTvCap_{R}.szs",
+   "targets": [
+    [
+     "gsys.bfres",
+     "acsLinkingNavi_intro_002A0_{L}"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "00050010-10049000",
+     "file": "content/Jp/Model/AccountTvCap_Jp.szs",
+     "source": [
+      "gsys.bfres",
+      "acsCreateLA_GuideToNA_001A0_JpJa"
+     ],
+     "diffs": {
+      "edc93dabb39abfc52ff14c906334ea1d364f00df": "diff/user-settings/acsCreateLA_GuideToNA_001A0.edc93dab.xor.z"
+     }
+    }
+   ],
+   "regions": [
+    "USA",
+    "EUR"
+   ],
+   "how": "닌텐도 네트워크 ID 등록 안내(같은 그림): Miiverse 화면 소개: 모두의 활동 / 마이 메뉴 / 커뮤니티 / 메시지 / 알림 / 종료 / N분 전 / 그렇지! / 그렇지! 취소"
+  },
+  {
+   "id": "acstv-acsCreateLA_GuideToNA_001A1",
+   "master": "user-settings/acsCreateLA_GuideToNA_001A1.png",
+   "master_sha1": "54ddf984a864bd7a12d23745fc7b666180bdfff6",
+   "size": [
+    854,
+    480
+   ],
+   "file": "content/{R}/Model/AccountTvCap_{R}.szs",
+   "targets": [
+    [
+     "gsys.bfres",
+     "acsCreateLA_GuideToNA_001A1_{L}"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "00050010-10049000",
+     "file": "content/Jp/Model/AccountTvCap_Jp.szs",
+     "source": [
+      "gsys.bfres",
+      "acsCreateLA_GuideToNA_001A1_JpJa"
+     ],
+     "diffs": {
+      "d112182c8197514f7d61e65e3215040e910b0094": "diff/user-settings/acsCreateLA_GuideToNA_001A1.d112182c.xor.z"
+     }
+    }
+   ],
+   "how": "닌텐도 e숍 화면 소개: 닌텐도 e숍에 오신 것을 환영합니다! / 키워드 검색 / 처음으로 / 다운로드 번호 입력 / 랭킹 / 뉴스 / 메뉴 / 잔액: 0엔 / 찾기 / 종료 / 마리오 특집 / 루이지"
+  },
+  {
+   "id": "acstv-acsLinkingNavi_intro_002A1",
+   "master": "user-settings/acsCreateLA_GuideToNA_001A1.png",
+   "master_sha1": "54ddf984a864bd7a12d23745fc7b666180bdfff6",
+   "size": [
+    854,
+    480
+   ],
+   "file": "content/{R}/Model/AccountTvCap_{R}.szs",
+   "targets": [
+    [
+     "gsys.bfres",
+     "acsLinkingNavi_intro_002A1_{L}"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "00050010-10049000",
+     "file": "content/Jp/Model/AccountTvCap_Jp.szs",
+     "source": [
+      "gsys.bfres",
+      "acsCreateLA_GuideToNA_001A1_JpJa"
+     ],
+     "diffs": {
+      "d112182c8197514f7d61e65e3215040e910b0094": "diff/user-settings/acsCreateLA_GuideToNA_001A1.d112182c.xor.z"
+     }
+    }
+   ],
+   "regions": [
+    "USA",
+    "EUR"
+   ],
+   "how": "닌텐도 네트워크 ID 등록 안내(같은 그림): 닌텐도 e숍 화면 소개: 닌텐도 e숍에 오신 것을 환영합니다! / 키워드 검색 / 처음으로 / 다운로드 번호 입력 / 랭킹 / 뉴스 / 메뉴 / 잔액: 0엔 / 찾기 / 종료 / 마리오 특집 / 루이지"
+  },
+  {
+   "id": "acstv-acsCreateLA_GuideToNA_001A2",
+   "master": "user-settings/acsCreateLA_GuideToNA_001A2.png",
+   "master_sha1": "9c049b916c8b490f8312ae11ac4f0319938ccef6",
+   "size": [
+    854,
+    480
+   ],
+   "file": "content/{R}/Model/AccountTvCap_{R}.szs",
+   "targets": [
+    [
+     "gsys.bfres",
+     "acsCreateLA_GuideToNA_001A2_{L}"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "00050010-10049000",
+     "file": "content/Jp/Model/AccountTvCap_Jp.szs",
+     "source": [
+      "gsys.bfres",
+      "acsCreateLA_GuideToNA_001A2_JpJa"
+     ],
+     "diffs": {
+      "cd9a8b501846df3f21b4234c9ef93bfc33b44f4c": "diff/user-settings/acsCreateLA_GuideToNA_001A2.cd9a8b50.xor.z"
+     }
+    }
+   ],
+   "how": "Wii U Chat 화면 소개: 상대 이름 우라라(사진 위 손글씨 낙서는 유지)"
+  },
+  {
+   "id": "acstv-acsLinkingNavi_intro_002A2",
+   "master": "user-settings/acsCreateLA_GuideToNA_001A2.png",
+   "master_sha1": "9c049b916c8b490f8312ae11ac4f0319938ccef6",
+   "size": [
+    854,
+    480
+   ],
+   "file": "content/{R}/Model/AccountTvCap_{R}.szs",
+   "targets": [
+    [
+     "gsys.bfres",
+     "acsLinkingNavi_intro_002A2_{L}"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "00050010-10049000",
+     "file": "content/Jp/Model/AccountTvCap_Jp.szs",
+     "source": [
+      "gsys.bfres",
+      "acsCreateLA_GuideToNA_001A2_JpJa"
+     ],
+     "diffs": {
+      "cd9a8b501846df3f21b4234c9ef93bfc33b44f4c": "diff/user-settings/acsCreateLA_GuideToNA_001A2.cd9a8b50.xor.z"
+     }
+    }
+   ],
+   "regions": [
+    "USA",
+    "EUR"
+   ],
+   "how": "닌텐도 네트워크 ID 등록 안내(같은 그림): Wii U Chat 화면 소개: 상대 이름 우라라(사진 위 손글씨 낙서는 유지)"
+  },
+  {
+   "id": "acstv-acsCreateLA_GuideToNA_001A3",
+   "master": "user-settings/acsCreateLA_GuideToNA_001A3.png",
+   "master_sha1": "59d02781bfe458d7dde5828601390a4244496850",
+   "size": [
+    854,
+    480
+   ],
+   "file": "content/{R}/Model/AccountTvCap_{R}.szs",
+   "targets": [
+    [
+     "gsys.bfres",
+     "acsCreateLA_GuideToNA_001A3_{L}"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "00050010-10049000",
+     "file": "content/Jp/Model/AccountTvCap_Jp.szs",
+     "source": [
+      "gsys.bfres",
+      "acsCreateLA_GuideToNA_001A3_JpJa"
+     ],
+     "diffs": {
+      "a353365ae7ae24255457cfc77fa820203c49159f": "diff/user-settings/acsCreateLA_GuideToNA_001A3.a353365a.xor.z"
+     }
+    }
+   ],
+   "how": "친구 목록 화면 소개: 친구 목록 / 온라인 / 마이 / 아키라 / 친구 요청이 도착했습니다! / 1건 / 온라인 친구: 1명 / 임시 등록 중인 유저입니다. / 함께 플레이한 유저 / 친구 등록"
+  },
+  {
+   "id": "acstv-acsLinkingNavi_intro_002A3",
+   "master": "user-settings/acsCreateLA_GuideToNA_001A3.png",
+   "master_sha1": "59d02781bfe458d7dde5828601390a4244496850",
+   "size": [
+    854,
+    480
+   ],
+   "file": "content/{R}/Model/AccountTvCap_{R}.szs",
+   "targets": [
+    [
+     "gsys.bfres",
+     "acsLinkingNavi_intro_002A3_{L}"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "00050010-10049000",
+     "file": "content/Jp/Model/AccountTvCap_Jp.szs",
+     "source": [
+      "gsys.bfres",
+      "acsCreateLA_GuideToNA_001A3_JpJa"
+     ],
+     "diffs": {
+      "a353365ae7ae24255457cfc77fa820203c49159f": "diff/user-settings/acsCreateLA_GuideToNA_001A3.a353365a.xor.z"
+     }
+    }
+   ],
+   "regions": [
+    "USA",
+    "EUR"
+   ],
+   "how": "닌텐도 네트워크 ID 등록 안내(같은 그림): 친구 목록 화면 소개: 친구 목록 / 온라인 / 마이 / 아키라 / 친구 요청이 도착했습니다! / 1건 / 온라인 친구: 1명 / 임시 등록 중인 유저입니다. / 함께 플레이한 유저 / 친구 등록"
+  },
+  {
+   "id": "acstv-acsCreateNA_birthday_001A0",
+   "master": "user-settings/acsCreateNA_birthday_001A0.png",
+   "master_sha1": "bb085a7e74888f57df105552a94a79a7eb2c29f7",
+   "size": [
+    854,
+    480
+   ],
+   "file": "content/{R}/Model/AccountTvCap_{R}.szs",
+   "targets": [
+    [
+     "gsys.bfres",
+     "acsCreateNA_birthday_001A0_{L}"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "00050010-10049000",
+     "file": "content/Jp/Model/AccountTvCap_Jp.szs",
+     "source": [
+      "gsys.bfres",
+      "acsCreateNA_birthday_001A0_JpJa"
+     ],
+     "diffs": {
+      "e4436008bbdd0ceea61c505cee97cabfb57cc890": "diff/user-settings/acsCreateNA_birthday_001A0.e4436008.xor.z"
+     }
+    }
+   ],
+   "how": "생년월일 / 년 / 월 / 일 / 다음, 왼쪽 아래 '종료'는 본체 설정 Cemu 캡처의 글자"
+  },
+  {
+   "id": "acstv-acsCreateNA_country_001A0",
+   "master": "user-settings/acsCreateNA_country_001A0.png",
+   "master_sha1": "bab57adcd7463bd66036d6925902ec901d715f92",
+   "size": [
+    854,
+    480
+   ],
+   "file": "content/{R}/Model/AccountTvCap_{R}.szs",
+   "targets": [
+    [
+     "gsys.bfres",
+     "acsCreateNA_country_001A0_{L}"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "00050010-10049000",
+     "file": "content/Jp/Model/AccountTvCap_Jp.szs",
+     "source": [
+      "gsys.bfres",
+      "acsCreateNA_country_001A0_JpJa"
+     ],
+     "diffs": {
+      "7ae2ac46a375073e70c3785361823d6b3cef6945": "diff/user-settings/acsCreateNA_country_001A0.7ae2ac46.xor.z"
+     }
+    }
+   ],
+   "how": "거주 중인 지역 / 설정 안 함 / 도쿄도 / 홋카이도, '뒤로'는 본체 설정 Cemu 캡처의 글자"
+  },
+  {
+   "id": "acstv-acsCreateNA_timezone_001A0",
+   "master": "user-settings/acsCreateNA_timezone_001A0.png",
+   "master_sha1": "dc7506fdd4834324d69e3b00cc245391559630f8",
+   "size": [
+    854,
+    480
+   ],
+   "file": "content/{R}/Model/AccountTvCap_{R}.szs",
+   "targets": [
+    [
+     "gsys.bfres",
+     "acsCreateNA_timezone_001A0_{L}"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "00050010-10049000",
+     "file": "content/Jp/Model/AccountTvCap_Jp.szs",
+     "source": [
+      "gsys.bfres",
+      "acsCreateNA_timezone_001A0_JpJa"
+     ],
+     "diffs": {
+      "df51ffb2f5cd544910fd712e7f0c788b60931d55": "diff/user-settings/acsCreateNA_timezone_001A0.df51ffb2.xor.z"
+     }
+    }
+   ],
+   "how": "거주 중인 지역 / 선택 안 함 / 도쿄도 / 홋카이도, '뒤로'는 본체 설정 Cemu 캡처의 글자"
+  },
+  {
+   "id": "acstv-acsCreate_menu_001A0",
+   "master": "user-settings/acsCreate_menu_001A0.png",
+   "master_sha1": "d9635c7fffe0774ae7085ccc30515cc4a6b1206f",
+   "size": [
+    854,
+    480
+   ],
+   "file": "content/{R}/Model/AccountTvCap_{R}.szs",
+   "targets": [
+    [
+     "gsys.bfres",
+     "acsCreate_menu_001A0_{L}"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "00050010-10049000",
+     "file": "content/Jp/Model/AccountTvCap_Jp.szs",
+     "source": [
+      "gsys.bfres",
+      "acsCreate_menu_001A0_JpJa"
+     ],
+     "diffs": {
+      "381422dadd331b0df3c72d3ff5a4e52f7e52cba9": "diff/user-settings/acsCreate_menu_001A0.381422da.xor.z"
+     }
+    }
+   ],
+   "how": "본체에 유저를 추가합니다. / 새 유저 추가하기 / 보유 중인 닌텐도 네트워크 ID를 사용하여 추가하기, '종료'는 Cemu 캡처"
+  },
+  {
+   "id": "acstv-acsCreate_sys1_001A0",
+   "master": "user-settings/acsCreate_sys1_001A0.png",
+   "master_sha1": "24114b01010d8d8cbfa4fcb8cb1780574f38ccf3",
+   "size": [
+    854,
+    480
+   ],
+   "file": "content/{R}/Model/AccountTvCap_{R}.szs",
+   "targets": [
+    [
+     "gsys.bfres",
+     "acsCreate_sys1_001A0_{L}"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "00050010-10049000",
+     "file": "content/Jp/Model/AccountTvCap_Jp.szs",
+     "source": [
+      "gsys.bfres",
+      "acsCreate_sys1_001A0_JpJa"
+     ],
+     "diffs": {
+      "c3a4eef9148db470a741b29d07d25f2f28d30e79": "diff/user-settings/acsCreate_sys1_001A0.c3a4eef9.xor.z"
+     }
+    }
+   ],
+   "how": "본체에 새 유저를 추가합니다. / 다음"
+  },
+  {
+   "id": "acstv-acsSetting_LAmenu_001A0",
+   "master": "user-settings/acsSetting_LAmenu_001A0.png",
+   "master_sha1": "31ce776ee67c068df74b2fb71cc4fa6833122656",
+   "size": [
+    854,
+    480
+   ],
+   "file": "content/{R}/Model/AccountTvCap_{R}.szs",
+   "targets": [
+    [
+     "gsys.bfres",
+     "acsSetting_LAmenu_001A0_{L}"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "00050010-10049000",
+     "file": "content/Jp/Model/AccountTvCap_Jp.szs",
+     "source": [
+      "gsys.bfres",
+      "acsSetting_LAmenu_001A0_JpJa"
+     ],
+     "diffs": {
+      "846ee49e7691e179314a391f91926e5dd8b12a7c": "diff/user-settings/acsSetting_LAmenu_001A0.846ee49e.xor.z"
+     }
+    }
+   ],
+   "how": "유저 정보 확인/변경 / 닌텐도 네트워크 ID 등록 / 유저의 Mii 변경하기 / 유저 자동 선택하기 / 마이, '종료'는 Cemu 캡처"
+  },
+  {
+   "id": "acstv-acsSetting_LAnet_003A0",
+   "master": "user-settings/acsSetting_LAnet_003A0.png",
+   "master_sha1": "5a02de26cf07a7b756f6c22633dbea57a936627c",
+   "size": [
+    854,
+    480
+   ],
+   "file": "content/{R}/Model/AccountTvCap_{R}.szs",
+   "targets": [
+    [
+     "gsys.bfres",
+     "acsSetting_LAnet_003A0_{L}"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "00050010-10049000",
+     "file": "content/Jp/Model/AccountTvCap_Jp.szs",
+     "source": [
+      "gsys.bfres",
+      "acsSetting_LAnet_003A0_JpJa"
+     ],
+     "diffs": {
+      "15ab97eac1b9c44f8583babed87a56f77948fba4": "diff/user-settings/acsSetting_LAnet_003A0.15ab97ea.xor.z"
+     }
+    }
+   ],
+   "how": "이 유저에게 닌텐도 네트워크 ID를 등록합니다. / 새 ID 만들기 / 보유 중인 ID 등록하기, '뒤로'는 Cemu 캡처"
+  },
+  {
+   "id": "acstv-acsSetting_NAmenu_001A0",
+   "master": "user-settings/acsSetting_NAmenu_001A0.png",
+   "master_sha1": "8bb7b2fa7ce2c0534adbf1cd02658e23c0a6e170",
+   "size": [
+    854,
+    480
+   ],
+   "file": "content/{R}/Model/AccountTvCap_{R}.szs",
+   "targets": [
+    [
+     "gsys.bfres",
+     "acsSetting_NAmenu_001A0_{L}"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "00050010-10049000",
+     "file": "content/Jp/Model/AccountTvCap_Jp.szs",
+     "source": [
+      "gsys.bfres",
+      "acsSetting_NAmenu_001A0_JpJa"
+     ],
+     "diffs": {
+      "56e937ef70c201a142d287299ea2b4a798bf9b23": "diff/user-settings/acsSetting_NAmenu_001A0.56e937ef.xor.z"
+     }
+    }
+   ],
+   "how": "유저 정보 확인/변경 / 닌텐도 네트워크 ID 설정 변경하기 / 유저 선택 설정 변경하기 (비밀번호 변경은 여기에서) / 유저의 Mii 변경하기 / 네트워크 이용 약관 확인 / 유저 정보를 닌텐도에 송신하기, '종료'는 Cemu 캡처"
+  },
+  {
+   "id": "acstv-acsSetting_passMenu_001A0",
+   "master": "user-settings/acsSetting_passMenu_001A0.png",
+   "master_sha1": "4df2e6f9833f8025c410f09eb9ecf0d61d1de9b4",
+   "size": [
+    854,
+    480
+   ],
+   "file": "content/{R}/Model/AccountTvCap_{R}.szs",
+   "targets": [
+    [
+     "gsys.bfres",
+     "acsSetting_passMenu_001A0_{L}"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "00050010-10049000",
+     "file": "content/Jp/Model/AccountTvCap_Jp.szs",
+     "source": [
+      "gsys.bfres",
+      "acsSetting_passMenu_001A0_JpJa"
+     ],
+     "diffs": {
+      "70749726f863e74b1fd6cee461a635464a489a48": "diff/user-settings/acsSetting_passMenu_001A0.70749726.xor.z"
+     }
+    }
+   ],
+   "how": "유저 정보 확인/변경 / 비밀번호 변경 / 비밀번호 입력/유저 자동 선택 설정하기 / 마이, '뒤로'는 Cemu 캡처"
+  },
+  {
+   "id": "acsnavi-acsCreateLA_GuideToNA_003",
+   "master": "user-settings/acsCreateLA_GuideToNA_003.png",
+   "master_sha1": "740f607283fe1b77401a168a77501ecc84432663",
+   "size": [
+    820,
+    300
+   ],
+   "file": "content/Common/Package/Acs2.pack",
+   "targets": [
+    [
+     "Common/Model/AcsNavi.szs",
+     "gsys.bfres",
+     "acsCreateLA_GuideToNA_003_JpJa"
+    ],
+    [
+     "Common/Model/AcsNavi.szs",
+     "gsys.bfres",
+     "acsCreateLA_GuideToNA_003_UsEn"
+    ],
+    [
+     "Common/Model/AcsNavi.szs",
+     "gsys.bfres",
+     "acsCreateLA_GuideToNA_003_UsFr"
+    ],
+    [
+     "Common/Model/AcsNavi.szs",
+     "gsys.bfres",
+     "acsCreateLA_GuideToNA_003_UsSp"
+    ],
+    [
+     "Common/Model/AcsNavi.szs",
+     "gsys.bfres",
+     "acsCreateLA_GuideToNA_003_UsPo"
+    ],
+    [
+     "Common/Model/AcsNavi.szs",
+     "gsys.bfres",
+     "acsCreateLA_GuideToNA_003_EuEn"
+    ],
+    [
+     "Common/Model/AcsNavi.szs",
+     "gsys.bfres",
+     "acsCreateLA_GuideToNA_003_EuFr"
+    ],
+    [
+     "Common/Model/AcsNavi.szs",
+     "gsys.bfres",
+     "acsCreateLA_GuideToNA_003_EuGe"
+    ],
+    [
+     "Common/Model/AcsNavi.szs",
+     "gsys.bfres",
+     "acsCreateLA_GuideToNA_003_EuIt"
+    ],
+    [
+     "Common/Model/AcsNavi.szs",
+     "gsys.bfres",
+     "acsCreateLA_GuideToNA_003_EuSp"
+    ],
+    [
+     "Common/Model/AcsNavi.szs",
+     "gsys.bfres",
+     "acsCreateLA_GuideToNA_003_EuPo"
+    ],
+    [
+     "Common/Model/AcsNavi.szs",
+     "gsys.bfres",
+     "acsCreateLA_GuideToNA_003_EuDu"
+    ],
+    [
+     "Common/Model/AcsNavi.szs",
+     "gsys.bfres",
+     "acsCreateLA_GuideToNA_003_EuRu"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "00050010-10040000",
+     "file": "content/Common/Package/Acs2.pack",
+     "source": [
+      "Common/Model/AcsNavi.szs",
+      "gsys.bfres",
+      "acsCreateLA_GuideToNA_003_JpJa"
+     ],
+     "diffs": {
+      "5072be12cbb3c9f52c598cfb3d4741b55ef3090f": "diff/user-settings/acsCreateLA_GuideToNA_003.5072be12.xor.z"
+     }
+    }
+   ],
+   "regions": [
+    "USA",
+    "EUR"
+   ],
+   "how": "Wii U 메뉴 유저 설정 화면: 유저 설정 / 닉네임 / 마이 / 닌텐도 네트워크 ID / 미등록 / 유저 전환 / 닌텐도 네트워크 ID 등록 / Mii 변경"
+  },
+  {
+   "id": "acsnavi-acsLinkCheckNavi_guide_005",
+   "master": "user-settings/acsLinkCheckNavi_guide_005.png",
+   "master_sha1": "1c57f15e0276da84ac0cd20aafca5aa825adb393",
+   "size": [
+    970,
+    230
+   ],
+   "file": "content/Common/Package/Acs2.pack",
+   "targets": [
+    [
+     "Common/Model/AcsNavi.szs",
+     "gsys.bfres",
+     "acsLinkCheckNavi_guide_005_JpJa"
+    ],
+    [
+     "Common/Model/AcsNavi.szs",
+     "gsys.bfres",
+     "acsLinkCheckNavi_guide_005_UsEn"
+    ],
+    [
+     "Common/Model/AcsNavi.szs",
+     "gsys.bfres",
+     "acsLinkCheckNavi_guide_005_UsFr"
+    ],
+    [
+     "Common/Model/AcsNavi.szs",
+     "gsys.bfres",
+     "acsLinkCheckNavi_guide_005_UsSp"
+    ],
+    [
+     "Common/Model/AcsNavi.szs",
+     "gsys.bfres",
+     "acsLinkCheckNavi_guide_005_UsPo"
+    ],
+    [
+     "Common/Model/AcsNavi.szs",
+     "gsys.bfres",
+     "acsLinkCheckNavi_guide_005_EuEn"
+    ],
+    [
+     "Common/Model/AcsNavi.szs",
+     "gsys.bfres",
+     "acsLinkCheckNavi_guide_005_EuFr"
+    ],
+    [
+     "Common/Model/AcsNavi.szs",
+     "gsys.bfres",
+     "acsLinkCheckNavi_guide_005_EuGe"
+    ],
+    [
+     "Common/Model/AcsNavi.szs",
+     "gsys.bfres",
+     "acsLinkCheckNavi_guide_005_EuIt"
+    ],
+    [
+     "Common/Model/AcsNavi.szs",
+     "gsys.bfres",
+     "acsLinkCheckNavi_guide_005_EuSp"
+    ],
+    [
+     "Common/Model/AcsNavi.szs",
+     "gsys.bfres",
+     "acsLinkCheckNavi_guide_005_EuPo"
+    ],
+    [
+     "Common/Model/AcsNavi.szs",
+     "gsys.bfres",
+     "acsLinkCheckNavi_guide_005_EuDu"
+    ],
+    [
+     "Common/Model/AcsNavi.szs",
+     "gsys.bfres",
+     "acsLinkCheckNavi_guide_005_EuRu"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "00050010-10040000",
+     "file": "content/Common/Package/Acs2.pack",
+     "source": [
+      "Common/Model/AcsNavi.szs",
+      "gsys.bfres",
+      "acsLinkCheckNavi_guide_005_JpJa"
+     ],
+     "diffs": {
+      "6728e2e565d2c35239b7b067d36c258a3b57973f": "diff/user-settings/acsLinkCheckNavi_guide_005.6728e2e5.xor.z"
+     }
+    }
+   ],
+   "regions": [
+    "USA",
+    "EUR"
+   ],
+   "how": "닌텐도 3DS 본체 설정 아래 화면: 한국판 3DS 실제 화면(Azahar — 설정 첫 화면의 '닌텐도 네트워크 ID 설정' 버튼은 Pretendo용 3DS 한국어 패치)의 글자를 같은 크기로 옮겨 씀: 닌텐도 네트워크 ID 설정 / 인터넷 설정 / 청소년 보호 기능 / 데이터 관리 / 기타 설정 / 종료"
+  },
+  {
+   "id": "acsnavi-acsLinkCheckNavi_guide_006",
+   "master": "user-settings/acsLinkCheckNavi_guide_006.png",
+   "master_sha1": "2d5a8d2d9df5df1286fd2a7093875c05e90118b6",
+   "size": [
+    970,
+    230
+   ],
+   "file": "content/Common/Package/Acs2.pack",
+   "targets": [
+    [
+     "Common/Model/AcsNavi.szs",
+     "gsys.bfres",
+     "acsLinkCheckNavi_guide_006_JpJa"
+    ],
+    [
+     "Common/Model/AcsNavi.szs",
+     "gsys.bfres",
+     "acsLinkCheckNavi_guide_006_UsEn"
+    ],
+    [
+     "Common/Model/AcsNavi.szs",
+     "gsys.bfres",
+     "acsLinkCheckNavi_guide_006_UsFr"
+    ],
+    [
+     "Common/Model/AcsNavi.szs",
+     "gsys.bfres",
+     "acsLinkCheckNavi_guide_006_UsSp"
+    ],
+    [
+     "Common/Model/AcsNavi.szs",
+     "gsys.bfres",
+     "acsLinkCheckNavi_guide_006_UsPo"
+    ],
+    [
+     "Common/Model/AcsNavi.szs",
+     "gsys.bfres",
+     "acsLinkCheckNavi_guide_006_EuEn"
+    ],
+    [
+     "Common/Model/AcsNavi.szs",
+     "gsys.bfres",
+     "acsLinkCheckNavi_guide_006_EuFr"
+    ],
+    [
+     "Common/Model/AcsNavi.szs",
+     "gsys.bfres",
+     "acsLinkCheckNavi_guide_006_EuGe"
+    ],
+    [
+     "Common/Model/AcsNavi.szs",
+     "gsys.bfres",
+     "acsLinkCheckNavi_guide_006_EuIt"
+    ],
+    [
+     "Common/Model/AcsNavi.szs",
+     "gsys.bfres",
+     "acsLinkCheckNavi_guide_006_EuSp"
+    ],
+    [
+     "Common/Model/AcsNavi.szs",
+     "gsys.bfres",
+     "acsLinkCheckNavi_guide_006_EuPo"
+    ],
+    [
+     "Common/Model/AcsNavi.szs",
+     "gsys.bfres",
+     "acsLinkCheckNavi_guide_006_EuDu"
+    ],
+    [
+     "Common/Model/AcsNavi.szs",
+     "gsys.bfres",
+     "acsLinkCheckNavi_guide_006_EuRu"
+    ]
+   ],
+   "bases": [
+    {
+     "title": "00050010-10040000",
+     "file": "content/Common/Package/Acs2.pack",
+     "source": [
+      "Common/Model/AcsNavi.szs",
+      "gsys.bfres",
+      "acsLinkCheckNavi_guide_006_JpJa"
+     ],
+     "diffs": {
+      "d0a532e8f584bd7f39b14f3c9fc0942ef841bf86": "diff/user-settings/acsLinkCheckNavi_guide_006.d0a532e8.xor.z"
+     }
+    }
+   ],
+   "regions": [
+    "USA",
+    "EUR"
+   ],
+   "how": "닌텐도 3DS 닌텐도 네트워크 ID 설정 위 화면(한국판 3DS에 없는 앱이라 CafeKr로 다시 씀, 문구는 Pretendo용 3DS 한국어 한국어 번역과 같게): 인터넷 / 10/10(일) / 닌텐도 네트워크 ID 설정 / 마이 / 로그인하려면 닌텐도 네트워크 ID의 비밀번호를 입력해 주십시오."
+  }
+ ]
+}

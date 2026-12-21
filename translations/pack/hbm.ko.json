@@ -1,0 +1,1128 @@
+{
+ "source": "v2 clean-room translation from Japanese",
+ "strings": {
+  "LayoutMessage.sarc/Body/Common/AppLaunch/AppLaunchDrc/AppLaunchDrc.msbt": {
+   "T00_Distributed": {
+    "ko": "Distributed by",
+    "status": "v2"
+   },
+   "T00_Licensed": {
+    "ko": "Licensed by",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/Dialog/DAppMiiInfoText2Btn/DAppMiiInfoText2Btn.msbt": {
+   "@T00_PG00": {
+    "ko": "친구로부터의 착신입니다!\n{0:2:0050}{0:3:0000}｢응답｣을 선택하면 화상 통화를 시작합니다.{0:3:ffff}{0:2:0064}",
+    "status": "v2"
+   },
+   "@T04": {
+    "ko": "{2:9:00000000}",
+    "status": "v2"
+   },
+   "LBtnDialogL_T00": {
+    "ko": "취소",
+    "status": "v2"
+   },
+   "LBtnDialogR_T00": {
+    "ko": "응답",
+    "status": "v2"
+   },
+   "T_BtnToProf": {
+    "ko": "문제가 있습니까?",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/Dialog/DIconTitleText2Btn/DIconTitleText2Btn.msbt": {
+   "LBtnDialogL_T00": {
+    "ko": "아니요",
+    "status": "v2"
+   },
+   "LBtnDialogR_T00": {
+    "ko": "예",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/Dialog/DPictText2Btn/DPictText2Btn.msbt": {
+   "LBtnDialogL_T00": {
+    "ko": "아니요",
+    "status": "v2"
+   },
+   "LBtnDialogR_T00": {
+    "ko": "예",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/Dialog/DPictText2Btn/DPictText2Btn_02.msbt": {
+   "LBtnDialogL_T00": {
+    "ko": "뒤로",
+    "status": "v2"
+   },
+   "LBtnDialogR_T00": {
+    "ko": "Wii U 메뉴로",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/Dialog/DPictTextBtn/DPictTextBtn.msbt": {
+   "LBtnDialog_T00": {
+    "ko": "OK",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/Dialog/DPictTextBtn/DPictTextBtn_01.msbt": {
+   "LBtnDialog_T00": {
+    "ko": "종료",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/Dialog/DPictTitleText2Btn/DPictTitleText2Btn.msbt": {
+   "LBtnDialogL_T00": {
+    "ko": "그만두기",
+    "status": "v2"
+   },
+   "LBtnDialogR_T00": {
+    "ko": "시작",
+    "status": "v2"
+   },
+   "LDialogTitle_T00": {
+    "ko": "이 소프트웨어를 시작하시겠습니까?",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/Dialog/DText2Btn/DText2Btn.msbt": {
+   "LBtnDialogL_T00": {
+    "ko": "아니요",
+    "status": "v2"
+   },
+   "LBtnDialogR_T00": {
+    "ko": "예",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/Dialog/DText2Btn/DText2Btn_11.msbt": {
+   "LBtnDialogL_T01": {
+    "ko": "뒤로",
+    "status": "v2"
+   },
+   "LBtnDialogR_T01": {
+    "ko": "OK",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/Dialog/DText2Btn/DText2Btn_22.msbt": {
+   "LBtnDialogL_T00": {
+    "ko": "그만두기",
+    "status": "v2"
+   },
+   "LBtnDialogR_T00": {
+    "ko": "OK",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/Dialog/DText2Btn/DText2Btn_25.msbt": {
+   "LBtnDialogL_T00": {
+    "ko": "뒤로",
+    "status": "v2"
+   },
+   "LBtnDialogR_T00": {
+    "ko": "종료",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/Dialog/DText2Btn/DText2Btn_30.msbt": {
+   "LBtnDialogL_T00": {
+    "ko": "뒤로",
+    "status": "v2"
+   },
+   "LBtnDialogR_T00": {
+    "ko": "화면 OFF",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/Dialog/DText2Btn/DText2Btn_34.msbt": {
+   "LBtnDialogL_T00": {
+    "ko": "그만두기",
+    "status": "v2"
+   },
+   "LBtnDialogR_T00": {
+    "ko": "설정",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/Dialog/DText2Btn/DText2Btn_35.msbt": {
+   "LBtnDialogL_T00": {
+    "ko": "그만두기",
+    "status": "v2"
+   },
+   "LBtnDialogR_T00": {
+    "ko": "확인",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/Dialog/DText2Btn/DText2Btn_42.msbt": {
+   "LBtnDialogL_T00": {
+    "ko": "취소",
+    "status": "v2"
+   },
+   "LBtnDialogR_T00": {
+    "ko": "종료",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/Dialog/DText2Btn/DText2Btn_44.msbt": {
+   "LBtnDialogL_T00": {
+    "ko": "뒤로",
+    "status": "v2"
+   },
+   "LBtnDialogR_T00": {
+    "ko": "OK",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/Dialog/DText2Btn/DText2Btn_48.msbt": {
+   "LBtnDialogL_T00": {
+    "ko": "그만두기",
+    "status": "v2"
+   },
+   "LBtnDialogR_T00": {
+    "ko": "OK",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/Dialog/DText2Btn/DText2Btn_65.msbt": {
+   "LBtnDialogL_T00": {
+    "ko": "그만두기",
+    "status": "v2"
+   },
+   "LBtnDialogR_T00": {
+    "ko": "덮어쓰기",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/Dialog/DText2Btn/DText2Btn_67.msbt": {
+   "LBtnDialogL_T00": {
+    "ko": "그만두기",
+    "status": "v2"
+   },
+   "LBtnDialogR_T00": {
+    "ko": "등록",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/Dialog/DText2Btn/DText2Btn_84.msbt": {
+   "LBtnDialogL_T00": {
+    "ko": "뒤로",
+    "status": "v2"
+   },
+   "LBtnDialogR_T00": {
+    "ko": "Miiverse로",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/Dialog/DTextBtn/DTextBtn.msbt": {
+   "LBtnDialog_T00": {
+    "ko": "OK",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/Dialog/DTextBtn/DTextBtn_01.msbt": {
+   "LBtnDialog_T00": {
+    "ko": "다음",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/Dialog/DTextBtn/DTextBtn_03.msbt": {
+   "LBtnDialog_T00": {
+    "ko": "그만두기",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/Dialog/DTextScroll2Btn/DTextScroll2Btn.msbt": {
+   "LBtnDialogL_T00": {
+    "ko": "아니요",
+    "status": "v2"
+   },
+   "LBtnDialogR_T00": {
+    "ko": "예",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/Dialog/DTextScrollBtn/DTextScrollBtn.msbt": {
+   "LBtnDialog_T00": {
+    "ko": "OK",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/Dialog/DTextSubBtn2Btn/DTextSubBtn2Btn.msbt": {
+   "LBtnDialogL_T00": {
+    "ko": "그만두기",
+    "status": "v2"
+   },
+   "LBtnDialogR_T00": {
+    "ko": "다음",
+    "status": "v2"
+   },
+   "LBtnDialogSub_T00": {
+    "ko": "Wii 리모컨 등록",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/Dialog/DTextTandem2BtnClose/DTextTandem2BtnClose.msbt": {
+   "LBtnDialogClose_T00": {
+    "ko": "나중에",
+    "status": "v2"
+   },
+   "LBtnDialogL_T00": {
+    "ko": "메일 재송신",
+    "status": "v2"
+   },
+   "LBtnDialogR_T00": {
+    "ko": "확인 코드 입력",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/Dialog/DTextTandemWarningClose/DTextTandemWarningClose.msbt": {
+   "LBtnDialogClose_T00": {
+    "ko": "그만두기",
+    "status": "v2"
+   },
+   "LBtnDialogT_T00": {
+    "ko": "초기화",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/Dialog/DTitleText2Btn/DTitleText2Btn.msbt": {
+   "LBtnDialogL_T00": {
+    "ko": "아니요",
+    "status": "v2"
+   },
+   "LBtnDialogR_T00": {
+    "ko": "예",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/Dialog/DTitleText2Btn/DTitleText2Btn_01.msbt": {
+   "LBtnDialogL_T00": {
+    "ko": "뒤로",
+    "status": "v2"
+   },
+   "LBtnDialogR_T00": {
+    "ko": "다시 측정",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/Dialog/DTitleTextBtn/DTitleTextBtn.msbt": {
+   "LBtnDialog_T00": {
+    "ko": "OK",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/Dialog/DTitleTextScroll2Btn/DTitleTextScroll2Btn.msbt": {
+   "LBtnDialogL_T00": {
+    "ko": "아니요",
+    "status": "v2"
+   },
+   "LBtnDialogR_T00": {
+    "ko": "예",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/Dialog/DTitleTextScrollBtn/DTitleTextScrollBtn.msbt": {
+   "LBtnDialog_T00": {
+    "ko": "OK",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/HomeBtnMenu/HBMDRCSet/HBMDRCSet.msbt": {
+   "LBtnMinus_T00": {
+    "ko": "－",
+    "status": "v2"
+   },
+   "LBtnOFF_T00": {
+    "ko": "OFF",
+    "status": "v2"
+   },
+   "LBtnOFF_T01": {
+    "ko": "OFF",
+    "status": "v2"
+   },
+   "LBtnON_T00": {
+    "ko": "ON",
+    "status": "v2"
+   },
+   "LBtnON_T01": {
+    "ko": "ON",
+    "status": "v2"
+   },
+   "LBtnPlus_T00": {
+    "ko": "＋",
+    "status": "v2"
+   },
+   "T00": {
+    "ko": "화면 밝기",
+    "status": "v2"
+   },
+   "T01": {
+    "ko": "에너지 절약 모드",
+    "status": "v2"
+   },
+   "T03": {
+    "ko": "진동",
+    "status": "v2"
+   },
+   "Tittle_00": {
+    "ko": "Wii U GamePad 설정",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/HomeBtnMenu/HBMDRCSync/HBMDRCSync.msbt": {
+   "T00": {
+    "ko": "등록할 컨트롤러의 SYNC 버튼을 눌러 주십시오.\n\nWii U GamePad를 등록할 경우에는\n다시 Wii U 본체의 SYNC 버튼을 눌러 주십시오.",
+    "status": "v2"
+   },
+   "T01": {
+    "ko": "Wii U GamePad의 SYNC 버튼을 누르고\n아래의 4개 마크를 입력해 주십시오.",
+    "status": "v2"
+   },
+   "T02": {
+    "ko": "원래 화면으로 돌아가려면 Wii U 본체의 SYNC 버튼을 눌러 주십시오.",
+    "status": "v2"
+   },
+   "T03": {
+    "ko": "기다려 주십시오.",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/HomeBtnMenu/HBMInformationBoard/HBMInformationBoard.msbt": {
+   "@T00_PG00": {
+    "ko": "친구 요청이 도착했습니다.",
+    "status": "v2"
+   },
+   "@T00_PG01": {
+    "ko": "{2:9:00000000} 님이 온라인 상태가 되었습니다.",
+    "status": "v2"
+   },
+   "@T00_PG02": {
+    "ko": "친구 {1:2:0000000100000000}명이 온라인 상태입니다.",
+    "status": "v2"
+   },
+   "@T00_PG03": {
+    "ko": "다운로드에 실패한 데이터가 있습니다.",
+    "status": "v2"
+   },
+   "@T00_PG04": {
+    "ko": "설치가 완료된 데이터가 있습니다.",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/HomeBtnMenu/HBMMain/HBMMain.msbt": {
+   "@LBtn02_T01_PG02": {
+    "ko": "Wii U 메뉴",
+    "status": "v2"
+   },
+   "LBack_MenSus": {
+    "ko": "{0:2:0067}{0:2:0064} Wii U 메뉴로",
+    "status": "v2"
+   },
+   "LBack_T00": {
+    "ko": "{0:2:0067}{0:2:0064} 계속",
+    "status": "v2"
+   },
+   "LBtn02_T00": {
+    "ko": "소프트웨어 종료",
+    "status": "v2"
+   },
+   "LDownloadT00": {
+    "ko": "다운로드\n관리",
+    "status": "v2"
+   },
+   "LFriendT00": {
+    "ko": "친구 목록",
+    "status": "v2"
+   },
+   "LNotificationT00": {
+    "ko": "알림 목록",
+    "status": "v2"
+   },
+   "LOliveT00": {
+    "ko": "Miiverse",
+    "status": "v2"
+   },
+   "LRecipe_MenSus": {
+    "ko": "Wii U 본체 설명서",
+    "status": "v2"
+   },
+   "LRecipe_T00": {
+    "ko": "설명서",
+    "status": "v2"
+   },
+   "LSurfT00": {
+    "ko": "인터넷\n브라우저",
+    "status": "v2"
+   },
+   "LVinoT00": {
+    "ko": "Nintendo TVii",
+    "status": "v2"
+   },
+   "LWoodT00": {
+    "ko": "닌텐도\ne숍",
+    "status": "v2"
+   },
+   "T_Guide": {
+    "ko": "중단 중인 소프트웨어",
+    "status": "v2"
+   },
+   "T_GuideMenSus": {
+    "ko": "중단 중인 소프트웨어가 없습니다.",
+    "status": "v2"
+   },
+   "Text_00": {
+    "ko": "컨트롤러\n설정",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/HomeBtnMenu/HBMRemote/HBMRemote.msbt": {
+   "LBtnMinus_T00": {
+    "ko": "－",
+    "status": "v2"
+   },
+   "LBtnOFF_T00": {
+    "ko": "OFF",
+    "status": "v2"
+   },
+   "LBtnON_T00": {
+    "ko": "ON",
+    "status": "v2"
+   },
+   "LBtnPlus_T00": {
+    "ko": "＋",
+    "status": "v2"
+   },
+   "LChange_T00": {
+    "ko": "순서 변경",
+    "status": "v2"
+   },
+   "T01": {
+    "ko": "음량",
+    "status": "v2"
+   },
+   "T02": {
+    "ko": "진동",
+    "status": "v2"
+   },
+   "T03": {
+    "ko": "연결",
+    "status": "v2"
+   },
+   "Tittle_00": {
+    "ko": "Wii 리모컨 등 설정",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/HomeBtnMenu/HBMRemoteChange/HBMRemoteChange.msbt": {
+   "T00": {
+    "ko": "준비하고 있습니다.",
+    "status": "v2"
+   },
+   "T01": {
+    "ko": "1P부터 순서대로 컨트롤러의 를 눌러 주십시오.\n\n{0:2:0055}※본체에 등록되지 않은 컨트롤러는 사용할 수 없습니다.{0:2:0064}",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/HomeBtnMenu/HBMRemoteEntry/HBMRemoteEntry.msbt": {
+   "T00": {
+    "ko": "등록할 컨트롤러의\nSYNC 버튼을 눌러 주십시오.",
+    "status": "v2"
+   },
+   "T01": {
+    "ko": "등록했습니다.\n\n이어서 다른 컨트롤러를 등록하려면 등록할\n컨트롤러의 SYNC 버튼을 눌러 주십시오.",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/HomeBtnMenu/HBMSettingBG/HBMSettingBG.msbt": {
+   "@T00_PG00": {
+    "ko": " 뒤로",
+    "status": "v2"
+   },
+   "@T00_PG01": {
+    "ko": " 종료",
+    "status": "v2"
+   },
+   "@T00_PG02": {
+    "ko": " 그만두기",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/HomeBtnMenu/HBMSettingSelect/HBMSettingSelect.msbt": {
+   "LBtnBasicCornerLB_T00": {
+    "ko": " 뒤로",
+    "status": "v2"
+   },
+   "LDrcSet_T00": {
+    "ko": "설정 변경",
+    "status": "v2"
+   },
+   "LDspOff_T00": {
+    "ko": "화면 OFF",
+    "status": "v2"
+   },
+   "LRegistration_T00": {
+    "ko": "등록",
+    "status": "v2"
+   },
+   "LRmtSet_T00": {
+    "ko": "설정 변경",
+    "status": "v2"
+   },
+   "Tittle_00": {
+    "ko": "Wii U GamePad",
+    "status": "v2"
+   },
+   "Tittle_01": {
+    "ko": "Wii 리모컨 등",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/Inf/InfBalloon/InfBalloon.msbt": {
+   "T01": {
+    "ko": "Miiverse로",
+    "status": "v2"
+   },
+   "T02": {
+    "ko": "닌텐도 e숍으로",
+    "status": "v2"
+   },
+   "T03": {
+    "ko": "인터넷 브라우저로",
+    "status": "v2"
+   },
+   "T04": {
+    "ko": "Nintendo TVii로",
+    "status": "v2"
+   },
+   "T05": {
+    "ko": "소프트웨어 시작",
+    "status": "v2"
+   },
+   "T06": {
+    "ko": "Mii 스튜디오에 저장",
+    "status": "v2"
+   },
+   "T07": {
+    "ko": "이 소프트웨어의 알림을 수신하지 않기",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Body/Common/Inf/InfTop/InfTop.msbt": {
+   "T00": {
+    "ko": "알림 목록",
+    "status": "v2"
+   },
+   "T01": {
+    "ko": "미확인 건수",
+    "status": "v2"
+   }
+  },
+  "LayoutMessage.sarc/Parts/Common/DateTimeParts/DateTimeParts/DateTimeParts.msbt": {
+   "T00": {
+    "ko": "{0:1:0000}{3:1:}/{3:2:}{0:2:004b} {0:2:0064}{0:1:ffff}{0:2:004b}({3:3:}){0:2:0064}",
+    "status": "v2"
+   },
+   "T01": {
+    "ko": "{0:1:0000}{3:4:}{0:1:ffff}",
+    "status": "v2"
+   },
+   "T02": {
+    "ko": ":",
+    "status": "v2"
+   },
+   "T03": {
+    "ko": "{3:5:}",
+    "status": "v2"
+   }
+  },
+  "SceneMessage.sarc/CommonScene/AppStartDialog.msbt": {
+   "appStart_DRCcheck_001": {
+    "ko": "여기서부터의 조작에는\nWii U GamePad가 필요합니다.\n\nGamePad의 전원을 켜 주십시오.",
+    "status": "v2"
+   },
+   "appStart_LaunchError_001": {
+    "ko": "소프트웨어를 시작하지 못했습니다.",
+    "status": "v2"
+   },
+   "appStart_account_001": {
+    "ko": "이 소프트웨어를 사용하려면\n닌텐도 네트워크 ID\n등록이 필요합니다.\n\n지금 등록하시겠습니까?",
+    "status": "v2"
+   },
+   "appStart_account_002": {
+    "ko": "네트워크 서비스를\n이용할 수 없는 상태이므로\n소프트웨어를 시작할 수 없습니다.",
+    "status": "v2"
+   },
+   "appStart_account_003": {
+    "ko": "네트워크 서비스를\n이용할 수 없는 상태이므로\n일부 기능을 사용할 수 없습니다.\n\n이대로 소프트웨어를 시작하시겠습니까?",
+    "status": "v2"
+   },
+   "appStart_bootTexBrokenDisc_001": {
+    "ko": "소프트웨어를 시작하지 못했습니다.\n\n본체의 전원을 끄고\n다시 시도해 주십시오.",
+    "status": "v2"
+   },
+   "appStart_bootTexBroken_001": {
+    "ko": "소프트웨어의 데이터에 이상이 있습니다.\n\n본체의 전원을 다시 켠 후\n본체 설정의 ｢데이터 관리｣에서\n이 소프트웨어의 데이터(추가 콘텐츠와\n저장 데이터 제외)를 삭제해 주십시오.\n{0:3:0000}{0:2:0050}삭제한 소프트웨어는 닌텐도 e숍에서\n무료로 다시 다운로드할 수 있습니다.{0:2:0064}{0:3:ffff}",
+    "status": "v2"
+   },
+   "appStart_caffeineError_001": {
+    "ko": "소프트웨어를 시작하지 못했습니다.",
+    "status": "v2"
+   },
+   "appStart_caffeineError_002": {
+    "ko": "Wii U 메뉴로 이동합니다.",
+    "status": "v2"
+   },
+   "appStart_discupError_001": {
+    "ko": "에러가 발생했습니다.\n\n다시 시도해 주십시오.",
+    "status": "v2"
+   },
+   "appStart_discup_001": {
+    "ko": "이 소프트웨어를 사용하려면\n본체 업데이트가 필요합니다.",
+    "status": "v2"
+   },
+   "appStart_discup_002": {
+    "ko": "업데이트를 준비하고 있습니다.\n{0:3:0000}{0:2:0050}자동 전원 OFF 기능이 일시적으로 해제되어 있습니다.{0:2:0064}{0:3:ffff}",
+    "status": "v2"
+   },
+   "appStart_errorNandFull_001": {
+    "ko": "이 소프트웨어를 사용하려면\n본체 저장 메모리에\n{1:3:0000270f00000000}MB의 빈 용량이 필요합니다.\n\n본체 설정의 ｢데이터 관리｣에서\n데이터를 정리해 주십시오.",
+    "status": "v2"
+   },
+   "appStart_errorUsbFull_001": {
+    "ko": "이 소프트웨어를 사용하려면\nUSB 저장 장치에\n{1:3:0000270f00000000}MB의 빈 용량이 필요합니다.\n\n본체 설정의 ｢데이터 관리｣에서\n데이터를 정리해 주십시오.",
+    "status": "v2"
+   },
+   "appStart_network_001": {
+    "ko": "이 소프트웨어를 사용하려면\n인터넷 접속이 필요합니다.\n\n접속 설정을 하시겠습니까?",
+    "status": "v2"
+   },
+   "appStart_preparing_001": {
+    "ko": "준비하고 있습니다.",
+    "status": "v2"
+   },
+   "appStart_pushRating_001": {
+    "ko": "다음 내용을 확인해 주십시오.",
+    "status": "v2"
+   },
+   "appStart_returnToMenu_001": {
+    "ko": "Wii U 메뉴로 이동합니다.",
+    "status": "v2"
+   },
+   "appStart_titleBroken_001": {
+    "ko": "소프트웨어의 데이터에 이상이 있습니다.\n\n본체 설정의 ｢데이터 관리｣에서\n이 소프트웨어의 데이터(추가 콘텐츠와\n저장 데이터 제외)를 삭제해 주십시오.\n{0:3:0000}{0:2:0050}삭제한 소프트웨어는 닌텐도 e숍에서\n무료로 다시 다운로드할 수 있습니다.{0:2:0064}{0:3:ffff}",
+    "status": "v2"
+   },
+   "appStart_waitScan_001": {
+    "ko": "소프트웨어를 시작합니다.\n잠시 기다려 주십시오.",
+    "status": "v2"
+   },
+   "menu_wagonUStart_001": {
+    "ko": "여기서부터의 조작에는\nWii U GamePad가 필요합니다.\n\nGamePad의 전원을 켜 주십시오.",
+    "status": "v2"
+   }
+  },
+  "SceneMessage.sarc/CommonScene/MiiSaveDialog.msbt": {
+   "MiiSave_DBFullError_001": {
+    "ko": "Mii 스튜디오에 빈 자리가 없습니다.\n\nMii를 삭제한 후\n다시 시도해 주십시오.",
+    "status": "v2"
+   },
+   "MiiSave_Done_001": {
+    "ko": "Mii 스튜디오에\nMii를 저장했습니다.",
+    "status": "v2"
+   },
+   "MiiSave_RegistError": {
+    "ko": "Mii를 저장하지 못했습니다.",
+    "status": "v2"
+   },
+   "MiiSave_Wait": {
+    "ko": "저장하고 있습니다.",
+    "status": "v2"
+   },
+   "MiiSave_accountMiiError_001": {
+    "ko": "이 Mii는\n이미 저장되어 있습니다.",
+    "status": "v2"
+   },
+   "MiiSave_confirm_001": {
+    "ko": "Mii 스튜디오에 저장하시겠습니까?",
+    "status": "v2"
+   },
+   "MiiSave_overWrite_001": {
+    "ko": "이 Mii는\n이미 저장되어 있습니다.\n덮어쓰시겠습니까?",
+    "status": "v2"
+   },
+   "MiiSave_prohibitedError_001": {
+    "ko": "이 Mii는 저장할 수 없습니다.",
+    "status": "v2"
+   }
+  },
+  "SceneMessage.sarc/CommonScene/PinCodeUnlock.msbt": {
+   "PinCodeUnlock_AcsCreate": {
+    "ko": "청소년 보호 기능으로\n제한되어 있습니다.\n\n비밀번호를 입력해 주십시오.",
+    "status": "v2"
+   },
+   "PinCodeUnlock_AcsDelete": {
+    "ko": "청소년 보호 기능으로\n제한되어 있습니다.\n\n비밀번호를 입력해 주십시오.",
+    "status": "v2"
+   },
+   "PinCodeUnlock_AcsSendInfo": {
+    "ko": "청소년 보호 기능으로\n제한되어 있습니다.\n\n비밀번호를 입력해 주십시오.",
+    "status": "v2"
+   },
+   "PinCodeUnlock_AcsSettingNet": {
+    "ko": "청소년 보호 기능으로\n제한되어 있습니다.\n\n비밀번호를 입력해 주십시오.",
+    "status": "v2"
+   },
+   "PinCodeUnlock_Error": {
+    "ko": "잘못된 비밀번호입니다.\n\n비밀번호를 잊어버린 경우에는\n｢청소년 보호 기능｣에서\n다시 설정해 주십시오.",
+    "status": "v2"
+   },
+   "PinCodeUnlock_FrdRegister": {
+    "ko": "｢친구 등록｣은\n청소년 보호 기능으로\n제한되어 있습니다.\n\n비밀번호를 입력해 주십시오.",
+    "status": "v2"
+   },
+   "PinCodeUnlock_MenHighRating": {
+    "ko": "청소년 보호 기능의\n｢이용등급 제한｣으로 이 소프트웨어의\n사용이 제한되어 있습니다.\n\n만 18세 이상인 경우에는\n비밀번호를 입력해 주십시오.",
+    "status": "v2"
+   },
+   "PinCodeUnlock_MenLaunchOlive": {
+    "ko": "｢Miiverse 사용｣은\n청소년 보호 기능으로\n제한되어 있습니다.",
+    "status": "v2"
+   },
+   "PinCodeUnlock_MenLaunchSurf": {
+    "ko": "｢인터넷 브라우저 사용｣은\n청소년 보호 기능으로\n제한되어 있습니다.",
+    "status": "v2"
+   },
+   "PinCodeUnlock_MenRating": {
+    "ko": "청소년 보호 기능으로\n｢이용등급 제한｣이 설정되어 있습니다.\n\n이 소프트웨어를 사용하려면\n비밀번호를 입력해 주십시오.",
+    "status": "v2"
+   },
+   "PinCodeUnlock_MenUsbFormat": {
+    "ko": "청소년 보호 기능으로\n제한되어 있습니다.\n\n비밀번호를 입력해 주십시오.",
+    "status": "v2"
+   },
+   "PinCodeUnlock_Retry": {
+    "ko": "잘못된 비밀번호입니다.\n\n다시 입력해 주십시오.",
+    "status": "v2"
+   },
+   "PinCodeUnlock_SetAutoRestricted": {
+    "ko": "청소년 보호 기능으로\n제한되어 있습니다.\n\n비밀번호를 입력해 주십시오.",
+    "status": "v2"
+   },
+   "PinCodeUnlock_SetDataManage": {
+    "ko": "｢데이터 관리｣는\n청소년 보호 기능으로\n제한되어 있습니다.\n\n비밀번호를 입력해 주십시오.",
+    "status": "v2"
+   },
+   "PinCodeUnlock_SetInternet": {
+    "ko": "｢인터넷 설정｣은\n청소년 보호 기능으로\n제한되어 있습니다.\n\n비밀번호를 입력해 주십시오.",
+    "status": "v2"
+   },
+   "PinCodeUnlock_Swkbd": {
+    "ko": "청소년 보호 기능의\n비밀번호를 입력해 주십시오.",
+    "status": "v2"
+   },
+   "PinCodeUnlock_TV": {
+    "ko": "Wii U GamePad에서\n청소년 보호 기능의\n비밀번호를 입력해 주십시오.",
+    "status": "v2"
+   }
+  },
+  "SceneMessage.sarc/HbmScene/HbmDialog.msbt": {
+   "@T00_PG00": {
+    "ko": "중단 중인 소프트웨어를 종료합니다.\n계속하시겠습니까?\n{0:2:0050}{0:3:0000}저장하지 않은 내용은 사라집니다.{0:3:ffff}{0:2:0064}",
+    "status": "v2"
+   },
+   "@T00_PG01": {
+    "ko": "소프트웨어를 종료하고 있습니다.",
+    "status": "v2"
+   },
+   "@T00_PG02": {
+    "ko": "소프트웨어를 종료합니다.\n계속하시겠습니까?\n{0:2:0050}{0:3:0000}저장하지 않은 내용은 사라집니다.{0:3:ffff}{0:2:0064}",
+    "status": "v2"
+   },
+   "@T00_PG03": {
+    "ko": "이 소프트웨어를 사용하려면\n인터넷 접속이 필요합니다.\n\n인터넷 접속에 대해서는\nWii U 사용설명서(책자)의\n｢인터넷 설정｣을 읽어 주십시오.",
+    "status": "v2"
+   },
+   "@T00_PG04": {
+    "ko": "이 소프트웨어를 사용하려면\n닌텐도 네트워크 ID가 필요합니다.\n\n닌텐도 네트워크 ID는\n유저 설정에서 등록할 수 있습니다.",
+    "status": "v2"
+   },
+   "@T00_PG08": {
+    "ko": "Wii U GamePad와 통신하지 못했습니다.\nGamePad 화면을 확인해 주십시오.\n\nGamePad의 배터리 잔량이\n없을 경우 충전해 주십시오.",
+    "status": "v2"
+   },
+   "@T00_PG09": {
+    "ko": "Wii U GamePad를\nWii U 본체에 등록했습니다.",
+    "status": "v2"
+   },
+   "@T00_PG10": {
+    "ko": "Wii U GamePad를 수평인 곳에 놓고\n｢OK｣를 터치해 주십시오.\n\n기울어진 곳에 놓으면\n오차가 커질 수 있으니\n주의해 주십시오.",
+    "status": "v2"
+   },
+   "@T00_PG11": {
+    "ko": "수정이 완료되었습니다.",
+    "status": "v2"
+   },
+   "@T00_PG12": {
+    "ko": "수정에 실패했습니다.\n\n다시 시도해 주십시오.",
+    "status": "v2"
+   },
+   "@T00_PG13": {
+    "ko": "공장 출하 시 설정으로 되돌립니다.\n계속하시겠습니까?",
+    "status": "v2"
+   },
+   "@T00_PG14": {
+    "ko": "공장 출하 시 설정으로 되돌렸습니다.",
+    "status": "v2"
+   },
+   "@T00_PG15": {
+    "ko": "Wii U GamePad의 화면을 OFF로 합니다.\n\n화면을 ON으로 하려면 GamePad의\n아무 버튼이나 눌러 주십시오.",
+    "status": "v2"
+   },
+   "@T00_PG16": {
+    "ko": "가속도 센서를 수정하시겠습니까?",
+    "status": "v2"
+   },
+   "@T00_PG17": {
+    "ko": "수정",
+    "status": "v2"
+   },
+   "@T00_PG18": {
+    "ko": "초기 상태로 되돌리기",
+    "status": "v2"
+   },
+   "@T00_PG19": {
+    "ko": "그만두기",
+    "status": "v2"
+   },
+   "@T00_PG20": {
+    "ko": "청소년 보호 기능이\n설정되어 있으므로\n이 소프트웨어는 사용할 수 없습니다.",
+    "status": "v2"
+   },
+   "@T00_PG22": {
+    "ko": "여기서부터의 조작에는\nWii U GamePad가 필요합니다.\n\nGamePad의 전원을 켜 주십시오.",
+    "status": "v2"
+   },
+   "@T00_PG23": {
+    "ko": "여기서부터의 조작에는\nWii U GamePad가 필요합니다.\n\nGamePad의 전원을 켜 주십시오.",
+    "status": "v2"
+   },
+   "@T00_PG24": {
+    "ko": "Wii U GamePad의 전파 상태를\n측정하고 있습니다.",
+    "status": "v2"
+   },
+   "@T00_PG26": {
+    "ko": "Wii U GamePad 화질 조정",
+    "status": "v2"
+   },
+   "@T00_PG27": {
+    "ko": "화질 우선(표준)",
+    "status": "v2"
+   },
+   "@T00_PG28": {
+    "ko": "안정성 우선",
+    "status": "v2"
+   },
+   "@T00_PG29": {
+    "ko": "뒤로",
+    "status": "v2"
+   },
+   "@T00_PG30": {
+    "ko": "｢화질 우선｣으로 설정했습니다.",
+    "status": "v2"
+   },
+   "@T00_PG31": {
+    "ko": "｢안정성 우선｣으로 설정했습니다.",
+    "status": "v2"
+   },
+   "@T00_PG32": {
+    "ko": "Wii U GamePad의 전파 상태",
+    "status": "v2"
+   },
+   "@T00_PG33": {
+    "ko": "현재 전파 강도: {2:22:00000000}\n현재 전파 품질: {2:22:00000001}\n채널: {1:1:0000000000000002}(사용 중)\n사용률(Wi-Fi): {2:22:00000003}\n사용률(전체): {2:22:00000004}\n액세스 포인트 수: {2:22:00000005}",
+    "status": "v2"
+   },
+   "@T00_PG34": {
+    "ko": "현재 전파 강도: {2:22:00000000}\n현재 전파 품질: {2:22:00000001}\n채널: {1:1:0000000000000002}\n사용률(Wi-Fi): {2:22:00000003}\n사용률(전체): {2:22:00000004}\n액세스 포인트 수: {2:22:00000005}",
+    "status": "v2"
+   },
+   "@T00_PG35": {
+    "ko": "확인 불가",
+    "status": "v2"
+   },
+   "@T00_PG36": {
+    "ko": "약",
+    "status": "v2"
+   },
+   "@T00_PG37": {
+    "ko": "중",
+    "status": "v2"
+   },
+   "@T00_PG38": {
+    "ko": "강",
+    "status": "v2"
+   },
+   "@T00_PG39": {
+    "ko": "저",
+    "status": "v2"
+   },
+   "@T00_PG40": {
+    "ko": "중",
+    "status": "v2"
+   },
+   "@T00_PG41": {
+    "ko": "고",
+    "status": "v2"
+   },
+   "@T00_PG42": {
+    "ko": "저",
+    "status": "v2"
+   },
+   "@T00_PG43": {
+    "ko": "중",
+    "status": "v2"
+   },
+   "@T00_PG44": {
+    "ko": "고",
+    "status": "v2"
+   },
+   "@T00_PG45": {
+    "ko": "없음",
+    "status": "v2"
+   },
+   "@T00_PG46": {
+    "ko": "적음",
+    "status": "v2"
+   },
+   "@T00_PG47": {
+    "ko": "많음",
+    "status": "v2"
+   },
+   "@T00_PG48": {
+    "ko": "소프트웨어를 시작하지 못했습니다.",
+    "status": "v2"
+   },
+   "@T00_PG49": {
+    "ko": "닌텐도 3DS 본체와\n통신 중이므로 시작할 수 없습니다.",
+    "status": "v2"
+   },
+   "@T00_PG50": {
+    "ko": "확인 불가",
+    "status": "v2"
+   },
+   "@T00_PG51": {
+    "ko": "소프트웨어를 시작하지 못했습니다.\n\n본체 설정의 ｢인터넷｣에서\n접속 경로 설정에 이상이 없는지\n확인해 주십시오.",
+    "status": "v2"
+   },
+   "@T00_PG52": {
+    "ko": "{2:22:00000000} 님에게서 온\n호출로 곤란하십니까?\n\n곤란하신 경우 Miiverse에서\n프로필 확인이나\n신고를 할 수 있습니다.",
+    "status": "v2"
+   },
+   "@T00_PG53": {
+    "ko": "\n유저를 전환하거나 설정을 변경하려면\nWii U 메뉴의 Mii를 선택해 주십시오.",
+    "status": "v2"
+   },
+   "@T00_PG54": {
+    "ko": "에러가 발생했습니다.\n\n본체의 전원을 끄고\n다시 시도해 주십시오.\n\n이 에러가 계속 발생할 경우에는\nWii U 사용설명서(책자)에 기재된\n닌텐도 고객지원센터로\n문의해 주십시오.",
+    "status": "v2"
+   }
+  },
+  "SceneMessage.sarc/InfScene/InfDialog.msbt": {
+   "info_appboot_001": {
+    "ko": "이 소프트웨어를 시작하시겠습니까?",
+    "status": "v2"
+   },
+   "info_appboot_miiverse": {
+    "ko": "Miiverse를 시작하시겠습니까?",
+    "status": "v2"
+   },
+   "info_appboot_surf": {
+    "ko": "인터넷 브라우저를 시작하시겠습니까?",
+    "status": "v2"
+   },
+   "info_appboot_vino": {
+    "ko": "Nintendo TVii를 시작하시겠습니까?",
+    "status": "v2"
+   },
+   "info_appboot_wood": {
+    "ko": "닌텐도 e숍을 시작하시겠습니까?",
+    "status": "v2"
+   },
+   "info_noinfo_001": {
+    "ko": "｢알림 목록｣에서는\n게임 소프트웨어로부터의 알림이나\n닌텐도로부터의 알림을\n읽을 수 있습니다.",
+    "status": "v2"
+   },
+   "info_noinfo_002": {
+    "ko": "\n아직 알림이 없습니다.\n새로운 알림이 도착하면\n알림 목록의 아이콘이 빛납니다.",
+    "status": "v2"
+   },
+   "info_optout_001": {
+    "ko": "이 소프트웨어로부터의 알림을\n앞으로 어느새 통신으로\n수신하지 않으시겠습니까?\n{0:2:0050}{0:3:0000}다시 알림을 수신하려면\n소프트웨어에서 재설정이 필요합니다{0:3:ffff}{0:2:0064}",
+    "status": "v2"
+   },
+   "nfo_appbootError_001": {
+    "ko": "소프트웨어를 찾지 못했습니다.",
+    "status": "v2"
+   }
+  },
+  "SystemMessage.sarc/Common.msbt": {
+   "MiiNameOnly": {
+    "ko": "{2:7:00000000ffffffff}",
+    "status": "v2"
+   },
+   "OmitMessageStr": {
+    "ko": "...",
+    "status": "v2"
+   },
+   "info_capture": {
+    "ko": "게임 소프트웨어 1의 알림",
+    "status": "v2"
+   },
+   "info_capture_00": {
+    "ko": "본체 업데이트 안내",
+    "status": "v2"
+   },
+   "info_capture_01": {
+    "ko": "게임 소프트웨어 2의 알림",
+    "status": "v2"
+   }
+  },
+  "SystemMessage.sarc/Week.msbt": {
+   "System_Week0": {
+    "ko": "일",
+    "status": "v2"
+   },
+   "System_Week1": {
+    "ko": "월",
+    "status": "v2"
+   },
+   "System_Week2": {
+    "ko": "화",
+    "status": "v2"
+   },
+   "System_Week3": {
+    "ko": "수",
+    "status": "v2"
+   },
+   "System_Week4": {
+    "ko": "목",
+    "status": "v2"
+   },
+   "System_Week5": {
+    "ko": "금",
+    "status": "v2"
+   },
+   "System_Week6": {
+    "ko": "토",
+    "status": "v2"
+   }
+  }
+ },
+ "title": "hbm"
+}

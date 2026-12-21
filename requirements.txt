@@ -1,0 +1,4 @@
+oead>=1.2.9
+fonttools>=4.40
+pillow>=10
+pycryptodomex>=3.18

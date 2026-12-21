@@ -1,0 +1,226 @@
+{
+ "source": "v2 clean-room translation from Japanese",
+ "strings": {
+  "00050010-10040000": {
+   "longname_ja": {
+    "ko": "Wii U 메뉴",
+    "status": "v2"
+   },
+   "shortname_ja": {
+    "ko": "Wii U 메뉴",
+    "status": "v2"
+   }
+  },
+  "00050010-10045000": {
+   "longname_ja": {
+    "ko": "본체 업데이트",
+    "status": "v2"
+   },
+   "shortname_ja": {
+    "ko": "본체 업데이트",
+    "status": "v2"
+   }
+  },
+  "00050010-10047000": {
+   "longname_ja": {
+    "ko": "본체 설정",
+    "status": "v2"
+   },
+   "shortname_ja": {
+    "ko": "본체 설정",
+    "status": "v2"
+   }
+  },
+  "00050010-10048000": {
+   "longname_ja": {
+    "ko": "청소년 보호 기능",
+    "status": "v2"
+   },
+   "shortname_ja": {
+    "ko": "청소년 보호 기능",
+    "status": "v2"
+   }
+  },
+  "00050010-10049000": {
+   "longname_ja": {
+    "ko": "유저 설정",
+    "status": "v2"
+   },
+   "shortname_ja": {
+    "ko": "유저 설정",
+    "status": "v2"
+   }
+  },
+  "00050010-1004a000": {
+   "longname_ja": {
+    "ko": "Mii 스튜디오",
+    "status": "v2"
+   },
+   "shortname_ja": {
+    "ko": "Mii 스튜디오",
+    "status": "v2"
+   }
+  },
+  "00050010-1004b000": {
+   "longname_ja": {
+    "ko": "어카운트 설정",
+    "status": "v2"
+   },
+   "shortname_ja": {
+    "ko": "어카운트 설정",
+    "status": "v2"
+   }
+  },
+  "00050010-1004c000": {
+   "longname_ja": {
+    "ko": "일일 기록",
+    "status": "v2"
+   },
+   "shortname_ja": {
+    "ko": "일일 기록",
+    "status": "v2"
+   }
+  },
+  "00050010-1004d000": {
+   "longname_ja": {
+    "ko": "알림 목록",
+    "status": "v2"
+   },
+   "shortname_ja": {
+    "ko": "알림 목록",
+    "status": "v2"
+   }
+  },
+  "00050010-1004e000": {
+   "longname_ja": {
+    "ko": "안전을 위한 주의사항",
+    "status": "v2"
+   },
+   "shortname_ja": {
+    "ko": "안전을 위한 주의사항",
+    "status": "v2"
+   }
+  },
+  "00050010-1005a000": {
+   "longname_ja": {
+    "ko": "Wii U Chat",
+    "status": "v2"
+   },
+   "shortname_ja": {
+    "ko": "Wii U Chat",
+    "status": "v2"
+   }
+  },
+  "00050010-10062000": {
+   "longname_ja": {
+    "ko": "소프트웨어와 데이터 이사",
+    "status": "v2"
+   },
+   "shortname_ja": {
+    "ko": "소프트웨어와 데이터 이사",
+    "status": "v2"
+   }
+  },
+  "00050030-1001200a": {
+   "longname_ja": {
+    "ko": "인터넷 브라우저",
+    "status": "v2"
+   },
+   "shortname_ja": {
+    "ko": "인터넷 브라우저",
+    "status": "v2"
+   }
+  },
+  "00050030-1001300a": {
+   "longname_ja": {
+    "ko": "Nintendo TVii",
+    "status": "v2"
+   },
+   "shortname_ja": {
+    "ko": "Nintendo TVii",
+    "status": "v2"
+   }
+  },
+  "00050030-1001400a": {
+   "longname_ja": {
+    "ko": "닌텐도 e숍",
+    "status": "v2"
+   },
+   "shortname_ja": {
+    "ko": "닌텐도 e숍",
+    "status": "v2"
+   }
+  },
+  "00050030-1001500a": {
+   "longname_ja": {
+    "ko": "친구 목록",
+    "status": "v2"
+   },
+   "shortname_ja": {
+    "ko": "친구 목록",
+    "status": "v2"
+   }
+  },
+  "00050030-1001600a": {
+   "longname_ja": {
+    "ko": "Miiverse",
+    "status": "v2"
+   },
+   "shortname_ja": {
+    "ko": "Miiverse",
+    "status": "v2"
+   }
+  },
+  "00050030-1001700a": {
+   "longname_ja": {
+    "ko": "설명서",
+    "status": "v2"
+   },
+   "shortname_ja": {
+    "ko": "설명서",
+    "status": "v2"
+   }
+  },
+  "00050030-1001800a": {
+   "longname_ja": {
+    "ko": "다운로드 관리",
+    "status": "v2"
+   },
+   "shortname_ja": {
+    "ko": "다운로드 관리",
+    "status": "v2"
+   }
+  },
+  "00050030-1001900a": {
+   "longname_ja": {
+    "ko": "Miiverse 게시 앱",
+    "status": "v2"
+   },
+   "shortname_ja": {
+    "ko": "Miiverse 게시 앱",
+    "status": "v2"
+   }
+  },
+  "00050030-1001a10a": {
+   "longname_ja": {
+    "ko": "추가 콘텐츠 구입\n오버레이 앱",
+    "status": "v2"
+   },
+   "shortname_ja": {
+    "ko": "추가 콘텐츠 구입 앱",
+    "status": "v2"
+   }
+  },
+  "hbm": {
+   "longname_ja": {
+    "ko": "HOME 버튼 메뉴",
+    "status": "v2"
+   },
+   "shortname_ja": {
+    "ko": "HOME 버튼 메뉴",
+    "status": "v2"
+   }
+  }
+ },
+ "title": "meta"
+}

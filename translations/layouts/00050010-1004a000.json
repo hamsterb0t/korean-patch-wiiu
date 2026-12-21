@@ -1,0 +1,152 @@
+{
+ "title": "00050010-1004a000",
+ "app": "Mii 스튜디오",
+ "note": "레이아웃(bflyt) 속 부품 위치를 옮긴다(tools/build_images.py가 그림과 함께 넣음). from은 원본 좌표(다르면 빌드가 멈춤), to는 새 좌표. 3쪽(L_Frame_03·L_TouchPen_03): 빨간 상자와 터치펜이 일본어 레이아웃에서만 버튼 3개짜리 일본판 3DS 화면에 맞춰져 있다. 한국판은 미국·유럽판처럼 버튼이 2개라, 같은 파일의 미국·유럽 레이아웃 좌표를 그대로 쓴다. 1쪽(L_Frame_01·L_TouchPen_01): 한국판 3DS 홈 메뉴는 아이콘이 원본 그림보다 4픽셀 아래에 있다(모든 언어에 같은 그림). 3DS 화면 1픽셀 = 게임패드 1.4, TV 0.9(그림 픽셀).",
+ "file": "content/arclayout/layout.sgarc.cmp",
+ "moves": [
+  {
+   "layout": [
+    "layout/Parts/SendGive/SendGiveDrcGuide_{L}/SendGiveDrcGuide_{L}.arc",
+    "blyt/SendGiveDrcGuide_{L}.bflyt"
+   ],
+   "langs": [
+    "EUR_DU",
+    "EUR_EN",
+    "EUR_FR",
+    "EUR_GE",
+    "EUR_IT",
+    "EUR_PO",
+    "EUR_RU",
+    "EUR_SP",
+    "JPN_JP",
+    "USA_EN",
+    "USA_FR",
+    "USA_PO",
+    "USA_SP"
+   ],
+   "pane": "L_Frame_01",
+   "from": [
+    0,
+    -112
+   ],
+   "to": [
+    0,
+    -117.6
+   ]
+  },
+  {
+   "layout": [
+    "layout/Parts/SendGive/SendGiveTvGuide_{L}/SendGiveTvGuide_{L}.arc",
+    "blyt/SendGiveTvGuide_{L}.bflyt"
+   ],
+   "langs": [
+    "EUR_DU",
+    "EUR_EN",
+    "EUR_FR",
+    "EUR_GE",
+    "EUR_IT",
+    "EUR_PO",
+    "EUR_RU",
+    "EUR_SP",
+    "JPN_JP",
+    "USA_EN",
+    "USA_FR",
+    "USA_PO",
+    "USA_SP"
+   ],
+   "pane": "L_Frame_01",
+   "from": [
+    277,
+    -176
+   ],
+   "to": [
+    277,
+    -179.6
+   ]
+  },
+  {
+   "layout": [
+    "layout/Parts/SendGive/SendGiveTvGuide_{L}/SendGiveTvGuide_{L}.arc",
+    "blyt/SendGiveTvGuide_{L}.bflyt"
+   ],
+   "langs": [
+    "EUR_DU",
+    "EUR_EN",
+    "EUR_FR",
+    "EUR_GE",
+    "EUR_IT",
+    "EUR_PO",
+    "EUR_RU",
+    "EUR_SP",
+    "JPN_JP",
+    "USA_EN",
+    "USA_FR",
+    "USA_PO",
+    "USA_SP"
+   ],
+   "pane": "L_TouchPen_01",
+   "from": [
+    278.986,
+    -175.491
+   ],
+   "to": [
+    278.986,
+    -179.09
+   ]
+  },
+  {
+   "layout": [
+    "layout/Parts/SendGive/SendGiveDrcGuide_{L}/SendGiveDrcGuide_{L}.arc",
+    "blyt/SendGiveDrcGuide_{L}.bflyt"
+   ],
+   "pane": "L_Frame_03",
+   "from": [
+    0,
+    -4
+   ],
+   "to": [
+    0,
+    -45
+   ],
+   "langs": [
+    "JPN_JP"
+   ]
+  },
+  {
+   "layout": [
+    "layout/Parts/SendGive/SendGiveTvGuide_{L}/SendGiveTvGuide_{L}.arc",
+    "blyt/SendGiveTvGuide_{L}.bflyt"
+   ],
+   "pane": "L_Frame_03",
+   "from": [
+    278,
+    -111
+   ],
+   "to": [
+    278,
+    -135
+   ],
+   "langs": [
+    "JPN_JP"
+   ]
+  },
+  {
+   "layout": [
+    "layout/Parts/SendGive/SendGiveTvGuide_{L}/SendGiveTvGuide_{L}.arc",
+    "blyt/SendGiveTvGuide_{L}.bflyt"
+   ],
+   "pane": "L_TouchPen_03",
+   "from": [
+    278.986,
+    -110
+   ],
+   "to": [
+    278.986,
+    -135
+   ],
+   "langs": [
+    "JPN_JP"
+   ]
+  }
+ ]
+}
