@@ -22,12 +22,15 @@
 #include <coreinit/thread.h>
 #include <coreinit/time.h>
 #include <mocha/mocha.h>
+#include <mocha/otp.h>
+#include <nn/ac.h>
 #include <proc_ui/procui.h>
 #include <sysapp/launch.h>
 #include <vpad/input.h>
 #include <whb/proc.h>
 
 #include "gfx.h"
+#include "kp_http.h"
 
 #define FRAME_HEAP_TAG 0x4B4F5054u /* 'KOPT' */
 #define SCREEN_COLOUR 0x1A2A4AFFu  /* RGBA, dark blue */
@@ -551,9 +554,74 @@ static int pf_file_remove(void *ctx, const char *path)
     return plugin_path(path) && remove(path) == 0 ? 0 : -1;
 }
 
+/* ------------------------------------------------------------------ originals from Nintendo's server */
+
+static kp_nus *s_nus;
+static kp_http s_http = {KP_NUS_URL, NULL};
+static int s_ac_init;
+
+/* version of an installed title: the download must be of exactly that one */
+static int title_version(void *ctx, uint64_t tid)
+{
+    static MCPTitleListType info __attribute__((aligned(0x40)));
+    int32_t h = MCP_Open();
+    int v = KP_NUS_NO_TITLE;
+    (void)ctx;
+    if (h < 0)
+        return v;
+    memset(&info, 0, sizeof(info));
+    if (MCP_GetTitleInfo(h, tid, &info) >= 0)
+        v = info.titleVersion;
+    MCP_Close(h);
+    return v;
+}
+
+/* Network connection and the console's own common key (from its OTP through Mocha; kept in memory only). */
+static int nus_open(char *why, size_t why_size)
+{
+    static WiiUConsoleOTP otp __attribute__((aligned(0x40)));
+    kp_nus_io io;
+    MochaUtilsStatus st;
+    if (s_nus)
+        return KP_OK;
+    if (!s_ac_init) {
+        if (ACInitialize().value < 0 || ACConnect().value < 0) {
+            snprintf(why, why_size, "cannot reach the server: no network connection");
+            return KP_E_IO;
+        }
+        s_ac_init = 1;
+    }
+    memset(&io, 0, sizeof(io));
+    st = Mocha_ReadOTP(&otp);
+    if (st != MOCHA_RESULT_SUCCESS) {
+        snprintf(why, why_size, "cannot read the console's key: %s", Mocha_GetStatusStr(st));
+        return KP_E_ARG;
+    }
+    memcpy(io.common_key, otp.wiiUBank.wiiUCommonKey, sizeof(io.common_key));
+    memset(&otp, 0, sizeof(otp));
+    io.ctx = &s_http;
+    io.get = kp_http_get;
+    io.title_version = title_version;
+    st = kp_nus_new(&io, &s_nus) == KP_OK ? MOCHA_RESULT_SUCCESS : MOCHA_RESULT_OUT_OF_MEMORY;
+    memset(&io, 0, sizeof(io));
+    if (st != MOCHA_RESULT_SUCCESS) {
+        snprintf(why, why_size, "out of memory");
+        return KP_E_NOMEM;
+    }
+    return KP_OK;
+}
+
+static int pf_fetch_original(void *ctx, const char *rel, const uint8_t (*accept)[20], size_t count, kp_buf *out, char *why,
+                             size_t why_size)
+{
+    int rc = nus_open(why, why_size);
+    (void)ctx;
+    return rc != KP_OK ? rc : kp_nus_fetch(s_nus, rel, accept, count, out, why, why_size);
+}
+
 static const ui_platform s_platform = {NULL,          pf_present,     pf_set_busy,     pf_sd_free,     pf_now_ms,
                                        pf_mlc_free,   pf_keep_owner,  pf_font_now,     pf_save_lang,   pf_file_exists,
-                                       pf_file_rename, pf_file_remove};
+                                       pf_file_rename, pf_file_remove, pf_fetch_original};
 
 const ui_platform *wiiu_ui_platform(void)
 {
@@ -623,6 +691,12 @@ void wiiu_request_exit(void)
 void wiiu_shutdown(void)
 {
     pf_set_busy(NULL, 0);
+    kp_nus_free(s_nus);
+    s_nus = NULL;
+    if (s_ac_init) {
+        ACFinalize();
+        s_ac_init = 0;
+    }
     if (s_fsa > 0) {
         FSADelClient(s_fsa);
         s_fsa = 0;

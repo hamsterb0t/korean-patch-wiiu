@@ -91,7 +91,7 @@ Die Bildschirme des Installers **Korean Patch**. Die beiden Startbildschirme wur
 6. Prüfe die Liste, drücke **A** und halte **A** drei Sekunden lang gedrückt, um zu starten. Schalte das System nicht aus und nimm die SD Card nicht heraus, bis es fertig ist.
 7. Wenn alles ohne Probleme fertig ist, drücke **B**, um zum Wii U-Menü zurückzukehren. Schalte das System mit der POWER-Taste aus, ziehe den Netzstecker, warte 10 Sekunden, stecke ihn wieder ein und schalte das System ein. Auf dem getesteten System erschien die neue Schrift erst, nachdem das Netzteil vom Strom getrennt worden war. Lass diesen Schritt also nicht aus.
 
-Der Installer prüft jede Datei, bevor er sie ändert. Ist eine Datei nicht das erwartete Original (andere Region, andere Systemversion, anderer Patch), installiert er nichts und sagt dir, warum. **Wenn du vorher einen anderen Koreanisch-Patch benutzt hast, stelle zuerst die Originaldateien wieder her.** Der Installer bewahrt eine Sicherung der Originale in `wiiu/kopatch/backup/` auf; **X: Restore from backup** (aus der Sicherung wiederherstellen) stellt sie wieder her. Lösche diesen Ordner nicht. Liegt das Plugin `kopatch-font.wps` auf der SD Card, bietet die Wiederherstellung auch an, es abzuschalten (**Y**, standardmäßig ja): Es wird in `kopatch-font.wps.off` umbenannt, was nach einem Neustart wirkt. Eine spätere Installation bietet an, es wieder einzuschalten. Die Bildschirme des Installers sind auf Koreanisch; die Taste − schaltet sie auf Englisch um.
+Der Installer prüft jede Datei, bevor er sie ändert. Ist eine Datei nicht das erwartete Original (andere Region, andere Systemversion, anderer Patch), installiert er nichts und sagt dir, warum. Der Installer bewahrt eine Sicherung der Originale in `wiiu/kopatch/backup/` auf; **X: Restore from backup** (aus der Sicherung wiederherstellen) stellt sie wieder her. Lösche diesen Ordner nicht. Liegt das Plugin `kopatch-font.wps` auf der SD Card, bietet die Wiederherstellung auch an, es abzuschalten (**Y**, standardmäßig ja): Es wird in `kopatch-font.wps.off` umbenannt, was nach einem Neustart wirkt. Eine spätere Installation bietet an, es wieder einzuschalten. Die Bildschirme des Installers sind auf Koreanisch; die Taste − schaltet sie auf Englisch um. Von einem anderen Patch geänderte Dateien werden nach `wiiu/kopatch/backup-other/` kopiert. Drückst du auf dem Installationsbildschirm **X**, lädt der Installer die Originale vom Nintendo-Server, setzt sie zurück und installiert. Beim Wiederherstellen geschieht dasselbe für Dateien ohne Sicherung (Internet nötig; noch nicht auf echter Konsole getestet).
 
 ### Ohne Änderungen am System: SD-Schrift-Plugin
 
@@ -135,6 +135,9 @@ Ist `CafeStd.ttf` die koreanische Schriftart eines älteren Community-Patches vo
 Bleibt das System mitten im Installer stehen, ist in den meisten Fällen trotzdem eine vollständige Datei auf dem System, und der Installer räumt bei seinem nächsten Start auf. Startet das Wii U-Menü nicht, benutze dein Reparaturwerkzeug und die Sicherung auf der SD Card. [docs/INSTALL.md](../INSTALL.md) (auf Koreanisch) erklärt die Risiken, die wichtigsten Dateien und die Reparatur im Detail.
 
 ## Was getestet wurde
+
+> [!IMPORTANT]
+> Der Installer der v1.1 wurde noch nicht auf einer echten Konsole gestartet. Die Ergebnisse auf echter Konsole unten stammen von v1.0.
 
 | System | Systemversion | Homebrew | Was getestet wurde |
 |---|---|---|---|

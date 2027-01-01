@@ -179,7 +179,19 @@ static int pf_remove(void *ctx, const char *path)
 }
 
 static const ui_platform PF = {NULL, pf_present, pf_set_busy, pf_sd_free, pf_now, pf_mlc_free, NULL, pf_font, pf_save_lang,
-                               pf_exists, pf_rename, pf_remove};
+                               pf_exists, pf_rename, pf_remove, NULL};
+
+static int s_downloads;
+static int pf_fetch(void *ctx, const char *rel, const uint8_t (*accept)[20], size_t count, kp_buf *out, char *why, size_t n)
+{
+    (void)ctx; (void)rel; (void)accept; (void)count; (void)out; (void)why; (void)n;
+    s_downloads++;
+    return KP_OK;
+}
+
+/* the same console, but it can download originals */
+static const ui_platform PF_NET = {NULL, pf_present, pf_set_busy, pf_sd_free, pf_now, pf_mlc_free, NULL, pf_font,
+                                   pf_save_lang, pf_exists, pf_rename, pf_remove, pf_fetch};
 
 static void pf_reset(void)
 {
@@ -1270,6 +1282,91 @@ static void test_gamepad_key(void)
     ui_free(&app);
 }
 
+static void test_originals_from_server(void)
+{
+    static ui_app app;
+    ui_config c = default_cfg();
+    int ko;
+
+    c.foreign_root = "fs:/vol/external01/wiiu/kopatch/backup-other";
+
+    /* install over an unknown file: offered, off until X is pressed */
+    for (ko = 0; ko < 2; ko++) {
+        fake_reset();
+        pf_reset();
+        setup_15();
+        s_downloads = 0;
+        c.lang = ko ? UI_LANG_KO : UI_LANG_EN;
+        ui_init(&app, &PF_NET, &c);
+        ui_start(&app);
+        CHECK(screen_has_app(&app, ko ? "원본으로 바꿀지" : "press A to choose"));
+        press(&app, UI_BTN_A);
+        CHECK(app.state == UI_ST_CONFIRM);
+        CHECK(app.fetch_offer && !app.fetch_on);
+        CHECK(screen_has_app(&app, ko ? "닌텐도 원본으로 바꾼 뒤 설치  [아니요]" : "unknown file(s)  [no]"));
+        CHECK(screen_has_app(&app, ko ? "설치하지 않고" : "nothing is installed"));
+        press(&app, UI_BTN_X);
+        CHECK(app.fetch_on && app.state == UI_ST_CONFIRM);
+        CHECK(screen_has_app(&app, ko ? "[예]" : "[yes]"));
+        hold_a(&app, UI_CONFIRM_HOLD_MS + 64);
+        CHECK(app.state == UI_ST_REPORT);
+        CHECK(g_fake.last_apply_opt.fetch_original != NULL);
+        CHECK(g_fake.last_apply_opt.foreign_root != NULL);
+        CHECK(g_fake.last_status_opt.fetch_original == NULL && g_fake.last_status_opt.foreign_root == NULL);
+        CHECK(s_downloads == 1);
+        CHECK(screen_has_app(&app, ko ? "원본 1개 내려받음" : "Originals downloaded: 1"));
+        ui_free(&app);
+    }
+
+    /* without X: the engine gets no download source, but still keeps copies */
+    fake_reset();
+    pf_reset();
+    setup_15();
+    s_downloads = 0;
+    c.lang = UI_LANG_EN;
+    ui_init(&app, &PF_NET, &c);
+    ui_start(&app);
+    press(&app, UI_BTN_A);
+    hold_a(&app, UI_CONFIRM_HOLD_MS + 64);
+    CHECK(g_fake.last_apply_opt.fetch_original == NULL && g_fake.last_apply_opt.foreign_root != NULL);
+    CHECK(s_downloads == 0);
+    press(&app, UI_BTN_A);
+
+    /* restore: on by default, X turns it off; pressing X while A is held starts over */
+    press(&app, UI_BTN_X);
+    CHECK(app.state == UI_ST_CONFIRM && app.fetch_offer && app.fetch_on);
+    CHECK(screen_has_app(&app, "download originals that have no backup  [yes]"));
+    frame(&app, UI_BTN_A, UI_BTN_A, 16);
+    frame(&app, 0, UI_BTN_A, 2000);
+    frame(&app, UI_BTN_X, UI_BTN_A, 16);
+    CHECK(!app.fetch_on);
+    frame(&app, 0, UI_BTN_A, UI_CONFIRM_HOLD_MS);
+    frame(&app, 0, UI_BTN_A, UI_CONFIRM_HOLD_MS);
+    CHECK(app.state == UI_ST_CONFIRM && g_fake.restore_calls == 0);
+    CHECK(screen_has_app(&app, "Files without a valid backup are skipped."));
+    press(&app, UI_BTN_X);
+    hold_a(&app, UI_CONFIRM_HOLD_MS + 64);
+    CHECK(g_fake.restore_calls == 1 && g_fake.last_restore_opt.fetch_original != NULL);
+    ui_free(&app);
+
+    /* only unknown files, and a platform that cannot download: A has nothing to do, as before */
+    fake_reset();
+    pf_reset();
+    g_fake.file_count = 1;
+    g_fake.paths[0] = P15[1];
+    g_fake.state[0] = KP_ST_UNKNOWN;
+    ui_init(&app, &PF, &c);
+    ui_start(&app);
+    press(&app, UI_BTN_A);
+    CHECK(app.state == UI_ST_MAIN);
+    ui_free(&app);
+    ui_init(&app, &PF_NET, &c);
+    ui_start(&app);
+    press(&app, UI_BTN_A);
+    CHECK(app.state == UI_ST_CONFIRM);
+    ui_free(&app);
+}
+
 int main(void)
 {
     fake_reset();
@@ -1287,6 +1384,7 @@ int main(void)
     test_korean();
     test_status_error_and_defaults();
     test_gamepad_key();
+    test_originals_from_server();
     test_font_plugin();
     test_exit_offer();
     free(P.log);

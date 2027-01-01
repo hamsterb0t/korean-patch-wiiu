@@ -96,7 +96,9 @@ typedef enum {
     KP_EV_FAILED,            /* error; message says why (the file itself is unchanged unless message says otherwise) */
     KP_EV_STATUS,            /* kp_status only: state in message */
     KP_EV_BEGIN,             /* kp_apply / kp_restore: work on this file starts now (progress only, not logged) */
-    KP_EV_CHECK              /* kp_apply: this file passed the check that runs before anything is written (progress only) */
+    KP_EV_CHECK,             /* kp_apply: this file passed the check that runs before anything is written (progress only) */
+    KP_EV_FETCH,             /* the original of this file is being downloaded (progress only, not logged) */
+    KP_EV_FOREIGN            /* a file that is not ours was copied to kp_options.foreign_root */
 } kp_event_kind;
 
 typedef enum { KP_ST_MISSING = 0, KP_ST_ORIGINAL, KP_ST_PATCHED, KP_ST_OLD_PATCH, KP_ST_UNKNOWN } kp_state;
@@ -128,11 +130,24 @@ typedef struct {
      * Non-zero = could not: the live file is left as it is. `note`: short text for the event and the log. Same ctx */
     int (*keep_owner)(void *ctx, const char *from, const char *to, char *note, size_t note_size);
     kp_event_fn on_event; void *ctx;
+    /* may be NULL: before a file that is neither an original nor ours (another patch) is looked at for replacing,
+     * kp_apply and kp_restore copy it to <foreign_root>/<path> (.2, .3, ... when another copy is there). Without
+     * that copy the file is not replaced. Outside mlc_root like backup_root. */
+    const char *foreign_root;
+    /* may be NULL: get the genuine original of `rel` from somewhere else (kp_nus_fetch), used when a file cannot be
+     * patched or restored from what is on the console and the SD card. Fill `out` with a file whose SHA-1 is one of
+     * accept[0..count). KP_OK; KP_E_IO = the source cannot be reached (not asked again in this run); other codes
+     * = not for this file. `why`: short text for the event and the log. Same ctx. The engine checks the SHA-1 again
+     * and stores the file in backup_root. */
+    int (*fetch_original)(void *ctx, const char *rel, const uint8_t (*accept)[20], size_t count, kp_buf *out,
+                          char *why, size_t why_size);
 } kp_options;
 
 typedef struct {
     size_t total, applied, updated, already, restored, already_original, missing,
            skipped, failed, recovered;
+    size_t fetched;              /* originals downloaded through kp_options.fetch_original */
+    size_t foreign_saved;        /* copies made in kp_options.foreign_root */
     size_t state_count[5];       /* indexed by kp_state (kp_status) */
     size_t leftovers;            /* kp_status: files with .kptmp/.kpold of an interrupted run (run kp_recover) */
 } kp_report;
@@ -144,6 +159,27 @@ int kp_status(const kp_options *o, const kp_manifest *m, kp_report *r);
  * be installed, so the texts that need it were not installed either. *r is valid in both cases. */
 int kp_apply(const kp_options *o, const kp_manifest *m, kp_report *r);
 int kp_restore(const kp_options *o, const kp_manifest *m, kp_report *r);  /* runs kp_recover first */
+
+/* ---------------------------------------------------------------- originals from Nintendo's server (nus.c) */
+#define KP_NUS_NO_TITLE (-2)
+#define KP_NUS_URL "http://ccs.cdn.wup.shop.nintendo.net/ccs/download"
+
+typedef struct {
+    void *ctx;
+    /* `len` bytes at `off` of <server>/<path> ("0005001010040000/cetk"), the whole file when len is 0.
+     * KP_E_IO: cannot reach the server; other codes: no such file. `why` as above. (engine/net/kp_http.h) */
+    int (*get)(void *ctx, const char *path, uint64_t off, size_t len, kp_buf *out, char *why, size_t why_size);
+    /* may be NULL: version of the installed title; -1 = not known (the newest one is asked for),
+     * KP_NUS_NO_TITLE = must be known but is not: nothing is downloaded for this title */
+    int (*title_version)(void *ctx, uint64_t title_id);
+    uint8_t common_key[16];      /* the console's own (OTP); never part of a package */
+} kp_nus_io;
+
+typedef struct kp_nus kp_nus;
+int kp_nus_new(const kp_nus_io *io, kp_nus **out);
+void kp_nus_free(kp_nus *n);
+/* kp_options.fetch_original with ctx = kp_nus*: one file of a system title (sys/title/<hi>/<lo>/<path>) */
+int kp_nus_fetch(void *nus, const char *rel, const uint8_t (*accept)[20], size_t count, kp_buf *out, char *why, size_t why_size);
 
 /* error codes */
 #define KP_OK 0

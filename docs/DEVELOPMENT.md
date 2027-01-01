@@ -37,7 +37,7 @@
 | `tools/texture.py` | GX2 텍스처 디코드(BFLIM·GTX·BFRES FTEX·TGA)와 인코드(BFLIM·BFRES FTEX·TGA; 독자 구현, 원본과 같은 형식·크기·타일·스위즐·피치, 바뀌지 않은 4×4 블록은 원본 바이트 유지) |
 | `tools/container.py` | 중첩 아카이브 읽기/쓰기: SARC·Yaz0·zlib·크기+zlib·NWF `.oma`·SA01(`.sgarc`)·BFRES 안 FTEX(이미지 데이터만 제자리), 안 바꾼 부분은 바이트 그대로, 여러 텍스처는 한 번에(`put_many`) |
 | `tools/image_diff.py` | 그림 한 장의 원본 대비 XOR 차분 만들기·적용하기(낱장 확인용) |
-| `tools/kpkg.py` | 본체 설치 패키지(KOPATCH 1, [docs/package-format.md](docs/package-format.md)) 빌더: `build`(build_release 결과와 자기 원본의 차분만 담음, 원본 바이트가 ADD에 들어가면 경고), `verify`(원본에 다시 적용해 해시 확인), `info`. 차분·감싸기·manifest는 `kpkg_diff.py`·`kpkg_wrap.py`·`kpkg_manifest.py`(외부 차분 코드 없이 자체 구현) |
+| `tools/kpkg.py` | 본체 설치 패키지(KOPATCH 1, [docs/package-format.md](package-format.md)) 빌더: `build`(build_release 결과와 자기 원본의 차분만 담음, 원본 바이트가 ADD에 들어가면 경고), `verify`(원본에 다시 적용해 해시 확인), `info`. 차분·감싸기·manifest는 `kpkg_diff.py`·`kpkg_wrap.py`·`kpkg_manifest.py`(외부 차분 코드 없이 자체 구현) |
 
 ## 빌드
 

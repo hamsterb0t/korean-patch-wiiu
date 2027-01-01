@@ -55,12 +55,16 @@ typedef struct {
     int (*file_exists)(void *ctx, const char *path);
     int (*file_rename)(void *ctx, const char *from, const char *to);
     int (*file_remove)(void *ctx, const char *path);
+    /* kp_options.fetch_original: originals from Nintendo's server. May be NULL: then it is never offered. */
+    int (*fetch_original)(void *ctx, const char *rel, const uint8_t (*accept)[20], size_t count, kp_buf *out, char *why,
+                          size_t why_size);
 } ui_platform;
 
 typedef struct {
     const char *mlc_root;    /* "storage_mlc:" on the console */
     const char *pkg_dir;     /* folder with manifest.txt */
     const char *backup_root; /* <pkg_dir>/backup */
+    const char *foreign_root;/* <pkg_dir>/backup-other: copies of another patch's files; NULL = none */
     const char *log_file;    /* <pkg_dir>/log.txt */
     const char *log_display; /* how to tell the user where the log is, e.g. "SD:/wiiu/kopatch/log.txt" */
     const char *region;      /* e.g. "USA", "?" if unknown */
@@ -150,6 +154,11 @@ typedef struct {
     int plug_offer;            /* confirm screen: restore can turn it off / install can turn it back on */
     int plug_on;               /* the choice (Y toggles); starts at 1 */
     ui_plug plug_result;       /* report screen */
+
+    /* originals from Nintendo's server (ui_platform.fetch_original) */
+    int fetch_offer;           /* confirm screen: X toggles it */
+    int fetch_on;              /* the choice: off for an install over unknown files, on otherwise */
+    int fetching;              /* a download is running */
 
     int unplug_hint;           /* UI_ST_EXIT came from a good report: say to power off and unplug for 10 s */
 } ui_app;

@@ -91,7 +91,7 @@ De schermen van het installatieprogramma **Korean Patch**. De twee startschermen
 6. Controleer de lijst, druk op **A** en houd **A** drie seconden ingedrukt om te beginnen. Zet het systeem niet uit en haal de SD-kaart er niet uit tot het klaar is.
 7. Als alles zonder problemen klaar is, druk je op **B** om terug te gaan naar het Wii U-menu. Zet het systeem uit met de POWER-knop, haal de stekker uit het stopcontact, wacht 10 seconden, steek hem er weer in en zet het systeem aan. Op het geteste systeem verscheen het nieuwe lettertype pas nadat de netadapter uit het stopcontact was gehaald, dus sla deze stap niet over.
 
-Het installatieprogramma controleert elk bestand voordat het dat bestand verandert. Is een bestand niet het origineel dat het verwacht (een andere regio, een andere systeemversie, een andere patch), dan installeert het niets en zegt het waarom. **Heb je eerder een andere Koreaanse patch gebruikt, zet dan eerst de originele bestanden terug.** Het installatieprogramma bewaart een back-up van de originelen in `wiiu/kopatch/backup/`; **X: Restore from backup** (terugzetten uit back-up) zet ze terug. Verwijder deze map niet. Staat de plug-in `kopatch-font.wps` op de SD-kaart, dan biedt het terugzetten ook aan om hem uit te zetten (**Y**, standaard ja): hij wordt hernoemd naar `kopatch-font.wps.off`, wat na een herstart werkt. Een latere installatie biedt aan om hem weer aan te zetten. De schermen van het installatieprogramma zijn in het Koreaans; met de knop − schakel je ze naar het Engels.
+Het installatieprogramma controleert elk bestand voordat het dat bestand verandert. Is een bestand niet het origineel dat het verwacht (een andere regio, een andere systeemversie, een andere patch), dan installeert het niets en zegt het waarom. Het installatieprogramma bewaart een back-up van de originelen in `wiiu/kopatch/backup/`; **X: Restore from backup** (terugzetten uit back-up) zet ze terug. Verwijder deze map niet. Staat de plug-in `kopatch-font.wps` op de SD-kaart, dan biedt het terugzetten ook aan om hem uit te zetten (**Y**, standaard ja): hij wordt hernoemd naar `kopatch-font.wps.off`, wat na een herstart werkt. Een latere installatie biedt aan om hem weer aan te zetten. De schermen van het installatieprogramma zijn in het Koreaans; met de knop − schakel je ze naar het Engels. Bestanden die een andere patch heeft veranderd, worden naar `wiiu/kopatch/backup-other/` gekopieerd. Druk je op het installatiescherm op **X**, dan downloadt het installatieprogramma de originelen van de server van Nintendo, zet ze terug en installeert. Terugzetten doet hetzelfde voor bestanden zonder back-up (internet nodig; nog niet op een echt systeem geprobeerd).
 
 ### Zonder het systeem te veranderen: de SD-lettertypeplug-in
 
@@ -135,6 +135,9 @@ Als `CafeStd.ttf` het Koreaanse lettertype van een oudere communitypatch uit 202
 Stopt het systeem midden in het installatieprogramma, dan staat er in de meeste gevallen nog een heel bestand op het systeem, en ruimt het installatieprogramma op bij de volgende start. Start het Wii U-menu niet op, gebruik dan je hersteltool en de back-up op de SD-kaart. [docs/INSTALL.md](../INSTALL.md) (in het Koreaans) legt de risico's, de belangrijkste bestanden en het herstel uitgebreid uit.
 
 ## Wat er getest is
+
+> [!IMPORTANT]
+> Het installatieprogramma van v1.1 is niet op een echt systeem gestart. De resultaten op een echt systeem hieronder zijn van v1.0.
 
 | Systeem | Systeemversie | Homebrew | Wat er getest is |
 |---|---|---|---|

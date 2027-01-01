@@ -8,16 +8,21 @@
 #else
 #include <sys/statvfs.h>
 #endif
+#include <ctype.h>
 #include <limits.h>
+#include <stddef.h>
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
 #include "kopatch.h"
 #include "../src/kp_internal.h"
+#ifndef _WIN32
+#include "../net/kp_http.h"
+#endif
 
 static const char *const kind_names[] = {
     "applied", "updated", "already", "restored", "already-original", "missing",
-    "skip-mismatch", "skip-backup", "skip-key", "recovered", "failed", "status", "check"
+    "skip-mismatch", "skip-backup", "skip-key", "recovered", "failed", "status", "begin", "check", "fetch", "kept-copy"
 };
 static const char *const state_names[] = { "missing", "original", "patched", "old-patch", "unknown" };
 
@@ -26,9 +31,11 @@ static void usage(void)
     fputs("usage:\n"
           "  kopatch status|apply|restore|recover --mlc <mlc01> --pkg <dir> --backup <dir>\n"
           "          [--key <file>] [--log <file>] [--dry-run] [--partial]\n"
+          "          [--other <dir>] [--originals <common key file> [--server <url>]]\n"
           "  kopatch diff-apply <kdf> <out> <src0> [ref...]\n"
           "  kopatch yaz0 c|d <in> <out> [align]\n"
           "apply checks every file first and installs nothing unless all are ready; --partial installs what it can\n"
+          "--other: keep copies of files that are another patch's; --originals: download originals that are needed\n"
           "exit: 0 ok, 1 not ready, or some files failed or were skipped, 2 usage or manifest error\n", stderr);
 }
 
@@ -104,10 +111,67 @@ static int free_space(void *ctx, int mlc, uint64_t *out)
     }
 }
 
+#ifndef _WIN32
+/* --originals: the download source. The title version is read from the mlc tree itself (code/title.tmd). */
+typedef struct { kp_options o; kp_nus *nus; kp_http http; } cli_ctx;
+
+static int installed_version(void *ctx, uint64_t tid)
+{
+    /* kp_nus_io has one ctx for get and title_version: it is x->http */
+    const cli_ctx *x = (const cli_ctx *)(const void *)((const char *)ctx - offsetof(cli_ctx, http));
+    char rel[64];
+    char *p;
+    kp_buf b;
+    int v = -1;
+    snprintf(rel, sizeof rel, "sys/title/%08x/%08x/code/title.tmd", (unsigned)(tid >> 32), (unsigned)tid);
+    p = kp_path_join(x->o.mlc_root, rel, NULL);
+    if (p && kp_read_file(p, &b) == KP_OK) {
+        if (b.size >= 0x1DE) v = (int)b.data[0x1DC] << 8 | b.data[0x1DD];
+        kp_buf_free(&b);
+    }
+    free(p);
+    return v;
+}
+
+static int fetch(void *ctx, const char *rel, const uint8_t (*accept)[20], size_t count, kp_buf *out, char *why, size_t why_size)
+{
+    return kp_nus_fetch(((cli_ctx *)ctx)->nus, rel, accept, count, out, why, why_size);
+}
+
+static int setup_originals(cli_ctx *x, const char *key_file, const char *server)
+{
+    kp_nus_io io;
+    kp_buf b;
+    size_t i, k;
+    const char *proxy = getenv("http_proxy");
+    memset(&io, 0, sizeof io);
+    if (kp_read_file(key_file, &b) != KP_OK) return -1;
+    /* the first run of exactly 32 hex digits */
+    for (i = 0; i + 32 <= b.size; i++) {
+        char hex[3] = {0};
+        for (k = 0; i + k < b.size && isxdigit(b.data[i + k]); k++) {}
+        if (k != 32) { i += k; continue; }
+        for (k = 0; k < 16; k++) { memcpy(hex, b.data + i + 2 * k, 2); io.common_key[k] = (uint8_t)strtoul(hex, NULL, 16); }
+        break;
+    }
+    i = i + 32 <= b.size;
+    kp_buf_free(&b);
+    if (!i) return -1;
+    x->http.base = server ? server : KP_NUS_URL;
+    x->http.proxy = proxy && *proxy ? proxy : NULL;
+    io.ctx = &x->http;
+    io.get = kp_http_get;
+    io.title_version = installed_version;
+    if (kp_nus_new(&io, &x->nus) != KP_OK) return -1;
+    x->o.fetch_original = fetch;
+    return 0;
+}
+#endif
+
 static void on_event(void *ctx, const kp_event *ev)
 {
     (void)ctx;
-    if (ev->kind == KP_EV_CHECK || ev->kind == KP_EV_BEGIN) return;
+    if (ev->kind == KP_EV_CHECK || ev->kind == KP_EV_BEGIN || ev->kind == KP_EV_FETCH) return;
     if (ev->kind == KP_EV_STATUS)
         printf("[%u/%u] %-10s %s%s%s\n", (unsigned)(ev->index + 1), (unsigned)ev->total, state_names[ev->state],
                ev->path, *ev->message ? "  -- " : "", ev->message);
@@ -172,7 +236,13 @@ static int cmd_yaz0(int argc, char **argv)
 
 int main(int argc, char **argv)
 {
+#ifndef _WIN32
+    static cli_ctx x;
+#define o x.o
+    const char *key_file = NULL, *server = NULL;
+#else
     kp_options o;
+#endif
     kp_manifest *m = NULL;
     kp_report r;
     char err[512];
@@ -197,12 +267,20 @@ int main(int argc, char **argv)
         else if (!strcmp(argv[i], "--backup")) dst = &o.backup_root;
         else if (!strcmp(argv[i], "--key")) dst = &o.bfttf_key_file;
         else if (!strcmp(argv[i], "--log")) dst = &o.log_file;
+        else if (!strcmp(argv[i], "--other")) dst = &o.foreign_root;
+#ifndef _WIN32
+        else if (!strcmp(argv[i], "--originals")) dst = &key_file;
+        else if (!strcmp(argv[i], "--server")) dst = &server;
+#endif
         if (!dst || i + 1 >= argc) { usage(); return 2; }
         *dst = argv[++i];
     }
     if (!o.mlc_root || !o.pkg_dir || (!o.backup_root && strcmp(cmd, "status") != 0)) { usage(); return 2; }
     o.on_event = on_event;
-    o.free_space = free_space; o.ctx = &o;
+    o.free_space = free_space; o.ctx = &o; /* free_space reads the options: they are the first member of x */
+#ifndef _WIN32
+    if (key_file && setup_originals(&x, key_file, server) != 0) { fprintf(stderr, "cannot read a common key from %s\n", key_file); return 2; }
+#endif
     if (o.backup_root) {
         /* the backup must live outside the mlc tree: with --backup == --mlc, "backing up" P would
          * find P itself and the patch would then replace the only copy of the original */
@@ -210,6 +288,14 @@ int main(int argc, char **argv)
         int ok_m = resolve(o.mlc_root, rm, sizeof rm), ok_b = resolve(o.backup_root, rb, sizeof rb);
         if (kp_roots_overlap(o.mlc_root, o.backup_root) || (ok_m && ok_b && kp_roots_overlap(rm, rb))) {
             fprintf(stderr, "--backup must be a folder outside --mlc (got %s inside %s)\n", o.backup_root, o.mlc_root);
+            return 2;
+        }
+    }
+    if (o.foreign_root) {
+        char rm[PATH_MAX], rf[PATH_MAX];
+        if (kp_roots_overlap(o.mlc_root, o.foreign_root) ||
+            (resolve(o.mlc_root, rm, sizeof rm) && resolve(o.foreign_root, rf, sizeof rf) && kp_roots_overlap(rm, rf))) {
+            fprintf(stderr, "--other must be a folder outside --mlc\n");
             return 2;
         }
     }
@@ -224,6 +310,10 @@ int main(int argc, char **argv)
     else if (!strcmp(cmd, "restore")) rc = kp_restore(&o, m, &r);
     else rc = kp_recover(&o, m, &r);
     kp_manifest_free(m);
+#ifndef _WIN32
+    kp_nus_free(x.nus);
+    if (r.fetched || r.foreign_saved) printf("originals downloaded %u, copies kept %u\n", (unsigned)r.fetched, (unsigned)r.foreign_saved);
+#endif
     if (rc != KP_OK) fprintf(stderr, "error: %s\n", kp_strerror(rc));
     if (rc != KP_OK && rc != KP_E_NOTREADY && rc != KP_E_FONT) return 2;
 
@@ -241,3 +331,6 @@ int main(int argc, char **argv)
     if (!strcmp(cmd, "status")) return r.failed ? 1 : 0;
     return (rc != KP_OK || r.failed || r.skipped) ? 1 : 0;
 }
+#ifndef _WIN32
+#undef o
+#endif

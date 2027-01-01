@@ -21,7 +21,8 @@ set(KOPATCH_APP_AUTHOR "hamsterb0t" CACHE STRING "Author field")
 set(KOPATCH_ICON "${CMAKE_CURRENT_SOURCE_DIR}/icons/installer.png" CACHE FILEPATH "128x128 icon (png/jpg/tga)")
 
 file(GLOB APP_SOURCES CONFIGURE_DEPENDS ${CMAKE_CURRENT_SOURCE_DIR}/src/*.c ${CMAKE_CURRENT_SOURCE_DIR}/src/*.cpp)
-file(GLOB ENGINE_SOURCES CONFIGURE_DEPENDS ${CMAKE_CURRENT_SOURCE_DIR}/../engine/src/*.c)
+file(GLOB ENGINE_SOURCES CONFIGURE_DEPENDS ${CMAKE_CURRENT_SOURCE_DIR}/../engine/src/*.c
+    ${CMAKE_CURRENT_SOURCE_DIR}/../engine/net/*.c)
 if(NOT ENGINE_SOURCES)
     message(FATAL_ERROR "engine/src/*.c not found: the installer links the kopatch engine (engine/).")
 endif()
@@ -31,7 +32,8 @@ list(FILTER ENGINE_SOURCES EXCLUDE REGEX ".*/(cli|main)[^/]*\\.c$")
 add_executable(kopatch ${APP_SOURCES} ${ENGINE_SOURCES})
 target_include_directories(kopatch PRIVATE
     ${CMAKE_CURRENT_SOURCE_DIR}/src
-    ${CMAKE_CURRENT_SOURCE_DIR}/../engine/include)
+    ${CMAKE_CURRENT_SOURCE_DIR}/../engine/include
+    ${CMAKE_CURRENT_SOURCE_DIR}/../engine/net)
 target_compile_options(kopatch PRIVATE $<$<COMPILE_LANGUAGE:C>:-std=gnu11> $<$<COMPILE_LANGUAGE:CXX>:-std=gnu++17> -O2 -Wall -Wextra)
 
 # libmocha installs into $DEVKITPRO/wut/usr (not on the default search path)

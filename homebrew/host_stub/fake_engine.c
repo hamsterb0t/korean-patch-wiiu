@@ -175,6 +175,20 @@ int kp_apply(const kp_options *o, const kp_manifest *m, kp_report *r)
             emit(o, KP_EV_MISSING, st, i, m->file_count, p, NULL); /* NULL message on purpose */
             break;
         case KP_ST_UNKNOWN:
+            if (o->fetch_original) {
+                kp_buf b = {0, 0, 0};
+                char why[64];
+                emit(o, KP_EV_FOREIGN, st, i, m->file_count, p, "copy of the file that is there now");
+                r->foreign_saved++;
+                emit(o, KP_EV_FETCH, st, i, m->file_count, p, "");
+                if (o->fetch_original(o->ctx, p, NULL, 0, &b, why, sizeof why) == KP_OK) {
+                    r->fetched++;
+                    r->applied++;
+                    g_fake.state[i] = KP_ST_PATCHED;
+                    emit(o, KP_EV_APPLIED, st, i, m->file_count, p, "original downloaded; ");
+                    break;
+                }
+            }
             r->skipped++;
             emit(o, KP_EV_SKIP_MISMATCH, st, i, m->file_count, p, "file differs from every known version");
             break;

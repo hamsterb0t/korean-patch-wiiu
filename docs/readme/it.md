@@ -91,7 +91,7 @@ Le schermate dell'installer **Korean Patch**. Le due schermate iniziali sono sta
 6. Controlla l'elenco, premi **A** e tieni premuto **A** per tre secondi per iniziare. Non spegnere la console e non togliere la scheda SD finché non ha finito.
 7. Quando finisce senza problemi, premi **B** per tornare al menu Wii U. Spegni la console con il pulsante POWER, scollega il cavo di alimentazione, aspetta 10 secondi, ricollegalo e accendi la console. Sulla console provata, il nuovo carattere è apparso solo dopo aver scollegato l'alimentatore, quindi non saltare questo passaggio.
 
-L'installer controlla ogni file prima di modificarlo. Se un file non è l'originale che si aspetta (un'altra regione, un'altra versione del sistema, un'altra patch), non installa nulla e ti dice perché. **Se in precedenza hai usato un'altra patch coreana, rimetti prima i file originali.** L'installer conserva un backup degli originali in `wiiu/kopatch/backup/`; **X: Restore from backup** (ripristina dal backup) li rimette al loro posto. Non eliminare questa cartella. Se il plugin `kopatch-font.wps` è sulla scheda SD, il ripristino propone anche di disattivarlo (**Y**, sì per impostazione predefinita): lo rinomina in `kopatch-font.wps.off`, e la modifica vale dopo un riavvio. Un'installazione successiva propone di riattivarlo. Le schermate dell'installer sono in coreano; il pulsante − le passa all'inglese.
+L'installer controlla ogni file prima di modificarlo. Se un file non è l'originale che si aspetta (un'altra regione, un'altra versione del sistema, un'altra patch), non installa nulla e ti dice perché. L'installer conserva un backup degli originali in `wiiu/kopatch/backup/`; **X: Restore from backup** (ripristina dal backup) li rimette al loro posto. Non eliminare questa cartella. Se il plugin `kopatch-font.wps` è sulla scheda SD, il ripristino propone anche di disattivarlo (**Y**, sì per impostazione predefinita): lo rinomina in `kopatch-font.wps.off`, e la modifica vale dopo un riavvio. Un'installazione successiva propone di riattivarlo. Le schermate dell'installer sono in coreano; il pulsante − le passa all'inglese. I file modificati da un'altra patch vengono copiati in `wiiu/kopatch/backup-other/`. Se premi **X** nella schermata di installazione, l'installer scarica gli originali dal server Nintendo, li rimette a posto e installa. Il ripristino fa lo stesso per i file senza backup (serve Internet; non ancora provato su una console vera).
 
 ### Senza modificare la console: plugin del carattere su SD
 
@@ -135,6 +135,9 @@ Se `CafeStd.ttf` è il font coreano di una vecchia patch amatoriale del 2022, il
 Se la console si ferma a metà dell'installazione, nella maggior parte dei casi sulla console resta comunque un file completo, e l'installer fa pulizia al suo avvio successivo. Se il menu Wii U non si avvia, usa il tuo strumento di riparazione e il backup sulla scheda SD. [docs/INSTALL.md](../INSTALL.md) (in coreano) spiega in dettaglio i rischi, i file più importanti e la riparazione.
 
 ## Cosa è stato provato
+
+> [!IMPORTANT]
+> L'installer della v1.1 non è stato avviato su una console vera. I risultati su console vera qui sotto sono della v1.0.
 
 | Console | Sistema | Homebrew | Cosa è stato provato |
 |---|---|---|---|

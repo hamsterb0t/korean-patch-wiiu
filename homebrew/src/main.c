@@ -29,6 +29,7 @@ int main(int argc, char **argv)
     cfg.mlc_root = WIIU_MLC_ROOT;
     cfg.pkg_dir = WIIU_SD_BASE;
     cfg.backup_root = WIIU_SD_BASE "/backup";
+    cfg.foreign_root = WIIU_SD_BASE "/backup-other";
     cfg.log_file = WIIU_SD_BASE "/log.txt";
     cfg.log_display = "SD:/wiiu/kopatch/log.txt";
     cfg.region = region;

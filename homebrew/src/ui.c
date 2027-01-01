@@ -44,6 +44,8 @@ const char *ui_result_tag(kp_event_kind k)
     case KP_EV_STATUS: return "status";
     case KP_EV_BEGIN: return "begin";
     case KP_EV_CHECK: return "ready";
+    case KP_EV_FETCH: return "download";
+    case KP_EV_FOREIGN: return "copied";
     }
     return "?";
 }
@@ -83,6 +85,8 @@ static const char *result_tag(const ui_app *app, kp_event_kind k)
     case KP_EV_STATUS: return "상태";
     case KP_EV_BEGIN: return "시작";
     case KP_EV_CHECK: return "준비됨";
+    case KP_EV_FETCH: return "받는 중";
+    case KP_EV_FOREIGN: return "사본 남김";
     }
     return "?";
 }
@@ -170,7 +174,15 @@ static const char *reason(const ui_app *app, const char *msg)
         {"removed ", "중단된 설치의 흔적을 지웠습니다"},
         {"file is not a known", "모르는 파일이라 그대로 두었습니다"},
         {"file differs", "모르는 파일이라 그대로 두었습니다"},
-        {"no variant matches", "모르는 파일이라 그대로 둡니다"}};
+        {"no variant matches", "모르는 파일이라 그대로 둡니다"},
+        {"original downloaded", "닌텐도 서버에서 원본을 받아 썼습니다"},
+        {"no original: cannot reach", "닌텐도 서버에 연결 못 함 (인터넷 연결과 차단 설정 확인)"},
+        {"no original: the download server", "닌텐도 서버에 연결 못 함 (인터넷 연결과 차단 설정 확인)"},
+        {"no original: the connection", "받는 중에 연결이 끊겼습니다. 다시 해 주세요"},
+        {"no original: the server's file is not", "서버의 파일이 패키지의 원본과 다릅니다 (본체 버전 확인)"},
+        {"no original", "원본을 받지 못했습니다 (log.txt 확인)"},
+        {"cannot keep a copy", "지금 파일의 사본을 SD에 남기지 못해 그대로 두었습니다"},
+        {"cannot move the other backup", "SD의 다른 백업을 옮기지 못했습니다"}};
     size_t i;
     if (KO)
         for (i = 0; i < sizeof(M) / sizeof(M[0]); i++)
@@ -249,12 +261,14 @@ static uint64_t backup_need(const ui_app *app)
     for (i = 0; i < app->entry_count && i < app->manifest->file_count; i++) {
         const kp_file *f = &app->manifest->files[i];
         uint64_t biggest = 0;
-        if (app->entries[i].state != KP_ST_ORIGINAL)
+        if (app->entries[i].state != KP_ST_ORIGINAL &&
+            !(app->entries[i].state == KP_ST_UNKNOWN && app->pf && app->pf->fetch_original))
             continue;
         for (v = 0; v < f->variant_count; v++)
             if (f->variants[v].orig_size > biggest)
                 biggest = f->variants[v].orig_size;
-        need += biggest;
+        /* an unknown file: a copy of what is there now, and the downloaded original */
+        need += app->entries[i].state == KP_ST_UNKNOWN ? 2 * biggest : biggest;
     }
     return need;
 }
@@ -302,6 +316,11 @@ static void on_event(void *ctx, const kp_event *ev)
     e = ev->index < app->entry_count ? &app->entries[ev->index] : NULL;
     app->space = 0;
     app->prog_total = ev->total;
+    app->fetching = ev->kind == KP_EV_FETCH;
+    if (ev->kind == KP_EV_FETCH || ev->kind == KP_EV_FOREIGN) { /* not a result of the file */
+        present(app);
+        return;
+    }
 
     if (ev->kind == KP_EV_BEGIN) { /* the check is over: the bar starts again and counts the files done */
         if (!app->writing)
@@ -366,6 +385,13 @@ static int keep_owner(void *ctx, const char *from, const char *to, char *note, s
     return pf && pf->keep_owner ? pf->keep_owner(pf->ctx, from, to, note, note_size) : 0;
 }
 
+static int fetch_original(void *ctx, const char *rel, const uint8_t (*accept)[20], size_t count, kp_buf *out, char *why,
+                          size_t why_size)
+{
+    const ui_platform *pf = ((ui_app *)ctx)->pf;
+    return pf->fetch_original(pf->ctx, rel, accept, count, out, why, why_size);
+}
+
 static void fill_options(const ui_app *app, kp_options *o, int writes)
 {
     memset(o, 0, sizeof(*o));
@@ -378,6 +404,8 @@ static void fill_options(const ui_app *app, kp_options *o, int writes)
     o->on_event = on_event;
     o->free_space = free_space;
     o->keep_owner = keep_owner;
+    o->foreign_root = writes ? app->cfg.foreign_root : NULL;
+    o->fetch_original = writes && app->fetch_offer && app->fetch_on ? fetch_original : NULL;
     o->ctx = (void *)app;
 }
 
@@ -391,6 +419,7 @@ static void begin_run(ui_app *app, ui_op op)
     app->writing = 0;
     app->begun = 0;
     app->space = 0;
+    app->fetching = 0;
     app->prog_path = NULL;
     app->last_path = NULL;
     app->busy_since = now_ms(app);
@@ -548,6 +577,10 @@ static void enter_confirm(ui_app *app, ui_op op)
     app->sd_free_asked = 0;
     app->plug_offer = plug_offer(app, op);
     app->plug_on = 1;
+    app->fetch_offer = app->pf && app->pf->fetch_original &&
+                       (op == UI_OP_RESTORE || count_state(app, KP_ST_UNKNOWN) + count_state(app, KP_ST_OLD_PATCH) > 0);
+    /* replacing another patch's files is the user's decision; everything else only needs the originals back */
+    app->fetch_on = !(op == UI_OP_INSTALL && count_state(app, KP_ST_UNKNOWN) > 0);
     if (op == UI_OP_INSTALL) {
         uint64_t freeb = 0;
         begin_run(app, UI_OP_SPACE);
@@ -631,7 +664,8 @@ void ui_input(ui_app *app, uint32_t pressed, uint32_t held)
         }
         if (pressed & UI_BTN_A) {
             /* leftovers: the engine repairs an interrupted run first, also when nothing else is to do */
-            if (count_state(app, KP_ST_ORIGINAL) + count_state(app, KP_ST_OLD_PATCH) + app->status_report.leftovers > 0)
+            if (count_state(app, KP_ST_ORIGINAL) + count_state(app, KP_ST_OLD_PATCH) + app->status_report.leftovers +
+                    (app->pf && app->pf->fetch_original ? count_state(app, KP_ST_UNKNOWN) : 0) > 0)
                 enter_confirm(app, UI_OP_INSTALL);
             else
                 app->note = UI_NOTE_NO_INSTALL;
@@ -666,6 +700,13 @@ void ui_input(ui_app *app, uint32_t pressed, uint32_t held)
         }
         if ((pressed & UI_BTN_Y) && app->plug_offer)
             app->plug_on = !app->plug_on;
+        if ((pressed & UI_BTN_X) && app->fetch_offer) {
+            app->fetch_on = !app->fetch_on;
+            app->hold_armed = 0; /* the choice changed: A has to be let go and held again */
+            app->hold_start = 0;
+            app->hold_ms = 0;
+            break;
+        }
         if (!(held & UI_BTN_A)) {
             app->hold_armed = 1;
             app->hold_start = 0;
@@ -880,7 +921,10 @@ static void render_main(const ui_app *app, ui_screen *s)
         scr_printf(s, 4, "%s", KO ? "중단된 설치가 있습니다! 전원을 끄기 전에 A나 X를 눌러 주세요."
                                   : "INTERRUPTED RUN: press A or X before turning the power off!");
     else if (unknown > 0)
-        scr_printf(s, 4, "%s", KO ? "알 수 없는 파일은 건드리지 않습니다." : "UNKNOWN files do not match: they will be left untouched.");
+        scr_printf(s, 4, "%s", !(app->pf && app->pf->fetch_original)
+                                   ? (KO ? "알 수 없는 파일은 건드리지 않습니다." : "UNKNOWN files do not match: they will be left untouched.")
+                                   : KO ? "알 수 없는 파일(다른 패치 등)은 A에서 원본으로 바꿀지 고를 수 있습니다."
+                                        : "UNKNOWN files (another patch?): press A to choose what to do.");
     else if (app->cfg.gamepad) {
         scr_printf(s, 4, "%s", KO ? "게임패드 자체 화면(연결·설정 그림)도 한국어로 바꾸려면 + 를 누르세요."
                                   : "Press + to put the GamePad's own screens in Korean.");
@@ -908,8 +952,8 @@ static void render_confirm(const ui_app *app, ui_screen *s)
             txt_size(a, sizeof(a), app->sd_free);
             scr_printf(s, 7, KO ? "SD 빈 공간 %s, 백업에 필요한 공간 약 %s" : "SD free: %s  Backup needs about: %s", a, b);
             if (app->sd_free < app->backup_need + 1024u * 1024u) {
-                scr_printf(s, 8, "%s", KO ? "SD 카드에 백업할 공간이 부족해 보입니다!" : "WARNING: the SD card looks too full for the backup!");
-                row(s, 8, TS_BAD);
+                scr_printf(s, 16, "%s", KO ? "SD 카드에 백업할 공간이 부족해 보입니다!" : "WARNING: the SD card looks too full for the backup!");
+                row(s, 16, TS_BAD);
             }
         } else {
             scr_printf(s, 7, KO ? "SD 빈 공간 확인 못 함, 백업에 필요한 공간 약 %s" : "SD free: unknown  Backup needs about: %s", b);
@@ -919,7 +963,26 @@ static void render_confirm(const ui_app *app, ui_screen *s)
         scr_printf(s, 3, "%s", KO ? "설치 전 파일로 되돌릴까요?" : "RESTORE ORIGINAL FILES FROM THE BACKUP");
         scr_printf(s, 4, "%s", KO ? "SD:/wiiu/kopatch/backup/의 원본을 본체에 다시 씁니다." : "Copies the originals in SD:/wiiu/kopatch/backup/ back to");
         scr_printf(s, 5, "%s", KO ? "확인된 백업만 쓰고, 백업은 지우지 않습니다." : "the system. Only verified backups are used; they are kept.");
-        scr_printf(s, 6, "%s", KO ? "백업이 없는 파일은 건너뜁니다." : "Files without a valid backup are skipped.");
+        if (!(app->fetch_offer && app->fetch_on))
+            scr_printf(s, 6, "%s", KO ? "백업이 없는 파일은 건너뜁니다." : "Files without a valid backup are skipped.");
+    }
+    if (app->fetch_offer) {
+        unsigned unknown = (unsigned)count_state(app, KP_ST_UNKNOWN);
+        const char *yes = app->fetch_on ? (KO ? "[예]" : "[yes]") : (KO ? "[아니요]" : "[no]");
+        if (app->op == UI_OP_INSTALL && unknown > 0) {
+            scr_printf(s, 8, KO ? "X: 알 수 없는 파일 %u개를 닌텐도 원본으로 바꾼 뒤 설치  %s"
+                                : "X: put Nintendo's originals over %u unknown file(s)  %s", unknown, yes);
+            scr_printf(s, 13, "%s", app->fetch_on
+                           ? (KO ? "지금 파일은 backup-other/에 남깁니다. 인터넷 연결이 필요합니다."
+                                 : "Current files are kept in backup-other/. Needs the Internet.")
+                           : (KO ? "아니요: 설치하지 않고, 지금 파일의 사본만 backup-other/에 남깁니다."
+                                 : "No: nothing is installed; copies go to backup-other/."));
+        } else {
+            scr_printf(s, 8, KO ? "X: 백업이 없으면 닌텐도 서버에서 원본 받기  %s" : "X: download originals that have no backup  %s", yes);
+            scr_printf(s, 13, "%s", app->fetch_on ? (KO ? "받을 때는 인터넷 연결이 필요합니다." : "Downloading needs the Internet.") : "");
+        }
+        row(s, 8, app->fetch_on ? TS_GOOD : TS_WARN);
+        row(s, 13, TS_DIM);
     }
     if (app->plug_offer) {
         const char *yes = app->plug_on ? (KO ? "[예]" : "[yes]") : (KO ? "[아니요]" : "[no]");
@@ -981,6 +1044,10 @@ static void render_working(const ui_app *app, ui_screen *s)
         else if (inst)
             scr_printf(s, 7, "%s", KO ? "2/2 단계: 본체에 쓰는 중" : "Step 2 of 2: writing to the console");
     }
+    if (app->fetching) {
+        scr_printf(s, 6, "%s", KO ? "닌텐도 서버에서 원본을 받는 중 (파일에 따라 몇 분)" : "Downloading an original from Nintendo's server...");
+        row(s, 6, TS_GOOD);
+    }
     pct = app->prog_total ? (int)(app->prog_done * 100 / app->prog_total) : 0;
     scr_printf(s, 8, KO ? "%u / %u개  (%d%%)" : "File %u of %u  (%d%%)", (unsigned)app->prog_done, (unsigned)app->prog_total, pct);
     scr_bar(s, 9, app->prog_done, app->prog_total);
@@ -1031,7 +1098,11 @@ static void render_report(const ui_app *app, ui_screen *s)
         scr_printf(s, 2, KO ? "%s는 끝났지만 문제가 있습니다. 아래 실패/건너뜀을 보세요." : "%s finished with problems - see FAILED/SKIP below.", what);
     else {
         good = 1;
-        scr_printf(s, 2, KO ? "%s가 끝났습니다. 모두 정상입니다." : "%s finished successfully.", what);
+        if (r->fetched)
+            scr_printf(s, 2, KO ? "%s가 끝났습니다. 모두 정상입니다. (원본 %u개 내려받음)" : "%s finished successfully. Originals downloaded: %u",
+                       what, (unsigned)r->fetched);
+        else
+            scr_printf(s, 2, KO ? "%s가 끝났습니다. 모두 정상입니다." : "%s finished successfully.", what);
     }
     row(s, 2, good ? TS_GOOD : TS_BAD);
     scr_printf(s, 3, KO ? "설치함 %u   새로 바꿈 %u   이미 설치됨 %u   되돌림 %u   이미 원본 %u" : "Applied %u  Updated %u  Already %u  Restored %u  Orig-ok %u",

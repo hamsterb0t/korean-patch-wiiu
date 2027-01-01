@@ -13,9 +13,9 @@ WUT=$DEVKITPRO/wut
 [ -f "$DEVKITPRO/portlibs/ppc/lib/libz.a" ] || { echo "ppc-zlib이 없습니다" >&2; exit 1; }
 mkdir -p "$out/obj"
 mach=(-mcpu=750 -meabi -mhard-float -DESPRESSO -D__WIIU__ -D__WUT__)
-inc=(-I"$here/src" -I"$root/engine/include" -I"$WUT/usr/include" -isystem "$WUT/include" -isystem "$DEVKITPRO/portlibs/ppc/include")
+inc=(-I"$here/src" -I"$root/engine/include" -I"$root/engine/net" -I"$WUT/usr/include" -isystem "$WUT/include" -isystem "$DEVKITPRO/portlibs/ppc/include")
 objs=()
-for f in "$here"/src/*.c "$root"/engine/src/*.c; do
+for f in "$here"/src/*.c "$root"/engine/src/*.c "$root"/engine/net/*.c; do
     b=$(basename "$f" .c)
     case $b in cli*|main_*) continue ;; esac   # PC용 명령줄 앞단은 자기 main()이 있다
     case $f in "$root"/engine/*) o=$out/obj/engine_$b.o ;; *) o=$out/obj/app_$b.o ;; esac

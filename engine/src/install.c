@@ -24,13 +24,17 @@ typedef struct {
     int checking;              /* preflight: "missing" and "already" are not reported */
     kp_event_kind last;        /* last event emitted */
     char owner[96];            /* what keep_owner said about the last file */
+    uint8_t (*got)[20];        /* per file: SHA-1 of the original downloaded in this run and stored as B/P */
+    uint8_t *got_set;
+    int net_down;              /* the download source could not be reached */
+    char why[160];             /* why the last download failed */
 } run;
 
 typedef struct { char *p, *ptmp, *pold, *b, *btmp; } fpaths;
 
 static const char *const kind_names[] = {
     "applied", "updated", "already", "restored", "already-original", "missing",
-    "skip-mismatch", "skip-backup", "skip-key", "recovered", "failed", "status", "begin", "check"
+    "skip-mismatch", "skip-backup", "skip-key", "recovered", "failed", "status", "begin", "check", "fetch", "kept-copy"
 };
 static const char *const state_names[] = { "missing", "original", "patched", "old-patch", "unknown" };
 
@@ -74,13 +78,14 @@ static void emit(run *R, kp_event_kind kind, kp_state st, size_t idx, const char
     case KP_EV_SKIP_MISMATCH: case KP_EV_SKIP_BACKUP: case KP_EV_SKIP_KEY: r->skipped++; break;
     case KP_EV_RECOVERED: r->recovered++; break;
     case KP_EV_FAILED: r->failed++; break;
-    case KP_EV_STATUS: case KP_EV_BEGIN: case KP_EV_CHECK: break;
+    case KP_EV_FOREIGN: r->foreign_saved++; break;
+    case KP_EV_STATUS: case KP_EV_BEGIN: case KP_EV_CHECK: case KP_EV_FETCH: break;
     }
-    if (kind != KP_EV_BEGIN) R->last = kind;
+    if (kind != KP_EV_BEGIN && kind != KP_EV_FETCH && kind != KP_EV_FOREIGN) R->last = kind;
     ev.kind = kind; ev.state = st; ev.index = idx; ev.total = R->m->file_count;
     ev.path = path; ev.message = msg;
     if (R->o->on_event) R->o->on_event(R->o->ctx, &ev);
-    if (kind == KP_EV_CHECK || kind == KP_EV_BEGIN) return; /* progress only, not logged */
+    if (kind == KP_EV_CHECK || kind == KP_EV_BEGIN || kind == KP_EV_FETCH) return; /* progress only, not logged */
     if (kind == KP_EV_STATUS)
         snprintf(line, sizeof line, "%s %u/%u %s: %s%s%s", kind_names[kind], (unsigned)(idx + 1),
                  (unsigned)R->m->file_count, path, state_names[st], *msg ? " - " : "", msg);
@@ -330,9 +335,121 @@ static int ensure_backup(const fpaths *fp, const uint8_t *orig, size_t n, const 
     return 0;
 }
 
+/* ---------------------------------------------------------------- other patches and downloads */
+
+/* keep what is at `rel` now (another patch, say) under foreign_root. 0 = a verified copy is there (or none is wanted) */
+static int keep_foreign(run *R, size_t idx, const char *rel, const uint8_t *data, size_t n, const char **why)
+{
+    uint8_t sha[20], got[20];
+    uint64_t gotn = 0;
+    char suffix[16] = "", *b = NULL, *tmp = NULL;
+    int i, ret = -1;
+    if (R->o->dry_run || !R->o->foreign_root || !*R->o->foreign_root) return 0;
+    kp_sha1(data, n, sha);
+    *why = "cannot keep a copy of the file; left untouched";
+    for (i = 1; i < 100; i++) {
+        if (i > 1) snprintf(suffix, sizeof suffix, ".%d", i);
+        free(b);
+        if (!(b = kp_path_join(R->o->foreign_root, rel, suffix))) return -1;
+        if (kp_path_exists(b) == 0) break;
+        if (kp_sha1_file(b, got, NULL) == KP_OK && !memcmp(got, sha, 20)) { free(b); return 0; } /* kept before */
+    }
+    if (i < 100 && (tmp = kp_strcat3(b, ".kptmp", "")) != NULL && kp_mkdirs_for(b) == KP_OK) {
+        if (kp_write_file(tmp, data, n) == KP_OK && kp_sha1_file(tmp, got, &gotn) == KP_OK && gotn == (uint64_t)n &&
+            !memcmp(got, sha, 20) && kp_rename(tmp, b) == KP_OK) {
+            ret = 0;
+            emit(R, KP_EV_FOREIGN, KP_ST_UNKNOWN, idx, rel, "%s%s", "copy of the file that is there now", suffix);
+        } else {
+            kp_remove(tmp);
+        }
+    }
+    free(b); free(tmp);
+    return ret;
+}
+
+/* the genuine file `rel` from kp_options.fetch_original, checked. 0 ok, else -1 with R->why */
+static int download(run *R, size_t idx, const char *rel, const uint8_t (*accept)[20], size_t count, kp_buf *out)
+{
+    uint8_t sha[20];
+    char why[128] = "";
+    size_t i;
+    int rc;
+    kp_buf_init(out);
+    if (R->net_down) { snprintf(R->why, sizeof R->why, "no original: the download server cannot be reached"); return -1; }
+    emit(R, KP_EV_FETCH, KP_ST_UNKNOWN, idx, rel, NULL);
+    rc = R->o->fetch_original(R->o->ctx, rel, accept, count, out, why, sizeof why);
+    if (rc == KP_OK) {
+        kp_sha1(out->data, out->size, sha);
+        for (i = 0; i < count; i++)
+            if (!memcmp(sha, accept[i], 20)) { R->r->fetched++; return 0; }
+        kp_buf_free(out);
+        snprintf(why, sizeof why, "the downloaded file is not the original");
+    }
+    if (rc == KP_E_IO) R->net_down = 1;
+    snprintf(R->why, sizeof R->why, "no original: %s", why[0] ? why : kp_strerror(rc));
+    return -1;
+}
+
+/* B/P exists with other contents (an older system version, say): move it aside, never delete it */
+static int retire_backup(const fpaths *fp)
+{
+    char suffix[16];
+    int i;
+    for (i = 1; i < 100; i++) {
+        char *to;
+        int rc, there;
+        snprintf(suffix, sizeof suffix, i > 1 ? ".old%d" : ".old", i);
+        if (!(to = kp_strcat3(fp->b, suffix, ""))) return -1;
+        there = kp_path_exists(to);
+        rc = there ? KP_E_IO : kp_rename(fp->b, to);
+        free(to);
+        if (!there) return rc == KP_OK ? 0 : -1;
+    }
+    return -1;
+}
+
+static int ensure_backup(const fpaths *fp, const uint8_t *orig, size_t n, const uint8_t orig_sha1[20], const char **why);
+
+/* The original of f for this console, downloaded and stored as B/P (once per run). *vi = its variant. */
+static int server_original(run *R, size_t idx, const kp_file *f, const fpaths *fp, kp_buf *out, int *vi, const char **why)
+{
+    uint8_t (*accept)[20];
+    uint8_t sha[20];
+    size_t i;
+    int rc;
+
+    kp_buf_init(out);
+    if (!fp->b) { *why = "no backup folder given"; return -1; }
+    if (R->got_set && R->got_set[idx] && kp_read_file(fp->b, out) == KP_OK) {
+        kp_sha1(out->data, out->size, sha);
+        if (!memcmp(sha, R->got[idx], 20) && (*vi = find_orig(f, sha)) >= 0) return 0;
+        kp_buf_free(out);
+    }
+    accept = (uint8_t (*)[20])malloc(f->variant_count * 20);
+    if (!accept) { *why = "out of memory"; return -1; }
+    for (i = 0; i < f->variant_count; i++) memcpy(accept[i], f->variants[i].orig_sha1, 20);
+    rc = download(R, idx, f->path, (const uint8_t (*)[20])accept, f->variant_count, out);
+    free(accept);
+    if (rc != 0) { *why = R->why; return -1; }
+    kp_sha1(out->data, out->size, sha);
+    *vi = find_orig(f, sha);
+    if (!R->o->dry_run) {
+        uint8_t old[20];
+        if (kp_path_exists(fp->b) == 1 && (kp_sha1_file(fp->b, old, NULL) != KP_OK || memcmp(old, sha, 20) != 0) &&
+            retire_backup(fp) != 0) {
+            *why = "cannot move the other backup aside";
+            kp_buf_free(out);
+            return -1;
+        }
+        if (ensure_backup(fp, out->data, out->size, sha, why) != 0) { kp_buf_free(out); return -1; }
+        if (R->got_set) { R->got_set[idx] = 1; memcpy(R->got[idx], sha, 20); }
+    }
+    return 0;
+}
+
 /* ---------------------------------------------------------------- per-file operations */
 
-static int read_ref(run *R, const kp_ref *ref, kp_buf *out)
+static int read_ref(run *R, size_t idx, const kp_ref *ref, kp_buf *out)
 {
     char *p;
     uint8_t sha[20];
@@ -347,6 +464,20 @@ static int read_ref(run *R, const kp_ref *ref, kp_buf *out)
             kp_buf_free(out);
         }
         free(p);
+    }
+    /* changed on the console and not saved: take the original, and keep it where this function looks */
+    if (R->o->fetch_original && download(R, idx, ref->path, (const uint8_t (*)[20])&ref->sha1, 1, out) == 0) {
+        if (!R->o->dry_run && R->o->backup_root && *R->o->backup_root &&
+            (p = kp_path_join(R->o->backup_root, ref->path, NULL)) != NULL) {
+            fpaths fp;
+            const char *why;
+            memset(&fp, 0, sizeof fp);
+            fp.b = p;
+            fp.btmp = kp_strcat3(p, ".kptmp", "");
+            if (fp.btmp && kp_path_exists(p) == 0) (void)ensure_backup(&fp, out->data, out->size, ref->sha1, &why);
+            free(fp.btmp); free(p);
+        }
+        return KP_OK;
     }
     return KP_E_HASH;
 }
@@ -376,7 +507,7 @@ static int build_result(run *R, size_t idx, const kp_file *f, const kp_variant *
     lens = (size_t *)calloc(nref + 1, sizeof(size_t));
     if (!refs || !srcs || !lens) { emit(R, KP_EV_FAILED, st, idx, f->path, "out of memory"); goto out; }
     for (i = 0; i < nref; i++) {
-        if (read_ref(R, &v->refs[i], &refs[i]) != KP_OK) {
+        if (read_ref(R, idx, &v->refs[i], &refs[i]) != KP_OK) {
             emit(R, KP_EV_FAILED, st, idx, f->path, "reference %s not found with the expected hash", v->refs[i].path);
             goto out;
         }
@@ -424,8 +555,9 @@ typedef struct {
     classif c;
     kp_buf backup;
     const kp_variant *v;
-    const uint8_t *orig; size_t orig_n; /* the original: in c.raw, or in backup for an update */
+    const uint8_t *orig; size_t orig_n; /* the original: in c.raw, or in backup (SD card or downloaded) */
     int update;
+    int fetched;  /* downloaded: a file of another patch, or an old patch without a usable backup */
 } plan;
 
 static void plan_free(plan *p) { kp_buf_free(&p->c.raw); kp_buf_free(&p->backup); paths_free(&p->fp); }
@@ -447,35 +579,49 @@ static int plan_one(run *R, size_t idx, const kp_file *f, plan *p)
     switch (c->st) {
     case KP_ST_MISSING: if (!R->checking) emit(R, KP_EV_MISSING, c->st, idx, f->path, ""); return 0;
     case KP_ST_PATCHED: if (!R->checking) emit(R, KP_EV_ALREADY, c->st, idx, f->path, ""); return 0;
-    case KP_ST_UNKNOWN:
-        if (c->need_key) emit(R, KP_EV_SKIP_KEY, c->st, idx, f->path, "bfttf key file missing or malformed");
-        else emit(R, KP_EV_SKIP_MISMATCH, c->st, idx, f->path, "file is neither the original nor a known patch; left untouched");
-        return 0;
+    case KP_ST_UNKNOWN: {
+        const char *why = "";
+        if (c->need_key) { emit(R, KP_EV_SKIP_KEY, c->st, idx, f->path, "bfttf key file missing or malformed"); return 0; }
+        if (keep_foreign(R, idx, f->path, c->raw.data, c->raw.size, &why) != 0) { emit(R, KP_EV_SKIP_BACKUP, c->st, idx, f->path, "%s", why); return 0; }
+        if (!R->o->fetch_original) {
+            emit(R, KP_EV_SKIP_MISMATCH, c->st, idx, f->path, "file is neither the original nor a known patch; left untouched");
+            return 0;
+        }
+        if (server_original(R, idx, f, &p->fp, &p->backup, &w, &why) != 0) { emit(R, KP_EV_SKIP_MISMATCH, c->st, idx, f->path, "%s", why); return 0; }
+        p->v = &f->variants[w];
+        p->orig = p->backup.data; p->orig_n = p->backup.size;
+        p->fetched = 1;
+        break;
+    }
     case KP_ST_ORIGINAL:
         p->v = &f->variants[c->vi];
         p->orig = c->raw.data; p->orig_n = c->raw.size;
         break;
-    case KP_ST_OLD_PATCH:
-        if (!p->fp.b || kp_read_file(p->fp.b, &p->backup) != KP_OK) {
-            emit(R, KP_EV_SKIP_BACKUP, c->st, idx, f->path, "older patch found but no backup of the original");
-            return 0;
+    case KP_ST_OLD_PATCH: {
+        const char *bad = NULL;
+        if (!p->fp.b || kp_read_file(p->fp.b, &p->backup) != KP_OK) bad = "older patch found but no backup of the original";
+        else {
+            kp_sha1(p->backup.data, p->backup.size, sha);
+            if ((w = find_orig(f, sha)) < 0) bad = "older patch found but the backup is not a known original";
+            else if (!variant_makes(&f->variants[w], c->usha)) bad = "backup belongs to another system version of this file";
         }
-        kp_sha1(p->backup.data, p->backup.size, sha);
-        if ((w = find_orig(f, sha)) < 0) {
-            emit(R, KP_EV_SKIP_BACKUP, c->st, idx, f->path, "older patch found but the backup is not a known original");
-            return 0;
-        }
-        if (!variant_makes(&f->variants[w], c->usha)) {
-            emit(R, KP_EV_SKIP_BACKUP, c->st, idx, f->path, "backup belongs to another system version of this file");
-            return 0;
+        if (bad) {
+            const char *why = bad;
+            kp_buf_free(&p->backup);
+            if (!R->o->fetch_original || server_original(R, idx, f, &p->fp, &p->backup, &w, &why) != 0) {
+                emit(R, KP_EV_SKIP_BACKUP, c->st, idx, f->path, "%s", why);
+                return 0;
+            }
+            p->fetched = 1;
         }
         p->v = &f->variants[w];
         p->orig = p->backup.data; p->orig_n = p->backup.size;
         p->update = 1;
         break;
     }
+    }
     if (!p->fp.b) { emit(R, KP_EV_SKIP_BACKUP, c->st, idx, f->path, "no backup folder given"); return 0; }
-    if (!p->update) {
+    if (!p->update && !p->fetched) {
         /* refuse early when a foreign backup is in the way, before doing any work */
         e = kp_path_exists(p->fp.b);
         if (e == 2) { emit(R, KP_EV_SKIP_BACKUP, c->st, idx, f->path, "backup path is a folder"); return 0; }
@@ -503,7 +649,8 @@ static void apply_one(run *R, size_t idx, const kp_file *f)
     if (ensure_backup(&p.fp, p.orig, p.orig_n, p.v->orig_sha1, &why) != 0) { emit(R, KP_EV_SKIP_BACKUP, p.c.st, idx, f->path, "%s", why); goto out; }
     kp_buf_free(&p.c.raw); kp_buf_free(&p.backup); /* orig is no longer needed */
     if (replace_file(R, &p.fp, packed.data, packed.size, &why, &note) != KP_OK) { emit(R, KP_EV_FAILED, p.c.st, idx, f->path, "%s", why); goto out; }
-    emit(R, p.update ? KP_EV_UPDATED : KP_EV_APPLIED, p.c.st, idx, f->path, "%s%s", R->owner, *note && !R->owner[0] ? note + 1 : note);
+    emit(R, p.update ? KP_EV_UPDATED : KP_EV_APPLIED, p.c.st, idx, f->path, "%s%s%s", p.fetched ? "original downloaded; " : "",
+         R->owner, *note && !R->owner[0] ? note + 1 : note);
 out:
     kp_buf_free(&packed);
     plan_free(&p);
@@ -562,7 +709,7 @@ static void check_one(run *R, size_t idx, const kp_file *f, space *sp)
     if (rc != KP_OK) { emit(R, KP_EV_FAILED, p.c.st, idx, f->path, "cannot read diff %s", p.v->diff); goto out; }
     if (memcmp(sha, p.v->diff_sha1, 20) != 0) { emit(R, KP_EV_FAILED, p.c.st, idx, f->path, "diff %s hash mismatch (damaged package?)", p.v->diff); goto out; }
     for (i = 0; i < p.v->ref_count; i++) {
-        if (read_ref(R, &p.v->refs[i], &b) != KP_OK) {
+        if (read_ref(R, idx, &p.v->refs[i], &b) != KP_OK) {
             emit(R, KP_EV_FAILED, p.c.st, idx, f->path, "reference %s not found with the expected hash", p.v->refs[i].path);
             goto out;
         }
@@ -570,7 +717,9 @@ static void check_one(run *R, size_t idx, const kp_file *f, space *sp)
     }
     /* space: the backups add up; on the system storage the old file stays until the new one is complete */
     {
-        uint64_t n = new_size(p.v, p.c.raw.data, p.c.raw.size), peak = sp->grown + CLUSTER(n);
+        /* the packed size of the original tells more than that of another patch's file */
+        uint64_t n = new_size(p.v, p.fetched ? p.orig : p.c.raw.data, p.fetched ? p.orig_n : p.c.raw.size),
+                 peak = sp->grown + CLUSTER(n);
         if (kp_path_exists(p.fp.b) != 1) sp->need[0] += CLUSTER(p.orig_n);
         if (peak > sp->need[1]) sp->need[1] = peak;
         if (n > p.c.raw.size) sp->grown += CLUSTER(n - p.c.raw.size);
@@ -612,7 +761,8 @@ static void restore_one(run *R, size_t idx, const kp_file *f)
     classif c;
     kp_buf backup;
     uint8_t bsha[20];
-    const char *why = "", *note = "";
+    const char *why = "", *note = "", *bad = NULL;
+    int w, have_b = 0, fetched = 0;
 
     kp_buf_init(&backup);
     if (paths_make(R, f->path, &fp) != KP_OK) { emit(R, KP_EV_FAILED, KP_ST_UNKNOWN, idx, f->path, "out of memory"); return; }
@@ -620,33 +770,148 @@ static void restore_one(run *R, size_t idx, const kp_file *f)
     R->r->state_count[c.st]++;
     if (c.read_error) { emit(R, KP_EV_FAILED, c.st, idx, f->path, "%s", read_why(&c)); goto out; }
     if (c.st == KP_ST_MISSING) { emit(R, KP_EV_MISSING, c.st, idx, f->path, ""); goto out; }
-    if (!fp.b || kp_path_exists(fp.b) != 1) {
-        if (c.st == KP_ST_ORIGINAL) emit(R, KP_EV_ALREADY_ORIGINAL, c.st, idx, f->path, "no backup, file is an original");
-        else emit(R, KP_EV_SKIP_BACKUP, c.st, idx, f->path, "no backup");
+
+    /* is there a backup that may go back over this file? */
+    if (!fp.b || kp_path_exists(fp.b) != 1) bad = "no backup";
+    else if (kp_read_file(fp.b, &backup) != KP_OK) bad = "cannot read backup";
+    else {
+        kp_sha1(backup.data, backup.size, bsha);
+        if ((w = find_orig(f, bsha)) < 0) bad = "backup is not a known original";
+        else { have_b = 1; if (c.st != KP_ST_UNKNOWN && c.st != KP_ST_ORIGINAL && !variant_makes(&f->variants[w], c.usha)) bad = "backup belongs to another system version of this file"; }
+    }
+    if (c.st == KP_ST_ORIGINAL) {
+        if (bad && fp.b && kp_path_exists(fp.b) == 1 && !R->o->fetch_original) { emit(R, KP_EV_SKIP_BACKUP, c.st, idx, f->path, "%s", bad); goto out; }
+        emit(R, KP_EV_ALREADY_ORIGINAL, c.st, idx, f->path, "%s",
+             !fp.b || kp_path_exists(fp.b) != 1 ? "no backup, file is an original"
+             : have_b && !memcmp(bsha, c.sha, 20) ? "" : "file is an original (differs from the backup); left untouched");
         goto out;
     }
-    if (kp_read_file(fp.b, &backup) != KP_OK) { emit(R, KP_EV_SKIP_BACKUP, c.st, idx, f->path, "cannot read backup"); goto out; }
-    kp_sha1(backup.data, backup.size, bsha);
-    if (find_orig(f, bsha) < 0) { emit(R, KP_EV_SKIP_BACKUP, c.st, idx, f->path, "backup is not a known original"); goto out; }
-    if (!memcmp(bsha, c.sha, 20)) { emit(R, KP_EV_ALREADY_ORIGINAL, c.st, idx, f->path, ""); goto out; }
-    if (c.st == KP_ST_ORIGINAL) { emit(R, KP_EV_ALREADY_ORIGINAL, c.st, idx, f->path, "file is an original (differs from the backup); left untouched"); goto out; }
     if (c.st == KP_ST_UNKNOWN) {
+        if (c.need_key) { emit(R, KP_EV_SKIP_KEY, c.st, idx, f->path, "bfttf key file missing or malformed"); goto out; }
+        if (keep_foreign(R, idx, f->path, c.raw.data, c.raw.size, &why) != 0) { emit(R, KP_EV_SKIP_BACKUP, c.st, idx, f->path, "%s", why); goto out; }
         /* never put an old backup over a file we do not recognise (e.g. after a system update) */
-        if (c.need_key) emit(R, KP_EV_SKIP_KEY, c.st, idx, f->path, "bfttf key file missing or malformed");
-        else emit(R, KP_EV_SKIP_MISMATCH, c.st, idx, f->path, "file is not a known patch result; left untouched");
-        goto out;
+        if (!R->o->fetch_original) {
+            if (!have_b) emit(R, KP_EV_SKIP_BACKUP, c.st, idx, f->path, "%s", bad);
+            else emit(R, KP_EV_SKIP_MISMATCH, c.st, idx, f->path, "file is not a known patch result; left untouched");
+            goto out;
+        }
+        bad = "unknown file";
     }
-    if (!variant_makes(&f->variants[find_orig(f, bsha)], c.usha)) {
-        emit(R, KP_EV_SKIP_BACKUP, c.st, idx, f->path, "backup belongs to another system version of this file");
-        goto out;
+    if (bad) {
+        why = bad;
+        kp_buf_free(&backup);
+        if (!R->o->fetch_original || server_original(R, idx, f, &fp, &backup, &w, &why) != 0) {
+            emit(R, c.st == KP_ST_UNKNOWN ? KP_EV_SKIP_MISMATCH : KP_EV_SKIP_BACKUP, c.st, idx, f->path, "%s", why);
+            goto out;
+        }
+        fetched = 1;
     }
     if (R->o->dry_run) { emit(R, KP_EV_RESTORED, c.st, idx, f->path, "dry run: would restore"); goto out; }
     kp_buf_free(&c.raw);
     if (replace_file(R, &fp, backup.data, backup.size, &why, &note) != KP_OK) { emit(R, KP_EV_FAILED, c.st, idx, f->path, "%s", why); goto out; }
-    emit(R, KP_EV_RESTORED, c.st, idx, f->path, "%s%s", R->owner, *note && !R->owner[0] ? note + 1 : note);
+    emit(R, KP_EV_RESTORED, c.st, idx, f->path, "%s%s%s", fetched ? "original downloaded; " : "", R->owner,
+         *note && !R->owner[0] ? note + 1 : note);
 out:
     kp_buf_free(&c.raw); kp_buf_free(&backup);
     paths_free(&fp);
+}
+
+/* Files the package only reads (the Korean font CafeKr.ttf) are never patched, but another patch may have changed
+ * them: with a download source, restore puts those back too, so they need the same recovery. Their events carry
+ * index = total. */
+
+/* the next such path after position *k, each path once; NULL = no more */
+static const kp_ref *next_ref(const kp_manifest *m, size_t *k)
+{
+    size_t n = 0, i, j, r;
+    for (i = 0; i < m->file_count; i++) for (j = 0; j < m->files[i].variant_count; j++)
+        for (r = 0; r < m->files[i].variants[j].ref_count; r++, n++) {
+            const kp_ref *ref = &m->files[i].variants[j].refs[r];
+            size_t a, b, c, before = 0;
+            int seen = 0;
+            if (n < *k) continue;
+            for (a = 0; a < m->file_count && !seen; a++) {
+                if (!strcmp(m->files[a].path, ref->path)) seen = 1; /* a file of the package itself */
+                for (b = 0; b < m->files[a].variant_count && !seen; b++)
+                    for (c = 0; c < m->files[a].variants[b].ref_count; c++, before++)
+                        if (before < n && !strcmp(m->files[a].variants[b].refs[c].path, ref->path)) { seen = 1; break; }
+            }
+            if (seen) continue;
+            *k = n + 1;
+            return ref;
+        }
+    return NULL;
+}
+
+/* is sha an original of `path` that some variant names? */
+static int ref_known(const kp_manifest *m, const char *path, const uint8_t sha[20])
+{
+    size_t i, j, r;
+    for (i = 0; i < m->file_count; i++) for (j = 0; j < m->files[i].variant_count; j++)
+        for (r = 0; r < m->files[i].variants[j].ref_count; r++) {
+            const kp_ref *ref = &m->files[i].variants[j].refs[r];
+            if (!strcmp(ref->path, path) && !memcmp(ref->sha1, sha, 20)) return 1;
+        }
+    return 0;
+}
+
+/* like recover_one, for a replace of restore_refs that was cut off */
+static void recover_refs(run *R)
+{
+    const kp_manifest *m = R->m;
+    const kp_ref *ref;
+    size_t k = 0, idx = m->file_count;
+    const kp_state st = KP_ST_UNKNOWN;
+    while ((ref = next_ref(m, &k)) != NULL) {
+        fpaths fp;
+        uint8_t sha[20];
+        int eP, eOld, dry = R->o->dry_run;
+        if (paths_make(R, ref->path, &fp) != KP_OK) continue;
+        eP = kp_path_exists(fp.p) == 1;
+        eOld = kp_path_exists(fp.pold) == 1;
+        if (!eP && eOld) {
+            if (dry) emit(R, KP_EV_RECOVERED, st, idx, ref->path, "dry run: would move .kpold back");
+            else if (kp_rename(fp.pold, fp.p) != KP_OK) emit(R, KP_EV_FAILED, st, idx, ref->path, "cannot move .kpold back into place");
+            else { emit(R, KP_EV_RECOVERED, st, idx, ref->path, "interrupted replace undone (.kpold moved back)"); eP = 1; eOld = 0; }
+        }
+        if (eP && eOld) { /* the replace finished when the new file is whole; else .kpold stays */
+            if (kp_sha1_file(fp.p, sha, NULL) != KP_OK || !ref_known(m, ref->path, sha))
+                emit(R, KP_EV_FAILED, st, idx, ref->path, "file not recognised; .kpold kept, nothing changed");
+            else if (!dry && kp_remove(fp.pold) != KP_OK) emit(R, KP_EV_FAILED, st, idx, ref->path, "cannot remove leftover .kpold");
+            else emit(R, KP_EV_RECOVERED, st, idx, ref->path, dry ? "dry run: would remove .kpold" : "removed leftover .kpold");
+        }
+        if (eP && kp_path_exists(fp.ptmp) == 1) {
+            if (!dry && kp_remove(fp.ptmp) != KP_OK) emit(R, KP_EV_FAILED, st, idx, ref->path, "cannot remove leftover .kptmp");
+            else emit(R, KP_EV_RECOVERED, st, idx, ref->path, dry ? "dry run: would remove .kptmp" : "removed unfinished .kptmp");
+        }
+        paths_free(&fp);
+    }
+}
+
+static void restore_refs(run *R)
+{
+    const kp_manifest *m = R->m;
+    const kp_ref *ref;
+    size_t k = 0, idx = m->file_count;
+    while ((ref = next_ref(m, &k)) != NULL) {
+        const char *why = "", *note = "";
+        fpaths fp;
+        kp_buf raw, orig;
+        uint8_t sha[20];
+        if (paths_make(R, ref->path, &fp) != KP_OK) continue;
+        kp_buf_init(&raw); kp_buf_init(&orig);
+        if (kp_path_exists(fp.p) != 1 || kp_read_file(fp.p, &raw) != KP_OK) goto next;
+        kp_sha1(raw.data, raw.size, sha);
+        if (ref_known(m, ref->path, sha)) goto next;
+        if (keep_foreign(R, idx, ref->path, raw.data, raw.size, &why) != 0) { emit(R, KP_EV_SKIP_BACKUP, KP_ST_UNKNOWN, idx, ref->path, "%s", why); goto next; }
+        if (download(R, idx, ref->path, (const uint8_t (*)[20])&ref->sha1, 1, &orig) != 0) { emit(R, KP_EV_SKIP_MISMATCH, KP_ST_UNKNOWN, idx, ref->path, "%s", R->why); goto next; }
+        if (R->o->dry_run) emit(R, KP_EV_RESTORED, KP_ST_UNKNOWN, idx, ref->path, "dry run: would restore");
+        else if (replace_file(R, &fp, orig.data, orig.size, &why, &note) != KP_OK) emit(R, KP_EV_FAILED, KP_ST_UNKNOWN, idx, ref->path, "%s", why);
+        else emit(R, KP_EV_RESTORED, KP_ST_UNKNOWN, idx, ref->path, "original downloaded");
+next:
+        kp_buf_free(&raw); kp_buf_free(&orig);
+        paths_free(&fp);
+    }
 }
 
 /* does `data` (a leftover P.kptmp) equal a known original or a known result of this file? */
@@ -808,6 +1073,7 @@ static int run_all(const kp_options *o, const kp_manifest *m, kp_report *r, cons
     char line[256];
     if (!o || !m || !o->mlc_root || !*o->mlc_root || !o->pkg_dir || !*o->pkg_dir) return KP_E_ARG;
     if (o->backup_root && *o->backup_root && kp_roots_overlap(o->mlc_root, o->backup_root)) return KP_E_ARG;
+    if (o->foreign_root && *o->foreign_root && kp_roots_overlap(o->mlc_root, o->foreign_root)) return KP_E_ARG;
     if (!r) r = &local;
     memset(r, 0, sizeof *r);
     r->total = m->file_count;
@@ -816,9 +1082,15 @@ static int run_all(const kp_options *o, const kp_manifest *m, kp_report *r, cons
     snprintf(line, sizeof line, "start %s %s, %u files", m->package ? m->package : "", m->version ? m->version : "",
              (unsigned)m->file_count);
     log_line(&R, line);
+    if (o->fetch_original && m->file_count) {
+        R.got = (uint8_t (*)[20])calloc(m->file_count, 20);
+        R.got_set = (uint8_t *)calloc(m->file_count, 1);
+        if (!R.got || !R.got_set) { free(R.got); free(R.got_set); return KP_E_NOMEM; }
+    }
     if (recover_first) {
         R.op = "recover";
         for (i = 0; i < m->file_count; i++) recover_one(&R, i, &m->files[i]);
+        recover_refs(&R);
         R.op = op;
     }
     if (install) {
@@ -832,12 +1104,26 @@ static int run_all(const kp_options *o, const kp_manifest *m, kp_report *r, cons
         if (install && i == 0 && is_font(&m->files[idx]) &&
             R.last != KP_EV_APPLIED && R.last != KP_EV_UPDATED && R.last != KP_EV_ALREADY) { rc = KP_E_FONT; break; }
     }
+    if (fn == restore_one && rc == KP_OK && o->fetch_original) restore_refs(&R);
+    if (fn == status_one) { /* an interrupted restore of a file the package only reads */
+        const kp_ref *ref;
+        size_t k = 0;
+        while ((ref = next_ref(m, &k)) != NULL) {
+            fpaths fp;
+            if (paths_make(&R, ref->path, &fp) != KP_OK) continue;
+            if (kp_path_exists(fp.ptmp) || kp_path_exists(fp.pold)) r->leftovers++;
+            paths_free(&fp);
+        }
+    }
+    free(R.got); free(R.got_set);
     if (rc != KP_OK) { snprintf(line, sizeof line, "stopped: %s", kp_strerror(rc)); log_line(&R, line); }
     snprintf(line, sizeof line,
              "done applied=%u updated=%u already=%u restored=%u already-original=%u missing=%u skipped=%u failed=%u recovered=%u",
              (unsigned)r->applied, (unsigned)r->updated, (unsigned)r->already, (unsigned)r->restored,
              (unsigned)r->already_original, (unsigned)r->missing, (unsigned)r->skipped, (unsigned)r->failed,
              (unsigned)r->recovered);
+    if (r->fetched || r->foreign_saved)
+        snprintf(line + strlen(line), sizeof line - strlen(line), " downloaded=%u kept-copies=%u", (unsigned)r->fetched, (unsigned)r->foreign_saved);
     log_line(&R, line);
     return rc;
 }

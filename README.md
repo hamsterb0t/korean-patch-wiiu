@@ -91,7 +91,7 @@ The screens of the installer **Korean Patch**. The two start screens were captur
 6. Check the list, press **A**, and hold **A** for three seconds to start. Do not turn off the console or take out the SD Card until it is done.
 7. When it finishes without problems, press **B** to exit to the Wii U Menu. Turn the console off with the POWER button, unplug the power cord, wait 10 seconds, plug it back in and turn the console on. On the tested console the new font appeared only after the AC adapter had been unplugged, so do not skip this.
 
-The installer checks every file before it changes it. If a file is not the original it expects (another region, another system version, another patch), it installs nothing and tells you why. **If you used another Korean patch before, put the original files back first.** The installer keeps a backup of the originals in `wiiu/kopatch/backup/`; **X: Restore from backup** puts them back. Do not delete this folder. If the plugin `kopatch-font.wps` is on the SD Card, the restore also offers to turn it off (**Y**, yes by default): it renames it to `kopatch-font.wps.off`, which takes effect after a restart. A later install offers to turn it back on. The screens of the installer are in Korean; the − button switches them to English.
+The installer checks every file before it changes it. If a file is not the original it expects (another region, another system version, another patch), it installs nothing and tells you why. The installer keeps a backup of the originals in `wiiu/kopatch/backup/`; **X: Restore from backup** puts them back. Do not delete this folder. If the plugin `kopatch-font.wps` is on the SD Card, the restore also offers to turn it off (**Y**, yes by default): it renames it to `kopatch-font.wps.off`, which takes effect after a restart. A later install offers to turn it back on. The screens of the installer are in Korean; the − button switches them to English. Files changed by another patch are copied to `wiiu/kopatch/backup-other/`; if you press **X** on the install screen, the installer downloads the originals from Nintendo's server, puts them back and installs. Restoring does the same for files that have no backup (needs the Internet; not yet tried on a real console).
 
 ### Without changing the console: SD font plugin
 
@@ -135,6 +135,9 @@ If `CafeStd.ttf` is the Korean font of an older community patch from 2022, the i
 If the console stops in the middle of the installer, a whole file is still left on the console in most cases, and the installer cleans up at its next start. If the Wii U Menu does not start, use your repair tool and the backup on the SD Card. [docs/INSTALL.md](docs/INSTALL.md) (in Korean) explains the risks, the files that matter most, and the repair in detail.
 
 ## What has been tested
+
+> [!IMPORTANT]
+> The installer in v1.1 has not been run on a real console. The real-console results below are from v1.0.
 
 | Console | System | Homebrew | What was tested |
 |---|---|---|---|

@@ -8,6 +8,11 @@
  * the cap keeps a corrupt size field from asking for gigabytes. Fits a 32-bit size_t. */
 #define KP_MAX_SIZE ((size_t)0x20000000u) /* 512 MiB */
 
+/* AES-128-CBC decryption (aes.c), in place; len is a multiple of 16 */
+typedef struct { uint8_t rk[176], sbox[256], inv[256], m9[256], m11[256], m13[256], m14[256]; } kp_aes;
+void kp_aes_init(kp_aes *c, const uint8_t key[16]);
+void kp_aes_cbc_decrypt(const kp_aes *c, const uint8_t iv[16], uint8_t *data, size_t len);
+
 /* byte-wise big-endian access (works on both little- and big-endian hosts) */
 static inline uint32_t kp_rd32be(const uint8_t *p)
 {

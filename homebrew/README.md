@@ -35,3 +35,9 @@ make -C homebrew/gamepad                                 # homebrew/gamepad/kopa
 8. When an install or a restore finished without failed or skipped files, the report screen shows **B: exit  A: back** and says: exit with B, turn the console off with the POWER button, unplug the power cord, wait 10 seconds, plug it back in and turn it on (the "Exiting..." screen says it again). B goes back to the Wii U Menu like B on the menu. Turning the console off and on is not enough: on the tested console the new font appeared only after the AC adapter had been unplugged. After failures A and B both go back to the menu as before.
 
 The power button cannot be blocked by an app. See [docs/INSTALL.md](../docs/INSTALL.md) (in Korean) for the risks and for the repair.
+
+## Originals from Nintendo's server
+
+Used when another patch changed files or when there is no backup (**X** on the confirmation screen). `src/platform_wiiu.c` reads the console's own common key with `Mocha_ReadOTP` and keeps it in memory only, asks `MCP_GetTitleInfo` for the installed title version and calls `engine/src/nus.c`. HTTP is done by `engine/net/kp_http.c` (BSD sockets, no extra library). A downloaded file is used only if its SHA-1 is the original one in the package.
+
+PC test: `python -m unittest tests.test_nus` (a fake server and a made-up title). **Not checked on a real console:** reading the common key, the network connection and its speed, and the real server responses.

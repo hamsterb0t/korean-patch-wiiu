@@ -23,8 +23,13 @@ $(BUILD)/libkopatch.a: $(OBJS)
 	rm -f $@
 	ar rcs $@ $^
 
-$(BUILD)/kopatch: cli/kopatch_cli.c $(BUILD)/libkopatch.a $(HDRS)
-	$(CC) $(WARN) $(CFLAGS) $(CPPFLAGS) cli/kopatch_cli.c $(BUILD)/libkopatch.a $(LDLIBS) -o $@
+ifeq ($(OS),Windows_NT)
+NET =
+else
+NET = net/kp_http.c
+endif
+$(BUILD)/kopatch: cli/kopatch_cli.c $(NET) $(BUILD)/libkopatch.a $(HDRS) net/kp_http.h
+	$(CC) $(WARN) $(CFLAGS) $(CPPFLAGS) cli/kopatch_cli.c $(NET) $(BUILD)/libkopatch.a $(LDLIBS) -o $@
 
 # the test binary wraps the engine's stdio/mkdir calls for fault injection (GNU ld --wrap)
 TEST_WRAP = -Wl,--wrap=fopen,--wrap=fwrite,--wrap=fflush,--wrap=fclose,--wrap=mkdir
